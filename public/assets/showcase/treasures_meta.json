@@ -1,0 +1,50 @@
+{
+  "milvus_milvus": {
+    "sc": "Milvus milvus",
+    "tid": "5267",
+    "attr": "(c) Dr. Sven Gippner, some rights reserved (CC BY), uploaded by Dr. Sven Gippner",
+    "kind": "open"
+  },
+  "bombina_variegata": {
+    "sc": "Bombina variegata",
+    "tid": "556621",
+    "attr": "(c) Kostas Zontanos, some rights reserved (CC BY)",
+    "kind": "open"
+  },
+  "lycaena_dispar": {
+    "sc": "Lycaena dispar",
+    "tid": "104875",
+    "attr": "(c) SteveM4560, some rights reserved (CC BY)",
+    "kind": "open"
+  },
+  "grus_grus": {
+    "sc": "Grus grus",
+    "tid": "41",
+    "attr": "(c) Andrew Bazdyrev, some rights reserved (CC BY)",
+    "kind": "open"
+  },
+  "circus_cyaneus": {
+    "sc": "Circus cyaneus",
+    "tid": "559064",
+    "attr": "(c) Vsevolod Rudyi, some rights reserved (CC BY)",
+    "kind": "open"
+  },
+  "milvus_migrans": {
+    "sc": "Milvus migrans",
+    "tid": "5268",
+    "attr": "no rights reserved, uploaded by Joshua S. Martin",
+    "kind": "open"
+  },
+  "rana_temporaria": {
+    "sc": "Rana temporaria",
+    "tid": "25591",
+    "attr": "(c) Jörg Hempel, some rights reserved (CC BY-SA)",
+    "kind": "open"
+  },
+  "stethophyma_grossum": {
+    "sc": "Stethophyma grossum",
+    "tid": "57444",
+    "attr": "(c) Gilles San Martin, some rights reserved (CC BY-SA)",
+    "kind": "open"
+  }
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>À propos — Noah Gomes • Nature à Saint-François-Lacroix</title>
+<style>
+
+html, body { max-width: 100%; overflow-x: hidden; }
+.site-nav { background: linear-gradient(135deg, #134e2a 0%, #1b4332 58%, #2a654a 100%); color: #fff; box-shadow: 0 3px 14px rgba(15,23,42,0.16); border-bottom: 1px solid rgba(255,255,255,0.12); position: sticky; top: 0; z-index: 1200; }
+.site-nav-in { max-width: 1380px; margin: 0 auto; padding: 9px 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.site-brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: #fff; }
+.site-brand img { width: 31px; height: 35px; object-fit: contain; filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3)); }
+.site-brand-txt .t1 { font-size: 15px; font-weight: 800; line-height: 1.15; letter-spacing: -0.2px; }
+.site-brand-txt .t2 { font-size: 10.5px; color: #d8f3dc; }
+.site-links { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.site-links a { color: #e6f6ec; text-decoration: none; font-size: 12px; font-weight: 600; padding: 6px 9px; border-radius: 8px; transition: background 0.16s, color 0.16s, transform 0.12s; white-space: nowrap; }
+.site-links a:hover { background: rgba(255,255,255,0.18); color: #fff; }
+.site-links a.active { background: #fff; color: #14532d; font-weight: 700; box-shadow: 0 2px 6px rgba(0,0,0,0.14); }
+.site-foot { background: linear-gradient(180deg, #1b4332 0%, #143626 100%); border-top: 3px solid #2d6a4f; color: #d8f3dc; text-align: center; padding: 20px 16px; font-size: 12px; line-height: 1.6; margin-top: 32px; }
+.site-foot a { color: #fde047; text-decoration: none; font-weight: 600; }
+.site-foot a:hover { text-decoration: underline; }
+
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:#f4f7f4; color:#0f172a; line-height:1.6; }
+.page-hero { background:linear-gradient(135deg,#14532d 0%,#1b4332 55%,#2d6a4f 100%); color:#fff; padding:34px 20px 38px; }
+.page-hero-in { max-width:1160px; margin:0 auto; }
+.hero-pill { display:inline-block; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.28); padding:4px 12px; border-radius:20px; font-size:12px; font-weight:700; color:#dcfce7; margin-bottom:10px; }
+.page-hero h1 { margin:0 0 8px; font-size:29px; font-weight:800; line-height:1.2; letter-spacing:-0.3px; }
+.page-hero p.lead { margin:0; font-size:15px; color:#e2f5ea; max-width:780px; }
+.wrap { max-width:1160px; margin:0 auto; padding:26px 18px 48px; }
+.sec-hdr { margin:26px 0 14px; }
+.sec-hdr h2 { margin:0 0 4px; font-size:21px; color:#14532d; }
+.sec-hdr p { margin:0; font-size:14px; color:#475569; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:18px; }
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:16px; }
+.grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+.card { background:#fff; border:1px solid #cbd5e1; border-radius:14px; padding:20px; box-shadow:0 2px 10px rgba(15,23,42,0.05); }
+.btn { display:inline-block; padding:10px 16px; background:#1b4332; color:#fff; border-radius:8px; text-decoration:none; font-weight:700; font-size:13.5px; text-align:center; }
+.btn:hover { background:#14532d; }
+.btn-outline { display:inline-block; padding:9px 15px; background:#ecfdf5; border:1.5px solid #2d6a4f; color:#14532d; border-radius:8px; text-decoration:none; font-weight:700; font-size:13px; text-align:center; }
+.btn-outline:hover { background:#d1fae5; }
+.alert-ok { background:#ecfdf5; border:1px solid #86efac; border-left:5px solid #15803d; border-radius:10px; padding:15px 18px; margin-bottom:20px; }
+.alert-warn { background:#fffbeb; border:1px solid #fde68a; border-left:5px solid #d97706; border-radius:10px; padding:15px 18px; margin-top:18px; }
+footer { background:#1b4332; color:#d8f3dc; text-align:center; padding:18px; font-size:12px; margin-top:26px; }
+
+.ap-wrap { max-width:1040px; margin:0 auto; padding:34px 20px 56px; }
+.ap-intro { background:#fff; border:1px solid #e2e8f0; border-radius:16px; padding:30px; display:grid; grid-template-columns:250px 1fr; gap:30px; align-items:center; box-shadow:0 6px 24px rgba(15,23,42,0.05); }
+@media(max-width:780px){ .ap-intro { grid-template-columns:1fr; padding:22px; } }
+.ap-photo { margin:0; text-align:center; }
+.ap-photo img { width:100%; max-width:255px; aspect-ratio:3/4; object-fit:cover; object-position:top center; border-radius:14px; display:block; margin:0 auto; background:#f1f5f9; box-shadow:0 4px 14px rgba(15,23,42,0.08); }
+.ap-photo figcaption { font-size:12px; color:#64748b; margin-top:8px; font-weight:600; }
+.ap-kicker { font-size:12px; font-weight:800; text-transform:uppercase; letter-spacing:0.9px; color:#2d6a4f; margin-bottom:6px; }
+.ap-intro h1 { margin:0 0 12px; font-size:28px; font-weight:800; color:#0f172a; line-height:1.2; letter-spacing:-0.3px; }
+.ap-lead { font-size:15.5px; color:#1e293b; margin:0 0 12px; line-height:1.65; }
+.ap-text { font-size:14.5px; color:#475569; margin:0 0 10px; line-height:1.65; }
+.ap-sec { margin-top:34px; }
+.ap-sec h2 { font-size:19px; color:#14532d; margin:0 0 14px; font-weight:800; }
+.timeline { display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+@media(max-width:760px){ .timeline { grid-template-columns:1fr; } }
+.tl-step { background:#fff; border:1px solid #e2e8f0; border-top:3px solid #2d6a4f; border-radius:12px; padding:18px; }
+.tl-num { font-size:12px; font-weight:800; color:#2d6a4f; letter-spacing:0.6px; margin-bottom:4px; }
+.tl-step h3 { margin:0 0 6px; font-size:16px; color:#0f172a; }
+.tl-step p { margin:0; font-size:13.5px; color:#475569; line-height:1.5; }
+.cols2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+@media(max-width:760px){ .cols2 { grid-template-columns:1fr; } }
+.ap-card { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:20px; }
+.ap-card h3 { margin:0 0 8px; font-size:16px; color:#14532d; }
+.ap-card p { margin:0; font-size:13.8px; color:#475569; line-height:1.6; }
+.ap-bottom { margin-top:28px; background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:18px 22px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:16px; font-size:13.5px; color:#475569; }
+.ap-mail { display:inline-block; padding:8px 14px; background:#f1f6f2; border:1px solid #cce3d2; color:#14532d; font-weight:700; border-radius:8px; text-decoration:none; white-space:nowrap; }
+.ap-mail:hover { background:#e2efe5; }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav-in">
+    <a class="site-brand" href="index.html">
+      <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
+      <div class="site-brand-txt">
+        <div class="t1">Nature à Saint-François-Lacroix</div>
+        <div class="t2">Observatoire communal de la biodiversité (57320)</div>
+      </div>
+    </a>
+    <div class="site-links">
+      <a href="index.html">Accueil</a>
+      <a href="01_Carte_Interactive_Saint_Francois_Lacroix.html">Carte</a>
+      <a href="11_Milieux_Naturels.html">Milieux naturels</a>
+      <a href="08_Fiches_Especes.html">Fiches Espèces</a>
+      <a href="12_Aller_Plus_Loin.html">Aller plus loin</a>
+      <a href="07_Quiz_Biodiversite_Saint_Francois_Lacroix.html">Quiz</a>
+      <a href="03_Tableau_de_Bord_Analytique.html">Chiffres</a>
+      <a href="09_Participer_iNaturalist.html">Participer</a>
+      <a href="10_A_Propos.html" class="active">À propos</a>
+    </div>
+  </div>
+</nav>
+
+
+<main class="ap-wrap">
+  <section class="ap-intro">
+    <figure class="ap-photo">
+      <img src="assets/commune/noah_gomes.jpg" alt="Noah Gomes" />
+    </figure>
+    <div>
+      <div class="ap-kicker">À l'initiative de l'observatoire</div>
+      <h1>Bonjour, je m'appelle Noah Gomes</h1>
+      <p class="ap-lead">
+        J'ai <b>20 ans</b> et j'habite à <b>Saint-François-Lacroix</b>. Attiré depuis toujours par la nature, ses milieux et sa biodiversité, j'ai développé une véritable passion pour l'observation naturaliste.
+      </p>
+      <p class="ap-text">
+        Sur mon temps libre, je parcours régulièrement les chemins, les haies et les prairies autour du village pour recenser la faune, la flore et les champignons — vous m'avez d'ailleurs peut-être déjà croisé jumelles ou appareil photo en main ! Je partage chacune de mes découvertes sur <b>iNaturalist</b> (compte <b>gms-no1</b>).
+      </p>
+      <p class="ap-text" style="margin-bottom:0">
+        Si le printemps et l'été sont les saisons les plus actives, insectes, oiseaux et vie sauvage animent notre commune tout au long de l'année.
+      </p>
+    </div>
+  </section>
+
+  <section class="ap-sec">
+    <h2>Mon parcours</h2>
+    <div class="timeline">
+      <div class="tl-step">
+        <div class="tl-num">01 • FORMATION</div>
+        <h3>GMNF à Malzéville</h3>
+        <p>Études en <b>Gestion des Milieux Naturels et de la Faune (GMNF)</b> : écologie de terrain, gestion et <b>entretien des milieux naturels</b>, et suivis faunistiques.</p>
+      </div>
+      <div class="tl-step">
+        <div class="tl-num">02 • SPÉCIALISATION</div>
+        <h3>BTS GPN en Haute-Marne</h3>
+        <p>Parcours en <b>Gestion et Protection de la Nature (BTS GPN)</b> pour approfondir l'expertise naturaliste et la préservation des espaces.</p>
+      </div>
+      <div class="tl-step">
+        <div class="tl-num">03 • AUJOURD'HUI</div>
+        <h3>Réserve naturelle au Luxembourg</h3>
+        <p>Je travaille actuellement au <b>Luxembourg dans une réserve naturelle</b>, tout en poursuivant mes inventaires bénévoles autour de notre village.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ap-sec" id="mentions">
+    <h2>Mentions légales, droits &amp; confidentialité</h2>
+    <div class="cols2">
+      <div class="ap-card">
+        <h3>Éditeur &amp; hébergement</h3>
+        <p>
+          Site non commercial et gratuit édité à titre personnel par <b>Noah Gomes</b>, Saint-François-Lacroix (57320) — contact : <a href="mailto:gomesnoah57@gmail.com" style="color:#14532d;font-weight:700">gomesnoah57@gmail.com</a>.<br/>
+          Hébergé pour consultation locale ou via le site communal de la Mairie de Saint-François-Lacroix.
+        </p>
+      </div>
+      <div class="ap-card">
+        <h3>Données personnelles &amp; cookies</h3>
+        <p>
+          Ce site ne collecte aucune donnée personnelle et n'utilise <b>aucun cookie traceur ni publicitaire</b>. Votre progression au Quiz reste enregistrée uniquement sur votre propre appareil (<i>localStorage</i>).
+        </p>
+      </div>
+      <div class="ap-card">
+        <h3>Droits des photographies &amp; crédits obligatoires</h3>
+        <p>
+          Toutes les photographies et planches publiées sont soit la propriété de l'auteur du site, soit issues de sources sous licences libres complètes (<b>Domaine public, CC0, CC BY ou CC BY-SA</b>) autorisant leur diffusion sans demande d'autorisation préalable, avec mention obligatoire de chaque auteur et licence.
+        </p>
+      </div>
+      <div class="ap-card">
+        <h3>Sources cartographiques &amp; scientifiques</h3>
+        <p>
+          Fonds cartographiques et photographies aériennes : <b>IGN Géoplateforme</b> (BD ORTHO® / Plan IGN, Licence Ouverte 2.0).<br/>
+          Données et référentiels naturalistes : <b>iNaturalist</b>, <b>INPN / TAXREF</b> (MNHN), <b>Listes Rouges UICN</b> et <b>ZNIEFF Lorraine</b>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="ap-bottom">
+    <div>
+      <b>Réalisation &amp; signalement :</b> site réalisé par Noah Gomes avec l'aide de l'intelligence artificielle. Signaler une erreur :
+    </div>
+    <a class="ap-mail" href="mailto:gomesnoah57@gmail.com">gomesnoah57@gmail.com</a>
+  </section>
+
+  <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center">
+    <a class="btn" href="01_Carte_Interactive_Saint_Francois_Lacroix.html">Explorer la carte &rarr;</a>
+    <a class="btn-outline" href="11_Milieux_Naturels.html">Découvrir les 13 milieux naturels</a>
+    <a class="btn-outline" href="08_Fiches_Especes.html">Consulter les 56 Fiches Espèces</a>
+    <a class="btn-outline" href="07_Quiz_Biodiversite_Saint_Francois_Lacroix.html">Jouer au Quiz</a>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <b>Observatoire Citoyen de la Biodiversité — Saint-François-Lacroix (57320)</b><br/>
+  Données naturalistes communales issues d'iNaturalist (1 895 observations / 1 031 taxons), croisées avec INPN/TAXREF, Listes Rouges UICN &amp; ZNIEFF Lorraine.<br/>
+  Cartographie : IGN Géoplateforme (Plan IGN &amp; BD ORTHO®) • Projet réalisé par Noah Gomes avec l'aide de l'IA • <a href="10_A_Propos.html#mentions">Mentions légales, droits &amp; confidentialité</a> • <a href="mailto:gomesnoah57@gmail.com">gomesnoah57@gmail.com</a>
+</footer>
+
+</body>
+</html>

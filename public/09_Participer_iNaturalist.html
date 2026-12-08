@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Participer avec iNaturalist — Nature à Saint-François-Lacroix</title>
+<style>
+
+html, body { max-width: 100%; overflow-x: hidden; }
+.site-nav { background: linear-gradient(135deg, #134e2a 0%, #1b4332 58%, #2a654a 100%); color: #fff; box-shadow: 0 3px 14px rgba(15,23,42,0.16); border-bottom: 1px solid rgba(255,255,255,0.12); position: sticky; top: 0; z-index: 1200; }
+.site-nav-in { max-width: 1380px; margin: 0 auto; padding: 9px 14px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
+.site-brand { display: flex; align-items: center; gap: 9px; text-decoration: none; color: #fff; }
+.site-brand img { width: 31px; height: 35px; object-fit: contain; filter: drop-shadow(0 1px 2px rgba(0,0,0,0.3)); }
+.site-brand-txt .t1 { font-size: 15px; font-weight: 800; line-height: 1.15; letter-spacing: -0.2px; }
+.site-brand-txt .t2 { font-size: 10.5px; color: #d8f3dc; }
+.site-links { display: flex; flex-wrap: wrap; gap: 4px; align-items: center; }
+.site-links a { color: #e6f6ec; text-decoration: none; font-size: 12px; font-weight: 600; padding: 6px 9px; border-radius: 8px; transition: background 0.16s, color 0.16s, transform 0.12s; white-space: nowrap; }
+.site-links a:hover { background: rgba(255,255,255,0.18); color: #fff; }
+.site-links a.active { background: #fff; color: #14532d; font-weight: 700; box-shadow: 0 2px 6px rgba(0,0,0,0.14); }
+.site-foot { background: linear-gradient(180deg, #1b4332 0%, #143626 100%); border-top: 3px solid #2d6a4f; color: #d8f3dc; text-align: center; padding: 20px 16px; font-size: 12px; line-height: 1.6; margin-top: 32px; }
+.site-foot a { color: #fde047; text-decoration: none; font-weight: 600; }
+.site-foot a:hover { text-decoration: underline; }
+
+* { box-sizing:border-box; }
+body { margin:0; font-family:'Segoe UI',system-ui,-apple-system,sans-serif; background:#f4f7f4; color:#0f172a; line-height:1.6; }
+.page-hero { background:linear-gradient(135deg,#14532d 0%,#1b4332 55%,#2d6a4f 100%); color:#fff; padding:34px 20px 38px; }
+.page-hero-in { max-width:1160px; margin:0 auto; }
+.hero-pill { display:inline-block; background:rgba(255,255,255,0.15); border:1px solid rgba(255,255,255,0.28); padding:4px 12px; border-radius:20px; font-size:12px; font-weight:700; color:#dcfce7; margin-bottom:10px; }
+.page-hero h1 { margin:0 0 8px; font-size:29px; font-weight:800; line-height:1.2; letter-spacing:-0.3px; }
+.page-hero p.lead { margin:0; font-size:15px; color:#e2f5ea; max-width:780px; }
+.wrap { max-width:1160px; margin:0 auto; padding:26px 18px 48px; }
+.sec-hdr { margin:26px 0 14px; }
+.sec-hdr h2 { margin:0 0 4px; font-size:21px; color:#14532d; }
+.sec-hdr p { margin:0; font-size:14px; color:#475569; }
+.grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(320px,1fr)); gap:18px; }
+.grid3 { display:grid; grid-template-columns:repeat(auto-fit,minmax(270px,1fr)); gap:16px; }
+.grid4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:14px; }
+.card { background:#fff; border:1px solid #cbd5e1; border-radius:14px; padding:20px; box-shadow:0 2px 10px rgba(15,23,42,0.05); }
+.btn { display:inline-block; padding:10px 16px; background:#1b4332; color:#fff; border-radius:8px; text-decoration:none; font-weight:700; font-size:13.5px; text-align:center; }
+.btn:hover { background:#14532d; }
+.btn-outline { display:inline-block; padding:9px 15px; background:#ecfdf5; border:1.5px solid #2d6a4f; color:#14532d; border-radius:8px; text-decoration:none; font-weight:700; font-size:13px; text-align:center; }
+.btn-outline:hover { background:#d1fae5; }
+.alert-ok { background:#ecfdf5; border:1px solid #86efac; border-left:5px solid #15803d; border-radius:10px; padding:15px 18px; margin-bottom:20px; }
+.alert-warn { background:#fffbeb; border:1px solid #fde68a; border-left:5px solid #d97706; border-radius:10px; padding:15px 18px; margin-top:18px; }
+footer { background:#1b4332; color:#d8f3dc; text-align:center; padding:18px; font-size:12px; margin-top:26px; }
+
+.step-card { background:#fff; border:1px solid #cbd5e1; border-radius:14px; padding:18px; position:relative; }
+.step-badge { display:inline-flex; align-items:center; justify-content:center; width:34px; height:34px; border-radius:50%; background:#1b4332; color:#fff; font-weight:800; font-size:15px; margin-bottom:10px; }
+.step-card h3 { margin:0 0 6px; font-size:16.5px; color:#0f172a; }
+.step-card p { margin:0; font-size:13.5px; color:#475569; }
+.app-box { background:#fff; border:1.5px solid #2d6a4f; border-radius:14px; padding:22px; display:flex; flex-direction:column; justify-content:space-between; gap:14px; }
+.store-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:8px; }
+.store-btn { display:inline-block; padding:9px 14px; border-radius:8px; background:#0f172a; color:#fff; font-size:12.5px; font-weight:700; text-decoration:none; }
+.store-btn.green { background:#74ac00; color:#fff; }
+.store-btn:hover { opacity:0.9; }
+.do-dont { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+@media(max-width:760px){ .do-dont { grid-template-columns:1fr; } }
+.rule-box { background:#fff; border-radius:12px; padding:18px; border:1px solid #cbd5e1; }
+.rule-box ul { margin:8px 0 0; padding-left:18px; font-size:13.5px; color:#334155; }
+.rule-box li { margin-bottom:6px; }
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <div class="site-nav-in">
+    <a class="site-brand" href="index.html">
+      <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
+      <div class="site-brand-txt">
+        <div class="t1">Nature à Saint-François-Lacroix</div>
+        <div class="t2">Observatoire communal de la biodiversité (57320)</div>
+      </div>
+    </a>
+    <div class="site-links">
+      <a href="index.html">Accueil</a>
+      <a href="01_Carte_Interactive_Saint_Francois_Lacroix.html">Carte</a>
+      <a href="11_Milieux_Naturels.html">Milieux naturels</a>
+      <a href="08_Fiches_Especes.html">Fiches Espèces</a>
+      <a href="12_Aller_Plus_Loin.html">Aller plus loin</a>
+      <a href="07_Quiz_Biodiversite_Saint_Francois_Lacroix.html">Quiz</a>
+      <a href="03_Tableau_de_Bord_Analytique.html">Chiffres</a>
+      <a href="09_Participer_iNaturalist.html" class="active">Participer</a>
+      <a href="10_A_Propos.html">À propos</a>
+    </div>
+  </div>
+</nav>
+
+<section class="page-hero">
+  <div class="page-hero-in">
+    <span class="hero-pill">Sciences participatives • Ouvert à tous les habitants</span>
+    <h1>Aidez à recenser la nature de Saint-François-Lacroix avec iNaturalist</h1>
+    <p class="lead">
+      Pas besoin d'être biologiste pour contribuer ! Avec l'application gratuite <b>iNaturalist</b> sur votre téléphone, chaque photo prise dans votre jardin, dans le village ou sur les chemins ruraux enrichit l'atlas communal de biodiversité.
+    </p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="alert-ok">
+    <b>Pourquoi votre aide est précieuse :</b> même si <b>1 895 observations et 1 031 espèces</b> ont déjà été relevées sur Saint-François-Lacroix, notre carte montre qu'il reste encore <b>80 secteurs carrés de 250 m totalement inexplorés</b> autour du village et dans nos campagnes ! Vos balades familiales peuvent révéler de nouvelles espèces chaque semaine.
+  </div>
+
+  <div class="sec-hdr">
+    <h2>Installer l'application en 2 minutes (100 % gratuite, sans publicité)</h2>
+    <p>iNaturalist est une initiative scientifique mondiale à but non lucratif (Académie des sciences de Californie &amp; National Geographic), reconnue et exploitée en France par le Muséum national d'Histoire naturelle (INPN).</p>
+  </div>
+
+  <div class="grid2">
+    <div class="app-box">
+      <div>
+        <span style="display:inline-block;background:#dcfce7;color:#166534;font-size:11px;font-weight:700;padding:3px 9px;border-radius:12px;margin-bottom:8px">RECOMMANDÉ POUR CONTRIBUER À L'ATLAS</span>
+        <h3 style="margin:0 0 6px;font-size:19px;color:#14532d">iNaturalist (pour ados &amp; adultes)</h3>
+        <p style="margin:0;font-size:13.5px;color:#334155">
+          Enregistre vos photos avec la date et la commune, propose une reconnaissance visuelle immédiate et permet à la communauté naturaliste de valider vos trouvailles afin d'alimenter l'inventaire de Saint-François-Lacroix.
+        </p>
+      </div>
+      <div class="store-row">
+        <a class="store-btn green" href="https://play.google.com/store/apps/details?id=org.inaturalist.android" target="_blank" rel="noopener">Android (Google Play)</a>
+        <a class="store-btn" href="https://apps.apple.com/fr/app/inaturalist/id421397028" target="_blank" rel="noopener">iPhone / iPad (App Store)</a>
+        <a class="btn-outline" href="https://www.inaturalist.org/" target="_blank" rel="noopener">Version ordinateur (inaturalist.org)</a>
+      </div>
+    </div>
+
+    <div class="app-box" style="border-color:#0369a1">
+      <div>
+        <span style="display:inline-block;background:#e0f2fe;color:#0369a1;font-size:11px;font-weight:700;padding:3px 9px;border-radius:12px;margin-bottom:8px">IDÉAL EN FAMILLE &amp; POUR LES ENFANTS</span>
+        <h3 style="margin:0 0 6px;font-size:19px;color:#0c4a6e">Seek par iNaturalist</h3>
+        <p style="margin:0;font-size:13.5px;color:#334155">
+          Une application ludique qui reconnaît plantes, papillons et insectes en direct dès que vous pointez la caméra, avec des badges à collectionner. Fonctionne même sans compte (avec possibilité d'envoyer ses photos vers iNaturalist si les parents le souhaitent).
+        </p>
+      </div>
+      <div class="store-row">
+        <a class="btn-outline" style="border-color:#0369a1;color:#0369a1;background:#f0f9ff" href="https://www.inaturalist.org/pages/seek_app" target="_blank" rel="noopener">Découvrir Seek par iNaturalist &rarr;</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="sec-hdr">
+    <h2>Comment poster votre première observation en 4 étapes</h2>
+    <p>C'est très simple, même si vous ne connaissez pas encore le nom de l'espèce photographiée.</p>
+  </div>
+  <div class="grid4">
+    <div class="step-card">
+      <div class="step-badge">1</div>
+      <h3>Créez votre compte gratuit</h3>
+      <p>Ouvrez iNaturalist, activez la localisation de votre téléphone pour que l'observation soit rattachée à <b>Saint-François-Lacroix</b> et choisissez un pseudonyme.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-badge">2</div>
+      <h3>Prenez 1 à 2 photos nettes</h3>
+      <p>Appuyez sur le bouton <b>« Observer » (+)</b>. Photographiez l'espèce sauvage sur place : pour une fleur, cadrez la fleur et les feuilles ; pour un insecte ou un oiseau, restez calme pour ne pas l'effrayer.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-badge">3</div>
+      <h3>Laissez-vous guider</h3>
+      <p>Cliquez sur <b>« Qu'avez-vous vu ? »</b> : l'outil propose des espèces probables dans notre région. Si vous hésitez, mettez simplement « Plante », « Papillon » ou « Oiseau » !</p>
+    </div>
+    <div class="step-card">
+      <div class="step-badge">4</div>
+      <h3>Partagez &amp; apprenez</h3>
+      <p>Validez ! Rapidement, des naturalistes bénévoles de France et d'Europe confirment l'identification exacte et font passer votre trouvaille en <b>« Qualité recherche »</b>.</p>
+    </div>
+  </div>
+
+  <div class="sec-hdr">
+    <h2>Observer sans nuire : charte de respect &amp; protection des lieux sensibles</h2>
+    <p>Prendre soin de la faune et de la flore reste toujours la priorité absolue.</p>
+  </div>
+  <div class="do-dont">
+    <div class="rule-box" style="border-top:4px solid #15803d">
+      <h3 style="margin:0;color:#14532d">Les bons réflexes du promeneur</h3>
+      <ul>
+        <li>Photographiez uniquement des organismes <b>sauvages</b> (ou précisez « Captive / cultivée » s'il s'agit d'une fleur plantée au jardin ou d'un animal domestique).</li>
+        <li>Explorez en priorité les <b>80 secteurs encore vierges</b> visibles sur la <a href="01_Carte_Interactive_Saint_Francois_Lacroix.html" style="color:#1b4332;font-weight:700">Carte du village</a> en restant sur les chemins ou zones autorisées.</li>
+        <li>Ne piétinez pas les prairies de fauche hautes ni les berges humides fragiles.</li>
+        <li>Ne cueillez pas les fleurs rares ou les orchidées et laissez les amphibiens tranquilles dans leurs mares.</li>
+      </ul>
+    </div>
+    <div class="rule-box" style="border-top:4px solid #d97706">
+      <h3 style="margin:0;color:#92400e">Protection des coordonnées sensibles</h3>
+      <ul>
+        <li>Sur ce site municipal, <b>les emplacements précis des 51 espèces protégées ou patrimoniales sont volontairement masqués</b> sur la carte publique et les fichiers SIG afin de préserver leurs habitats.</li>
+        <li>Dans l'application iNaturalist, certaines espèces menacées sont automatiquement « obscurcies » (leur point est flouté dans un grand rectangle).</li>
+        <li>Vous pouvez aussi régler manuellement la <b>Géoprécision → « Obscurcie »</b> lorsque vous photographiez un nid, une orchidée ou une espèce fragile près de chez vous.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="alert-warn" style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px">
+    <div>
+      <b>Vous avez déjà pris des photos sans oser les identifier ?</b> Consultez nos planches d'aide ou explorez la file des observations communales en attente de confirmation.
+    </div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap">
+      <a class="btn" href="01_Carte_Interactive_Saint_Francois_Lacroix.html">Voir les 80 zones à explorer &rarr;</a>
+      <a class="btn-outline" href="03_Tableau_de_Bord_Analytique.html">Voir les observations à identifier</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <b>Observatoire Citoyen de la Biodiversité — Saint-François-Lacroix (57320)</b><br/>
+  Données naturalistes communales issues d'iNaturalist (1 895 observations / 1 031 taxons), croisées avec INPN/TAXREF, Listes Rouges UICN &amp; ZNIEFF Lorraine.<br/>
+  Cartographie : IGN Géoplateforme (Plan IGN &amp; BD ORTHO®) • Projet réalisé par Noah Gomes avec l'aide de l'IA • <a href="10_A_Propos.html#mentions">Mentions légales, droits &amp; confidentialité</a> • <a href="mailto:gomesnoah57@gmail.com">gomesnoah57@gmail.com</a>
+</footer>
+
+</body>
+</html>
