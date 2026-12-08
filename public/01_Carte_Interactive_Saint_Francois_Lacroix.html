@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>Carte du Village — Nature à Saint-François-Lacroix</title>
 <style>
 /* required styles */
@@ -684,12 +684,14 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .site-foot a:hover { text-decoration: underline; }
 
 * { box-sizing: border-box; }
-html, body { margin:0; padding:0; height:100%; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color:#1e293b; background:#f8fafc; display:flex; flex-direction:column; }
-.app { display:flex; flex:1; min-height:0; width:100vw; overflow:hidden; }
+html, body { margin:0; padding:0; height:100%; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; color:#1e293b; background:#f8fafc; display:flex; flex-direction:column; -webkit-text-size-adjust:100%; }
+.app { display:flex; flex:1; min-height:0; width:100%; height:100%; overflow:hidden; }
 .sidebar { width:355px; min-width:310px; background:#ffffff; border-right:1px solid #cbd5e1; display:flex; flex-direction:column; z-index:900; box-shadow: 2px 0 12px rgba(15,23,42,0.06); }
 .sb-head { padding:14px 16px; background:linear-gradient(135deg, #1b4332 0%, #2d6a4f 100%); color:#fff; }
 .sb-head h1 { margin:0; font-size:16px; font-weight:700; letter-spacing:-0.2px; }
 .sb-head p { margin:4px 0 0; font-size:11.5px; color:#d8f3dc; }
+.sb-mobile-toggle { display:none; padding:7px 11px; border-radius:8px; border:1px solid rgba(255,255,255,0.38); background:rgba(255,255,255,0.16); color:#fff; font-size:12px; font-weight:700; cursor:pointer; white-space:nowrap; min-height:38px; flex-shrink:0; }
+.sb-warn { background:#fef3c7; border-bottom:1px solid #fde68a; padding:8px 14px; font-size:11px; color:#78350f; line-height:1.38; }
 .sb-stats { display:grid; grid-template-columns:repeat(3,1fr); gap:6px; padding:10px 14px; background:#f1f5f9; border-bottom:1px solid #e2e8f0; }
 .stat-box { background:#fff; border-radius:6px; padding:6px 8px; text-align:center; border:1px solid #e2e8f0; }
 .stat-val { font-size:16px; font-weight:700; color:#1b4332; }
@@ -725,8 +727,22 @@ html, body { margin:0; padding:0; height:100%; font-family: 'Segoe UI', system-u
 .popup-link:hover { text-decoration:underline; }
 @media (max-width:780px) {
   .app { flex-direction:column; }
-  .sidebar { width:100%; height:44vh; border-right:none; border-bottom:1px solid #cbd5e1; }
-  #map { height:56vh; }
+  .sidebar { width:100%; min-width:0; height:auto; border-right:none; border-bottom:1px solid #cbd5e1; flex-shrink:0; }
+  .sb-head { display:flex; align-items:center; justify-content:space-between; gap:10px; padding:10px 12px; }
+  .sb-head h1 { font-size:14.5px; }
+  .sb-head p { display:none; }
+  .sb-mobile-toggle { display:inline-flex; align-items:center; justify-content:center; }
+  .sb-stats { padding:6px 10px; gap:6px; }
+  .stat-box { padding:4px 6px; }
+  .stat-val { font-size:14px; }
+  .sidebar:not(.is-open) .sb-warn,
+  .sidebar:not(.is-open) .sb-body { display:none; }
+  .sidebar.is-open .sb-body { max-height:46dvh; -webkit-overflow-scrolling:touch; }
+  .ctrl-grp input, .ctrl-grp select { font-size:16px; min-height:40px; }
+  .btn-reset { min-height:42px; font-size:14px; }
+  #map { flex:1; height:auto; min-height:280px; }
+  .leaflet-popup-content { max-width:calc(100vw - 72px) !important; margin:10px 12px !important; }
+  .popup-card { width:auto; max-width:240px; }
 }
 </style>
 </head>
@@ -756,17 +772,20 @@ html, body { margin:0; padding:0; height:100%; font-family: 'Segoe UI', system-u
 </nav>
 
 <div class="app">
-  <aside class="sidebar">
+  <aside class="sidebar" id="mapSidebar">
     <div class="sb-head">
-      <h1>Carte des Observations Nature</h1>
-      <p>Où observe-t-on la faune et la flore sur les 733 ha du village ?</p>
+      <div>
+        <h1>Carte des Observations Nature</h1>
+        <p>Où observe-t-on la faune et la flore sur les 733 ha du village ?</p>
+      </div>
+      <button type="button" class="sb-mobile-toggle" id="sbMobileToggle" aria-expanded="false">Filtres &amp; légende ▾</button>
     </div>
     <div class="sb-stats">
       <div class="stat-box"><div class="stat-val" id="stObs">1789</div><div class="stat-lbl">Obs. visibles</div></div>
       <div class="stat-box"><div class="stat-val" id="stTax">980</div><div class="stat-lbl">Taxons visibles</div></div>
       <div class="stat-box"><div class="stat-val" style="color:#92400e">51</div><div class="stat-lbl">Protégées (masquées)</div></div>
     </div>
-    <div style="background:#fef3c7;border-bottom:1px solid #fde68a;padding:8px 14px;font-size:11px;color:#78350f;line-height:1.38">
+    <div class="sb-warn">
       <b>Protection des milieux sensibles :</b> la localisation GPS exacte des 51 espèces protégées ou menacées (mares, orchidées, rapaces...) est volontairement masquée sur cette carte publique.
     </div>
     <div class="sb-body">
@@ -1044,6 +1063,17 @@ document.getElementById('btnReset').addEventListener('click', () => {
 });
 
 render();
+
+const sbMobileToggle = document.getElementById('sbMobileToggle');
+const mapSidebar = document.getElementById('mapSidebar');
+if (sbMobileToggle && mapSidebar) {
+  sbMobileToggle.addEventListener('click', () => {
+    const isOpen = mapSidebar.classList.toggle('is-open');
+    sbMobileToggle.setAttribute('aria-expanded', String(isOpen));
+    sbMobileToggle.innerHTML = isOpen ? 'Voir la carte ▴' : 'Filtres &amp; légende ▾';
+    setTimeout(() => { if (typeof map !== 'undefined') map.invalidateSize(); }, 80);
+  });
+}
 </script>
 </body>
 </html>

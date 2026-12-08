@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { NavLink, Link, useNavigate } from 'react-router-dom';
+import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom';
 import fichesData from '../data/fiches.json';
 import milieuxData from '../data/milieux.json';
 import taxaData from '../data/taxa_search.json';
@@ -27,8 +27,10 @@ function norm(str) {
 
 export default function Navbar() {
   const navigate = useNavigate();
+  const location = useLocation();
   const [query, setQuery] = useState('');
   const [open, setOpen] = useState(false);
+  const [menuOpen, setMenuOpen] = useState(false);
   const [activeIdx, setActiveIdx] = useState(-1);
   const [selectedTaxon, setSelectedTaxon] = useState(null);
   const boxRef = useRef(null);
@@ -129,13 +131,22 @@ export default function Navbar() {
   }, [query, ficheBySci]);
 
   useEffect(() => {
+    setMenuOpen(false);
+    setOpen(false);
+  }, [location.pathname, location.hash]);
+
+  useEffect(() => {
     const onDocClick = (e) => {
       if (boxRef.current && !boxRef.current.contains(e.target)) {
         setOpen(false);
       }
     };
     document.addEventListener('mousedown', onDocClick);
-    return () => document.removeEventListener('mousedown', onDocClick);
+    document.addEventListener('touchstart', onDocClick, { passive: true });
+    return () => {
+      document.removeEventListener('mousedown', onDocClick);
+      document.removeEventListener('touchstart', onDocClick);
+    };
   }, []);
 
   useEffect(() => {
@@ -184,13 +195,31 @@ export default function Navbar() {
     <>
       <nav className="site-nav">
         <div className="site-nav-in">
-          <Link className="site-brand" to="/">
-            <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
-            <div className="site-brand-txt">
-              <div className="t1">Nature à Saint-François-Lacroix</div>
-              <div className="t2">Observatoire communal de la biodiversité (57320)</div>
-            </div>
-          </Link>
+          <div className="site-nav-top">
+            <Link className="site-brand" to="/">
+              <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
+              <div className="site-brand-txt">
+                <div className="t1">Nature à Saint-François-Lacroix</div>
+                <div className="t2">Observatoire communal de la biodiversité (57320)</div>
+              </div>
+            </Link>
+
+            <button
+              type="button"
+              className={`nav-burger${menuOpen ? ' is-open' : ''}`}
+              onClick={() => setMenuOpen((v) => !v)}
+              aria-expanded={menuOpen}
+              aria-controls="site-nav-links"
+              aria-label={menuOpen ? 'Fermer le menu' : 'Ouvrir le menu'}
+            >
+              <span className="nav-burger-bars" aria-hidden="true">
+                <span />
+                <span />
+                <span />
+              </span>
+              <span className="nav-burger-lbl">{menuOpen ? 'Fermer' : 'Menu'}</span>
+            </button>
+          </div>
 
           <div className="nav-search-wrap" ref={boxRef}>
             <input
@@ -223,10 +252,8 @@ export default function Navbar() {
                       role="option"
                       aria-selected={idx === activeIdx}
                       className={`nav-search-item${idx === activeIdx ? ' is-active' : ''}`}
-                      onMouseDown={(e) => {
-                        e.preventDefault();
-                        chooseItem(item);
-                      }}
+                      onMouseDown={(e) => e.preventDefault()}
+                      onClick={() => chooseItem(item)}
                     >
                       <span className={`ns-badge ns-${item.kind}`}>{item.badge}</span>
                       <span className="ns-txt">
@@ -240,12 +267,13 @@ export default function Navbar() {
             )}
           </div>
 
-          <div className="site-links">
+          <div id="site-nav-links" className={`site-links${menuOpen ? ' is-open' : ''}`}>
             {NAV_ITEMS.map((item) => (
               <NavLink
                 key={item.to}
                 to={item.to}
                 end={item.end}
+                onClick={() => setMenuOpen(false)}
                 className={({ isActive }) => (isActive ? 'active' : '')}
               >
                 {item.label}

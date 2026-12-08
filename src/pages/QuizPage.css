@@ -481,3 +481,153 @@
   font-style: italic;
   color: #64748b;
 }
+
+.quiz-album-ov {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.6);
+  z-index: 2300;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.quiz-album-card {
+  background: #fff;
+  max-width: 880px;
+  width: 100%;
+  max-height: 88dvh;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.quiz-album-head {
+  padding: 16px 20px;
+  background: #1b4332;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+}
+
+.quiz-album-body {
+  padding: 16px 20px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 680px) {
+  .quiz-hero {
+    padding: 18px 14px 20px;
+  }
+
+  .quiz-hero h1 {
+    font-size: 22px;
+  }
+
+  .quiz-mode-tabs {
+    width: 100%;
+  }
+
+  .quiz-tab-btn {
+    flex: 1 1 auto;
+    min-height: 40px;
+    padding: 8px 10px;
+    text-align: center;
+  }
+
+  .quiz-main {
+    margin: 14px auto 36px;
+    padding: 0 12px;
+  }
+
+  .quiz-level-bar {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 7px;
+  }
+
+  .qlvl-btn {
+    padding: 9px 10px;
+  }
+
+  .qlvl-btn:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .quiz-controls {
+    padding: 10px 12px;
+    gap: 8px;
+  }
+
+  .quiz-controls > div {
+    width: 100%;
+  }
+
+  .quiz-controls select {
+    width: 100%;
+    font-size: 16px;
+    min-height: 42px;
+  }
+
+  .pat-toggle-btn,
+  .quiz-album-pill {
+    min-height: 38px;
+  }
+
+  .quiz-card {
+    padding: 14px 12px;
+  }
+
+  .quiz-photo-box {
+    height: clamp(200px, 34dvh, 285px);
+  }
+
+  .q-opt {
+    padding: 11px 12px;
+    min-height: 50px;
+  }
+
+  .q-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .q-btn-prim {
+    width: 100%;
+    min-height: 46px;
+    font-size: 15px;
+  }
+
+  .q-btn-sec {
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .q-recap-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+  }
+
+  .quiz-album-ov {
+    padding: 8px;
+  }
+
+  .quiz-album-card {
+    max-height: 92dvh;
+  }
+
+  .quiz-album-head {
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .quiz-album-body {
+    padding: 12px 14px;
+  }
+}

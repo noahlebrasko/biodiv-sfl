@@ -2,7 +2,7 @@
 <html lang="fr">
 <head>
 <meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
 <title>La Vie Sauvage au Fil des Saisons — Saint-François-Lacroix</title>
 <style>
 
@@ -22,7 +22,7 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .site-foot a:hover { text-decoration: underline; }
 
 * { box-sizing:border-box; }
-body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:#f1f5f9; color:#0f172a; }
+body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:#f1f5f9; color:#0f172a; -webkit-text-size-adjust:100%; }
 .page-hero { background:linear-gradient(135deg,#14532d 0%,#1b4332 55%,#2d6a4f 100%); color:#fff; padding:30px 22px 34px; }
 .page-hero-in { max-width:1380px; margin:0 auto; }
 .hero-pill { display:inline-block; background:rgba(255,255,255,0.16); border:1px solid rgba(255,255,255,0.28); padding:4px 12px; border-radius:20px; font-size:12px; font-weight:700; color:#dcfce7; margin-bottom:8px; }
@@ -36,7 +36,7 @@ body { margin:0; font-family:'Segoe UI',system-ui,sans-serif; background:#f1f5f9
 .kpi .sub { font-size:11px; color:#64748b; margin-top:3px; }
 .row2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
 @media(max-width:980px){ .row2 { grid-template-columns:1fr; } }
-.card { background:#fff; border-radius:10px; padding:18px; border:1px solid #e2e8f0; box-shadow:0 1px 4px rgba(15,23,42,0.04); }
+.card { background:#fff; border-radius:10px; padding:18px; border:1px solid #e2e8f0; box-shadow:0 1px 4px rgba(15,23,42,0.04); min-width:0; overflow-x:hidden; }
 .card h2 { margin:0 0 4px; font-size:15.5px; color:#1e293b; }
 .card .sub { margin:0 0 12px; font-size:12px; color:#64748b; }
 svg { width:100%; height:auto; display:block; overflow:visible; }
@@ -50,6 +50,7 @@ tr:hover td { background:#f8fafc; }
 .toolbar { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:12px; align-items:center; }
 .toolbar input, .toolbar select { padding:7px 10px; border:1px solid #cbd5e1; border-radius:6px; font-size:12.5px; background:#fff; }
 .toolbar input { flex:1; min-width:220px; }
+.tbl-scroll, #tblZones { overflow-x:auto; -webkit-overflow-scrolling:touch; }
 .tbl-scroll { max-height:460px; overflow-y:auto; border:1px solid #e2e8f0; border-radius:8px; }
 .thumb-sm { width:44px; height:34px; object-fit:contain; background:#f8fafc; border-radius:4px; border:1px solid #e2e8f0; }
 .pill { display:inline-block; padding:2px 7px; border-radius:10px; font-size:10.5px; font-weight:600; }
@@ -60,6 +61,21 @@ tr:hover td { background:#f8fafc; }
 .btn-inat:hover { background:#166534; }
 .hm-table th, .hm-table td { text-align:center; padding:6px 5px; font-size:11.5px; }
 .hm-table td:first-child, .hm-table th:first-child { text-align:left; padding-left:8px; }
+@media (max-width:680px) {
+  .page-hero { padding:20px 14px 24px; }
+  .page-hero h1 { font-size:22px; }
+  .page-hero p.lead { font-size:14px; }
+  .wrap { padding:14px 10px; gap:14px; }
+  .kpi-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:9px; }
+  .kpi { padding:12px 11px; }
+  .kpi .val { font-size:21px; }
+  .kpi:last-child { grid-column:1 / -1; }
+  .card { padding:14px 12px; }
+  .toolbar input, .toolbar select { width:100%; min-width:0; font-size:16px; min-height:42px; }
+  #tblGroups table, .tbl-scroll table { min-width:560px; }
+  .hm-table { min-width:620px; }
+  .btn-inat { padding:7px 11px; font-size:12px; }
+}
 </style>
 </head>
 <body>

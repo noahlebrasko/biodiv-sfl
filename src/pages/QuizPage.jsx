@@ -609,47 +609,20 @@ export default function QuizPage() {
 
       {albumOpen && (
         <div
-          style={{
-            position: 'fixed',
-            inset: 0,
-            background: 'rgba(15,23,42,0.6)',
-            zIndex: 2300,
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            padding: '16px',
-          }}
+          className="quiz-album-ov"
           onClick={() => setAlbumOpen(false)}
         >
           <div
-            style={{
-              background: '#fff',
-              maxWidth: '880px',
-              width: '100%',
-              maxHeight: '86vh',
-              borderRadius: '14px',
-              display: 'flex',
-              flexDirection: 'column',
-              overflow: 'hidden',
-            }}
+            className="quiz-album-card"
             onClick={(e) => e.stopPropagation()}
           >
-            <div
-              style={{
-                padding: '16px 20px',
-                background: '#1b4332',
-                color: '#fff',
-                display: 'flex',
-                justifyContent: 'space-between',
-                alignItems: 'center',
-              }}
-            >
+            <div className="quiz-album-head">
               <b>Mon Carnet des Espèces Apprises — Saint-François-Lacroix</b>
               <button type="button" className="q-btn-sec" onClick={() => setAlbumOpen(false)}>
                 Fermer
               </button>
             </div>
-            <div style={{ padding: '16px 20px', overflowY: 'auto' }}>
+            <div className="quiz-album-body">
               {unlockedList.length === 0 ? (
                 <p style={{ color: '#475569', margin: 0 }}>
                   Répondez juste à des questions ou retournez des fiches mémo pour collectionner ici

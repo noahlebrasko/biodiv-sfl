@@ -49,14 +49,8 @@
 
 .agir-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 310px), 1fr));
   gap: 20px;
-}
-
-@media (max-width: 440px) {
-  .agir-grid {
-    grid-template-columns: 1fr;
-  }
 }
 
 .agir-card {
@@ -328,4 +322,70 @@
 
 .agir-fiche-link:hover {
   background: #bbf7d0;
+}
+
+@media (max-width: 680px) {
+  .agir-wrap {
+    padding: 16px 12px 40px;
+  }
+
+  .agir-intro-band {
+    padding: 14px;
+    font-size: 13.8px;
+  }
+
+  .agir-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 6px;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+
+  .agir-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .agir-chip {
+    flex-shrink: 0;
+    min-height: 38px;
+  }
+
+  .agir-photo {
+    height: 185px;
+  }
+
+  .agir-body {
+    padding: 14px;
+  }
+
+  .agir-modal-bg {
+    padding: 8px;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .agir-modal {
+    border-radius: 14px;
+  }
+
+  .agir-modal-hero {
+    height: 190px;
+  }
+
+  .agir-modal-close {
+    width: 44px;
+    height: 44px;
+  }
+
+  .agir-modal-content {
+    padding: 16px 14px 22px;
+  }
+
+  .agir-modal-content h2 {
+    font-size: 20px;
+  }
+
+  .agir-fiche-link {
+    min-height: 38px;
+  }
 }
