@@ -92,8 +92,8 @@ export default function HomePage() {
           <div className="card">
             <div>
               <div className="ico">📚</div>
-              <h3>3. 77 Fiches Espèces &amp; Saisons</h3>
-              <p>Consultez nos <b>77 fiches espèces illustrées</b> (planches naturalistes, critères amateur &amp; scientifiques + tirage aléatoire) et la rubrique <b>Chiffres</b>.</p>
+              <h3>3. 100 Fiches Espèces &amp; Saisons</h3>
+              <p>Consultez nos <b>100 fiches espèces illustrées</b> (planches naturalistes, critères amateur &amp; scientifiques + tirage aléatoire) et la rubrique <b>Chiffres</b>.</p>
             </div>
             <Link className="btn" to="/fiches">Voir les Fiches Espèces &rarr;</Link>
           </div>

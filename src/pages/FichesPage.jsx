@@ -62,10 +62,10 @@ export default function FichesPage() {
           </span>
           <h1>Fiches Espèces de Saint-François-Lacroix</h1>
           <p className="lead">
-            Mammifères, oiseaux, reptiles, amphibiens, papillons, coléoptères, abeilles,
-            araignées, mollusques, plantes et champignons : chaque fiche mêle repères simples
-            pour tous, diagnostic scientifique rigoureux, critères de confusion et gestes de
-            préservation.
+            Mammifères, oiseaux, reptiles, amphibiens, papillons, coléoptères, orthoptères, mantes,
+            punaises, abeilles, araignées, myriapodes, mollusques, plantes et champignons : chaque
+            fiche mêle repères simples pour tous, diagnostic scientifique rigoureux, critères de
+            confusion et gestes de préservation.
           </p>
         </div>
       </section>
