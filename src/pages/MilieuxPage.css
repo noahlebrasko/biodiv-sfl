@@ -1,0 +1,251 @@
+.mil-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.mil-chip {
+  padding: 7px 14px;
+  border-radius: 20px;
+  border: 1.5px solid #cbd5e1;
+  background: #fff;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.mil-chip.active {
+  background: #1b4332;
+  border-color: #1b4332;
+  color: #fff;
+}
+
+.hab-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 18px;
+}
+
+@media (max-width: 440px) {
+  .hab-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hab-tile {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 14px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.05);
+}
+
+.hab-tile:hover {
+  transform: translateY(-2px);
+  border-color: #2d6a4f;
+  box-shadow: 0 8px 22px rgba(20, 83, 45, 0.11);
+}
+
+.hab-mosaic {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+  height: 118px;
+  background: #e2e8f0;
+  overflow: hidden;
+}
+
+.hab-mosaic img {
+  width: 100%;
+  height: 118px;
+  object-fit: cover;
+  display: block;
+}
+
+.hab-tile-body {
+  padding: 16px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.hab-top-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.hab-cat-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 12px;
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.hab-cnt-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 9px;
+  border-radius: 12px;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.hab-tile-body h3 {
+  margin: 0;
+  font-size: 18px;
+  color: #14532d;
+  line-height: 1.25;
+}
+
+.hab-tile-body p {
+  margin: 0;
+  font-size: 13px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.hab-open-link {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1b4332;
+}
+
+/* Modal */
+.mil-modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.72);
+  backdrop-filter: blur(4px);
+  z-index: 1500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+}
+
+.mil-modal {
+  background: #fff;
+  border-radius: 16px;
+  max-width: 960px;
+  width: 100%;
+  max-height: 90vh;
+  overflow-y: auto;
+  padding: 26px 28px;
+  position: relative;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+}
+
+.mil-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 999px;
+  width: 34px;
+  height: 34px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  color: #0f172a;
+}
+
+.mil-sec {
+  margin: 14px 0;
+  padding: 14px 16px;
+  border-radius: 11px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+}
+
+.mil-sec.care {
+  background: #ecfdf5;
+  border-color: #86efac;
+  border-left: 5px solid #15803d;
+}
+
+.mil-sec h4 {
+  margin: 0 0 6px;
+  font-size: 14.5px;
+  color: #14532d;
+}
+
+.mil-sec p {
+  margin: 0;
+  font-size: 13.8px;
+  color: #1e293b;
+  line-height: 1.6;
+}
+
+.sp-mini-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.sp-mini {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 11px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.sp-mini-img {
+  height: 140px;
+  background: #f1f5f9;
+}
+
+.sp-mini-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.sp-mini-b {
+  padding: 10px 12px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 4px;
+}
+
+.sp-mini-b h5 {
+  margin: 0;
+  font-size: 13.8px;
+  color: #0f172a;
+}
+
+.sp-mini-sci {
+  font-size: 11.5px;
+  font-style: italic;
+  color: #64748b;
+}
+
+.sp-mini-role {
+  font-size: 12px;
+  color: #334155;
+  line-height: 1.4;
+}
+
+.sp-mini-foot {
+  font-size: 10.5px;
+  color: #64748b;
+  margin-top: 4px;
+}

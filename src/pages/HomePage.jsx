@@ -7,10 +7,9 @@ export default function HomePage() {
       <section className="hero">
         <div className="hero-in">
           <div>
-            <span className="hero-pill">Commune de Saint-François-Lacroix • Moselle (57320) • 317 habitants • 733 ha</span>
             <h1>À la découverte de la nature vivante autour de notre village</h1>
             <p className="lead">
-              Saviez-vous que plus de <b>1 031 espèces sauvages</b> — oiseaux, papillons, fleurs des prés, amphibiens, abeilles, champignons — ont déjà été observées sur le territoire de Saint-François-Lacroix ? Ce site permet à chaque habitant, enfant ou promeneur de découvrir, reconnaître et préserver ce patrimoine commun.
+              Saviez-vous que plus de <b>1 031 espèces sauvages</b> — oiseaux, insectes, papillons, fleurs des prés, amphibiens et champignons — ont déjà été recensées sur le territoire de Saint-François-Lacroix ? Pensé pour être simple et concret, ce site invite chaque habitant, enfant, promeneur ou passionné de la nature à mieux observer, reconnaître et préserver ce patrimoine vivant.
             </p>
             <div className="cta-row">
               <Link className="cta-main" to="/carte">Explorer la carte du village &rarr;</Link>
@@ -33,7 +32,7 @@ export default function HomePage() {
             </div>
             <div className="hg-card">
               <img src="assets/commune/vue_bocage_sfl.jpg" alt="Paysage bocager" />
-              <div className="hg-cap">Nos haies &amp; paysages bocagers</div>
+              <div className="hg-cap">Haies &amp; paysages bocagers</div>
             </div>
           </div>
         </div>
@@ -41,7 +40,7 @@ export default function HomePage() {
 
       <main className="wrap">
         <div className="stats-bar">
-          <div className="st-card"><div className="v">1 031</div><div className="l">Espèces &amp; groupes observés</div><div className="s">sur les ~2 021 estimées au total</div></div>
+          <div className="st-card"><div className="v">1 031</div><div className="l">Espèces &amp; groupes observés</div><div className="s">dont 799 identifiées à l&apos;espèce</div></div>
           <div className="st-card"><div className="v">1 895</div><div className="l">Observations recensées</div><div className="s">dont 1 789 points publics cartographiés</div></div>
           <div className="st-card"><div className="v">51</div><div className="l">Espèces protégées ou rares</div><div className="s">localisations masquées par protection</div></div>
           <div className="st-card"><div className="v">80</div><div className="l">Secteurs encore vierges</div><div className="s">carrés de 250 m à explorer en balade</div></div>
@@ -93,8 +92,8 @@ export default function HomePage() {
           <div className="card">
             <div>
               <div className="ico">📚</div>
-              <h3>3. 56 Fiches Espèces &amp; Saisons</h3>
-              <p>Consultez nos <b>56 fiches espèces illustrées</b> (planches naturalistes, critères amateur &amp; scientifiques + tirage aléatoire) et la rubrique <b>Chiffres</b>.</p>
+              <h3>3. 77 Fiches Espèces &amp; Saisons</h3>
+              <p>Consultez nos <b>77 fiches espèces illustrées</b> (planches naturalistes, critères amateur &amp; scientifiques + tirage aléatoire) et la rubrique <b>Chiffres</b>.</p>
             </div>
             <Link className="btn" to="/fiches">Voir les Fiches Espèces &rarr;</Link>
           </div>
@@ -102,7 +101,7 @@ export default function HomePage() {
             <div>
               <div className="ico">🎯</div>
               <h3>4. Quiz naturaliste</h3>
-              <p>Testez vos connaissances sur les <b>376 espèces « Qualité recherche »</b> de la commune : 4 niveaux progressifs du plus facile aux <i>Trésors rares</i>, défi en 10 questions et carnet personnel.</p>
+              <p>Testez vos connaissances sur les <b>376 espèces « Qualité recherche »</b> de la commune : 5 niveaux progressifs (de <i>Découverte débutant</i> à <i>Expert</i> + <i>Trésors protégés</i>), défi en 10 questions et carnet personnel.</p>
             </div>
             <Link className="btn" to="/quiz">Jouer au quiz &rarr;</Link>
           </div>
@@ -130,16 +129,16 @@ export default function HomePage() {
         </div>
         <div className="grid3">
           <div className="sp-card">
-            <div className="sp-img"><img src="assets/showcase/milvus_milvus.jpg" alt="Le Milan royal" loading="lazy" /></div>
+            <div className="sp-img"><img src="assets/showcase/milvus_milvus.jpg" alt="Le Milan royal" /></div>
             <div className="sp-body">
               <span className="sp-tag">1er ex æquo • PNA • Vulnérable FR</span>
               <h4>Le Milan royal</h4>
               <div className="sp-sci">Milvus milvus • 3 obs. Qualité recherche</div>
-              <p>Grand rapace protégé en France et en Europe (Plan national d&apos;actions en cours), vulnérable sur les Listes Rouges France et Grand Est. Photo : Dr. Sven Gippner (CC BY).</p>
+              <p>Grand rapace protégé en France et en Europe (Plan national d&apos;actions en cours), vulnérable sur les Listes Rouges France et Grand Est. Photo : Tim Sträter (CC BY 2.0).</p>
             </div>
           </div>
           <div className="sp-card">
-            <div className="sp-img"><img src="assets/showcase/bombina_variegata.jpg" alt="Le Sonneur à ventre jaune" loading="lazy" /></div>
+            <div className="sp-img"><img src="assets/showcase/bombina_variegata.jpg" alt="Le Sonneur à ventre jaune" /></div>
             <div className="sp-body">
               <span className="sp-tag">1er ex æquo • PNA • Directive Habitats</span>
               <h4>Le Sonneur à ventre jaune</h4>
@@ -148,7 +147,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="sp-card">
-            <div className="sp-img"><img src="assets/showcase/lycaena_dispar.jpg" alt="Le Cuivré des marais" loading="lazy" /></div>
+            <div className="sp-img"><img src="assets/showcase/lycaena_dispar.jpg" alt="Le Cuivré des marais" /></div>
             <div className="sp-body">
               <span className="sp-tag">3e rang • PNA • Directive Habitats</span>
               <h4>Le Cuivré des marais</h4>
@@ -157,7 +156,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="sp-card">
-            <div className="sp-img"><img src="assets/showcase/circus_cyaneus.jpg" alt="Le Busard Saint-Martin" loading="lazy" /></div>
+            <div className="sp-img"><img src="assets/showcase/circus_cyaneus.jpg" alt="Le Busard Saint-Martin" /></div>
             <div className="sp-body">
               <span className="sp-tag">4e rang • Oiseaux Annexe I • En danger Grand Est</span>
               <h4>Le Busard Saint-Martin</h4>
@@ -166,7 +165,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="sp-card">
-            <div className="sp-img"><img src="assets/showcase/proserpinus_proserpina.jpg" alt="Le Sphinx de l'épilobe" loading="lazy" /></div>
+            <div className="sp-img"><img src="assets/showcase/proserpinus_proserpina.jpg" alt="Le Sphinx de l'épilobe" /></div>
             <div className="sp-body">
               <span className="sp-tag">5e rang • Protégé FR &amp; Europe • Directive Habitats</span>
               <h4>Le Sphinx de l&apos;épilobe</h4>
@@ -175,7 +174,7 @@ export default function HomePage() {
             </div>
           </div>
           <div className="sp-card">
-            <div className="sp-img"><img src="assets/showcase/stethophyma_grossum.jpg" alt="Le Criquet ensanglanté" loading="lazy" /></div>
+            <div className="sp-img"><img src="assets/showcase/stethophyma_grossum.jpg" alt="Le Criquet ensanglanté" /></div>
             <div className="sp-body">
               <span className="sp-tag">6e rang • ZNIEFF Lorraine • Zones humides</span>
               <h4>Le Criquet ensanglanté</h4>
@@ -224,7 +223,7 @@ export default function HomePage() {
             <img src="assets/commune/milieu_foret.jpg" alt="Boisements de feuillus et lisières forestières" loading="lazy" />
             <div className="hab-card-body">
               <div>
-                <h4>Boisements &amp; vieux chênes</h4>
+                <h4>Boisements &amp; bosquets</h4>
                 <p>Sous-bois de feuillus, lisières et bois mort abritent pics, chauves-souris, champignons et grands coléoptères.</p>
               </div>
               <span className="hab-card-link">Voir l&apos;habitat &rarr;</span>
@@ -247,8 +246,18 @@ export default function HomePage() {
           </div>
         </div>
 
+        <div className="agir-home-band">
+          <div style={{ flex: '1 1 540px', maxWidth: '780px' }}>
+            <h2>🏡 Agir en faveur de la biodiversité au jardin</h2>
+            <p>
+              Haie morte ou plessée, mare naturelle, nichoirs LPO, gîtes à hérisson ou belette, muret de pierres sèches, hôtel à insectes, herbe haute, fleurs locales et compost : découvrez <b>12 actions concrètes</b> expliquées pas à pas pour attirer la faune sauvage chez vous.
+            </p>
+          </div>
+          <Link className="btn" to="/agir" style={{ whiteSpace: 'nowrap' }}>Découvrir les 12 actions &rarr;</Link>
+        </div>
+
         <div className="sec-hdr">
-          <h2>Guides PDF, Dossier Mairie &amp; Données à Télécharger</h2>
+          <h2>Dossier</h2>
           <p>Ressources imprimables pour les promenades, les écoles, les naturalistes et la gestion communale.</p>
         </div>
         <div className="docs-grid">

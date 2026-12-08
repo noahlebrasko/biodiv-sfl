@@ -1,0 +1,456 @@
+[
+  {
+    "id": "haie-morte-plessage",
+    "num": "01",
+    "key": "01_haie_morte",
+    "title": "Haie morte (haie de Benjes) & haie plessée",
+    "cat": "Refuges & gîtes",
+    "season": "Automne / Hiver",
+    "effort": "Facile • 0 €",
+    "summary": "Valoriser ses branches de taille pour bâtir une clôture écologique ou tresser une haie vivante impénétrable aux prédateurs.",
+    "howItWorks": "La haie sèche (ou haie de Benjes) empile des rameaux entre deux rangées de piquets. Elle crée instantanément un corridor abrité du vent et du froid où se réfugient hérissons, troglodytes, amphibiens et carabes. En se décomposant, le bois enrichit le sol en humus tandis que les fientes des oiseaux perchés y sèment naturellement aubépines, sureaux et ronces : la haie morte devient peu à peu une haie vive. Le plessage complète ce principe sur une haie vivante existante en entaillant à mi-bois et en couchant les jeunes tiges à l'horizontale entre des pieux : la sève continue de circuler et de nouveaux rejets denses repoussent verticalement.",
+    "steps": [
+      "Plantez deux rangs parallèles de piquets de châtaignier ou robinier espacés de 40 à 60 cm (hauteur finale 1 à 1,4 m).",
+      "Déposez au fond les grosses branches puis empilez progressivement vos tailles de haie et feuilles mortes (uniquement bois sain, pas de thuya ni de laurier-cerise en grande masse).",
+      "Pour le plessage d'une haie vive (novembre à février hors gel) : entailler en biais les jeunes branches de noisetier, charme ou aubépine au tiers du tronc, les coucher à 35-45° en les tressant autour des pieux vivants ou secs.",
+      "Laissez des passages au ras du sol tous les quelques mètres pour le hérisson."
+    ],
+    "pitfalls": "Ne brûlez pas vos branches (interdit et destructeur) et ne tassez pas exagérément la base : les cavités aérées entre les bois sont vitales pour la petite faune. Évitez d'y jeter des plantes envahissantes grainées (renouée du Japon, buddléia).",
+    "species": [
+      {
+        "name": "Hérisson commun",
+        "slug": "01_herisson_commun"
+      },
+      {
+        "name": "Grand Abax",
+        "slug": "67_grand_abax"
+      },
+      {
+        "name": "Aubépine monogyne",
+        "slug": "74_aubepine_monogyne"
+      },
+      {
+        "name": "Botys du sureau",
+        "slug": "63_botys_du_sureau"
+      }
+    ],
+    "img": "assets/actions/01_haie_morte.jpg",
+    "credit": "Si Griffiths, CC BY-SA 3.0"
+  },
+  {
+    "id": "mare-naturelle",
+    "num": "02",
+    "key": "02_mare",
+    "title": "Creuser une mare naturelle ou un petit point d'eau",
+    "cat": "Eau, haies & sol",
+    "season": "Automne / Hiver",
+    "effort": "Modéré • 1 à 2 jours",
+    "summary": "Même une mini-mare de 2 m² sans poissons devient en quelques semaines un aimant à libellules, tritons, grenouilles et oiseaux.",
+    "howItWorks": "Dans un jardin sec, l'eau manque cruellement en été. Une mare conçue par paliers crée plusieurs micro-climats : une plage en pente douce qui réchauffe vite pour les larves et sert d'abreuvoir sans risque de noyade, des herbiers peu profondément immergés où les tritons et libellules pondent, et une fosse centrale (80 cm à 1 m) qui reste hors gel en hiver pour les amphibiens et invertébrés aquatiques. Les plantes oxygénantes et palustres absorbent l'excès de nitrates et empêchent le verdissement de l'eau.",
+    "steps": [
+      "Choisissez un secteur recevant 5 à 6 h de soleil par jour, éloigné des grands arbres caducs (pour limiter l'accumulation de feuilles en automne).",
+      "Creusez en terrasses avec au moins une berge en pente très douce (10 à 30 %) et une zone refuge profonde à 80-100 cm.",
+      "Si le sol n'est pas très argileux, posez un feutre géotextile puis une bâche EPDM (durable et inerte pour la faune, sans PVC) ; remplissez à l'eau de pluie.",
+      "Plantez local en paniers de terre pauvre/grave (jamais de terreau riche !) : Callitriche ou Myriophylle (oxygénants), Iris des marais, Menthe aquatique et Reine-des-prés sur les bords."
+    ],
+    "pitfalls": "N'introduisez JAMAIS de poissons (même des poissons rouges) : ils dévorent œufs d'amphibiens, têtards, larves de tritons et de libellules. N'ajoutez aucun produit antialgues ni engrais, et bannissez les berges verticales sans rampe de sortie (mortelles pour le hérisson).",
+    "species": [
+      {
+        "name": "Sonneur à ventre jaune",
+        "slug": "13_sonneur_ventre_jaune"
+      },
+      {
+        "name": "Crossope aquatique",
+        "slug": "02_crossope_aquatique"
+      },
+      {
+        "name": "Reine-des-prés",
+        "slug": "50_reine_des_pres"
+      },
+      {
+        "name": "Laîche des marais",
+        "slug": "48_laiche_marais"
+      }
+    ],
+    "img": "assets/actions/02_mare.jpg",
+    "credit": "Arnaud 25, CC BY-SA 3.0"
+  },
+  {
+    "id": "nichoirs-oiseaux",
+    "num": "03",
+    "key": "03_nichoir",
+    "title": "Installer des nichoirs adaptés (mésanges, rougequeue, hirondelles…)",
+    "cat": "Oiseaux",
+    "season": "Automne / Fin d'hiver",
+    "effort": "Facile • 1 h",
+    "summary": "Un bon diamètre de trou d'envol ou un modèle semi-ouvert pallie la raréfaction des vieux arbres creux et sauve des nichées.",
+    "howItWorks": "De nombreux oiseaux cavernicoles ne creusent pas leur propre nid : ils dépendent de vieilles loges de pics ou de cavités sous toitures, aujourd'hui bouchées par l'isolation moderne et l'abattage des vieux fruitiers. Le diamètre du trou sélectionne exactement l'espèce qui peut entrer tout en bloquant les concurrents plus gros et les prédateurs (geais, pies). Posé dès l'automne ou février, le nichoir sert aussi d'abri nocturne contre le gel hivernal avant la ponte de printemps.",
+    "steps": [
+      "Choisissez le bon modèle en bois brut non traité (chêne, mélèze ou douglas épais 15-20 mm) : trou Ø 26-28 mm pour Mésange bleue ; Ø 32 mm pour Mésange charbonnière, Moineau ou Torcol fourmilier ; façade semi-ouverte pour Rougequeue noir, Rougegorge et Gobemouche gris ; coupelles en argile/bois de ciment fixées haut sous avancée de toit pour l'Hirondelle de fenêtre (ou planchette dans une grange ouverte pour l'Hirondelle rustique).",
+      "Orientez le trou vers l'Est ou le Sud-Est (soleil doux du matin, à l'abri des pluies d'Ouest et de la canicule de l'après-midi), légèrement incliné vers l'avant.",
+      "Fixez entre 2 et 4 m de haut hors d'atteinte des chats (jamais de petit perchoir sous le trou !), à 20-40 m d'intervalle entre nichoirs d'une même espèce.",
+      "Nettoyez une fois par an en octobre-novembre à l'eau chaude et à la brosse (sans javel) pour éliminer puces et vieux matériaux."
+    ],
+    "pitfalls": "Ne mettez JAMAIS de perchoir devant l'entrée (inutile aux oiseaux, c'est un appui rêvé pour les chats et les pies). N'utilisez pas de nichoir en bois fin décoratif, plastique ou exposé plein sud au soleil brûlant.",
+    "species": [
+      {
+        "name": "Mésange bleue",
+        "slug": "08_mesange_bleue"
+      },
+      {
+        "name": "Torcol fourmilier",
+        "slug": "59_torcol_fourmilier"
+      },
+      {
+        "name": "Chouette effraie",
+        "slug": "11_chouette_effraie"
+      },
+      {
+        "name": "Pic vert",
+        "slug": "09_pic_vert"
+      }
+    ],
+    "img": "assets/actions/03_nichoir.jpg",
+    "credit": "Loggediteur, CC BY-SA 3.0 de"
+  },
+  {
+    "id": "gites-mammiferes",
+    "num": "04",
+    "key": "04_gite_mammifere",
+    "title": "Installer des gîtes à mammifères (hérisson, belette, muscardin…)",
+    "cat": "Refuges & gîtes",
+    "season": "Automne / Toute l'année",
+    "effort": "Modéré • 1 à 2 h",
+    "summary": "Offrir un abri sûr hors gel et hors d'atteinte des prédateurs pour l'hibernation du hérisson ou la mise bas des petits mammifères.",
+    "howItWorks": "En hiver, le hérisson abaisse sa température corporelle et hiberne de novembre à mars-avril dans un gîte sec à température stable ; la moindre inondation ou intrusion d'un chien ou renard lui coûte sa survie. Pour la belette ou le muscardin, la présence de tunnels étroits ou d'entrées orientées contre le tronc empêche les oiseaux ou chats de squatter l'abri tout en leur fournissant un poste de repos idéal près de leurs terrains de chasse.",
+    "steps": [
+      "Gîte à hérisson (recommandations LPO/SFEPM) : caisse en bois brut non traité (chambre intérieure ~40 × 30 × 25 cm) posée dans un recoin calme sous haie ou tas de branches, dotée d'un couloir d'entrée en chicane / angle droit de 10 × 10 à 12 × 12 cm pour bloquer les pattes des chats et chiens.",
+      "Garnissez partiellement l'intérieur de feuilles sèches et recouvrez l'abri de branches et tuiles pour l'isoler de la pluie ; ouvrez des passages de 13 × 13 cm sous vos clôtures pour qu'il circule entre jardins.",
+      "Gîte à belette : caisse étroite au sol contre un muret ou une haie (bois 15-20 mm) avec un trou calibré à Ø 2,5 cm laissant passer la belette mais aucun chat ni rat adulte.",
+      "Gîte à muscardin (en lisière ou grande haie dense à noisetiers/ronces) : nichoir fermé de ~17 × 13 × 38 cm fixé entre 1,5 et 3 m de hauteur avec l'entrée (Ø ~3 cm) tournée VERS LE TRONC, laissant juste 2-3 cm de passage."
+    ],
+    "pitfalls": "Ne nourrissez jamais le hérisson avec du lait de vache ou du pain (mortels pour sa digestion !). Ne dérangez surtout pas un gîte occupé en hiver pendant l'hibernation.",
+    "species": [
+      {
+        "name": "Hérisson commun",
+        "slug": "01_herisson_commun"
+      },
+      {
+        "name": "Belette d'Europe",
+        "slug": "05_belette_europe"
+      },
+      {
+        "name": "Blaireau européen",
+        "slug": "03_blaireau_europeen"
+      },
+      {
+        "name": "Orvet fragile",
+        "slug": "60_orvet_fragile"
+      }
+    ],
+    "img": "assets/actions/04_gite_mammifere.jpg",
+    "credit": "Kolforn, CC BY-SA 4.0"
+  },
+  {
+    "id": "bois-mort-au-sol",
+    "num": "05",
+    "key": "05_bois_mort",
+    "title": "Laisser du bois mort au sol (souches, bûches, tas de branches)",
+    "cat": "Eau, haies & sol",
+    "season": "Toute l'année",
+    "effort": "Très facile • 0 €",
+    "summary": "Près d'un quart de la biodiversité forestière dépend du bois en décomposition : un simple tas de bûches fait naître tout un micro-écosystème.",
+    "howItWorks": "C'est le cycle du bois mort dit « saproxylique ». Champignons lignivores (tramètes, amadouvier) et bactéries attendrissent d'abord le bois ; ils ouvrent la voie aux larves de longicornes, lucanes et cétoines qui digèrent la cellulose pendant plusieurs années avant de devenir insectes adultes. À leur tour, ces larves et cloportes attirent carabes prédateurs, orvets, hérissons et pics, tout en restituant lentement l'azote et le carbone organique à la terre du jardin.",
+    "steps": [
+      "Conservez les vieilles souches en place (plutôt que de les dessoucher) ou enterrez partiellement à la verticale quelques grosses bûches de feuillus (chêne, hêtre, charme, saule, fruitiers).",
+      "Aménagez un tas de bois mixte (grosses bûches en bas, branches moyennes au-dessus) dans un angle calme à mi-ombre.",
+      "Laissez l'écorce en place : l'espace humide entre l'écorce décollée et le bois abrite spécifiquement carabes noirs, araignées des fissures et larves d'insectes."
+    ],
+    "pitfalls": "Ne traitez jamais le bois et ne passez pas le coupe-bordures au ras des tas de bois (risque de blesser orvets et amphibiens tapis dans l'herbe fraîche).",
+    "species": [
+      {
+        "name": "Petit Capricorne",
+        "slug": "24_petit_capricorne"
+      },
+      {
+        "name": "Tramète versicolore",
+        "slug": "54_tramete_versicolore"
+      },
+      {
+        "name": "Grand Abax",
+        "slug": "67_grand_abax"
+      },
+      {
+        "name": "Épeire des fissures",
+        "slug": "42_epeire_fissures"
+      }
+    ],
+    "img": "assets/actions/05_bois_mort.jpg",
+    "credit": "Krishna k. sahh, CC0"
+  },
+  {
+    "id": "coin-herbe-haute",
+    "num": "06",
+    "key": "06_herbe_haute",
+    "title": "Laisser un coin de jardin en herbe haute (gestion différenciée)",
+    "cat": "Insectes & fleurs",
+    "season": "Printemps à automne",
+    "effort": "Très facile • 0 €",
+    "summary": "Moins tondre une parcelle (ou seulement 1 à 2 fois par an) permet à des dizaines de fleurs sauvages, papillons et grillons d'accomplir leur cycle.",
+    "howItWorks": "Une pelouse tondue ras chaque semaine est un « désert vert » où aucune plante ne fleurit et où les insectes n'ont ni nectar ni abri. En laissant pousser une zone dédiée (ou en ne tondant qu'une allée sinueuse pour circuler), on restaure une véritable micro-prairie : graminées, trèfles, marguerites, oseilles et orties montent à fleurs puis à graines, offrant nourriture aux chenilles (Paon-du-jour, Vulcain, Myrtil), terrains de chasse aux araignées-crabes et cachette fraîche aux orvets et criquets.",
+    "steps": [
+      "Délimitez clairement la zone refuge (20 % du jardin ou simplement une bande le long d'une haie ou d'un mur) en tondant proprement une allée de circulation pour montrer qu'il s'agit d'un choix esthétique et écologique.",
+      "Pratiquez une fauche tardive (une seule fois en fin d'été ou automne, parfois une seconde légère en sortie d'hiver) avec une faux, un taille-haie haut ou une tondeuse réglée haut.",
+      "Fauchez toujours du centre vers les bords (fauche centrifuge) pour laisser la faune s'échapper vers la haie, puis laissez sécher le foin 2 jours avant de le ramasser afin de ne pas enrichir le sol (un sol maigre donne davantage de fleurs)."
+    ],
+    "pitfalls": "Évitez le broyeur à fléaux ou le robot tondeuse la nuit : ce dernier blesse mortellement hérissons, grenouilles et orvets qui sortent chasser au crépuscule (programmez toujours un éventuel robot uniquement en plein jour !).",
+    "species": [
+      {
+        "name": "Vulcain",
+        "slug": "61_vulcain"
+      },
+      {
+        "name": "Grande Ortie",
+        "slug": "47_grande_ortie"
+      },
+      {
+        "name": "Bugle rampante",
+        "slug": "73_bugle_rampante"
+      },
+      {
+        "name": "Araignée Napoléon",
+        "slug": "44_synema_globosum"
+      }
+    ],
+    "img": "assets/actions/06_herbe_haute.jpg",
+    "credit": "Jeff Buck, CC BY-SA 2.0"
+  },
+  {
+    "id": "hotel-insectes",
+    "num": "07",
+    "key": "07_hotel_insectes",
+    "title": "Disposer des hôtels à insectes bien conçus (bûches percées, tiges…)",
+    "cat": "Insectes & fleurs",
+    "season": "Fin d'hiver / Printemps",
+    "effort": "Facile • 1 à 2 h",
+    "summary": "Remplacer les abris gadgets du commerce par des bûches de bois dur bien percées et des tiges creuses vraiment occupées par les abeilles solitaires.",
+    "howItWorks": "Les abeilles solitaires (osmies, mégachiles) et guêpes maçonnes ne vivent pas en ruche et ne piquent quasiment jamais : au printemps, chaque femelle cherche un tunnel cylindrique déjà percé pour y empiler 5 à 10 cellules de pollen et d'œufs séparées par des cloisons de boue sèche ou de feuilles découpées. L'hiver, les larves y achèvent leur métamorphose au sec avant d'émerger l'année suivante et de polliniser pommiers, pruniers et cerisiers du jardin.",
+    "steps": [
+      "Choisissez une bûche de feuillu dur bien sec (chêne, frêne, hêtre, fruitier — JAMAIS de résineux plein de résine ni de bois traité/verni) et percez les trous PERPENDICULAIREMENT aux fibres sur le côté du rondin (jamais en face sur les cernes où le bois se fendille en séchant).",
+      "Variez les diamètres de 2 à 10 mm sur au moins 10 à 14 cm de profondeur sans traverser, en ponçant parfaitement l'entrée des trous pour qu'aucune écharde ne déchire les ailes.",
+      "Ajoutez des tiges creuses (bambou, roseau, 15 cm, nœud fermé au fond) et des tiges à moelle (ronce, sureau, framboisier) + un caisson grillagé à feuilles/paille pour les chrysopes (anti-pucerons).",
+      "Orientez plein Sud ou Sud-Est au soleil matinal, protégé par un toit étanche débordant, à 40 cm–1,5 m du sol et à proximité immédiate de fleurs sauvages."
+    ],
+    "pitfalls": "Méfiez-vous des hôtels bon marché du commerce souvent trop peu profonds (< 6 cm), percés à contresens, pleins d'échardes ou bourrés de pommes de pin inutilisées. Mieux vaut 3 simples fagots de tiges et une bonne bûche percée qu'un grand palace mal conçu !",
+    "species": [
+      {
+        "name": "Osmie cornue",
+        "slug": "36_osmie_cornue"
+      },
+      {
+        "name": "Andrène pattes-d'or",
+        "slug": "35_andrene_pattes_or"
+      },
+      {
+        "name": "Bourdon grisé",
+        "slug": "34_bourdon_grise"
+      },
+      {
+        "name": "Syrphe ceinturé",
+        "slug": "31_syrphe_ceinture"
+      }
+    ],
+    "img": "assets/actions/07_hotel_insectes.jpg",
+    "credit": "Andrew Curtis, CC BY-SA 2.0"
+  },
+  {
+    "id": "mangeoire-abreuvoir-eau",
+    "num": "08",
+    "key": "08_mangeoire_eau",
+    "title": "Installer mangeoire en hiver et coupelle d'eau l'été",
+    "cat": "Oiseaux",
+    "season": "Hiver (graines) • Été (eau)",
+    "effort": "Très facile • 15 min",
+    "summary": "Aider les passereaux à passer les vagues de gel hivernales tout en prévenant les maladies, puis offrir un point d'eau vital en période sèche.",
+    "howItWorks": "En hiver, la durée du jour diminue et le sol gelé cache graines et insectes : une petite mésange peut perdre jusqu'à 10 % de son poids en une seule nuit glaciale. L'apport de graines riches en lipides augmente nettement sa survie hivernale. À l'inverse, dès le printemps, les adultes nourrissent leurs poussins d'insectes (chenilles, pucerons) et les graines doivent cesser ; en été, c'est une simple coupelle d'eau peu profonde posée avec quelques cailloux qui sauve oiseaux en plein vol ET abeilles ou hérissons de la déshydratation.",
+    "steps": [
+      "Nourrissage uniquement de novembre/premières gelées à fin mars : privilégiez les graines de tournesol noir décortiquées ou non, noix, noisettes non salées et graisse végétale SANS huile de palme (ni filet plastique qui coince les pattes !).",
+      "Nettoyez et désinfectez la mangeoire chaque semaine à l'eau chaude + savon noir ou vinaigre blanc ; privilégiez des silos verticaux où les oiseaux ne piétinent pas les graines.",
+      "Toute l'année et surtout de mai à septembre : posez une coupelle ou soucoupe large peu profonde (2 à 4 cm d'eau max) garnie de 2 ou 3 pierres ou billes d'argile affleurantes comme îlots pour éviter la noyade des insectes.",
+      "Renouvelez l'eau tous les 1 à 2 jours l'été pour qu'elle reste saine et sans larves de moustiques."
+    ],
+    "pitfalls": "Ne donnez JAMAIS de pain, biscottes, lait ou restes salés/cuits aux oiseaux (mortels). En cas de découverte d'oiseau malade/prostré (trichomonose chez les verdiers ou salmonellose), stoppez immédiatement le nourrissage pendant 3 à 4 semaines et désinfectez tout.",
+    "species": [
+      {
+        "name": "Mésange bleue",
+        "slug": "08_mesange_bleue"
+      },
+      {
+        "name": "Grive musicienne",
+        "slug": "12_grive_musicienne"
+      },
+      {
+        "name": "Pie bavarde",
+        "slug": "07_pie_bavarde"
+      },
+      {
+        "name": "Osmie cornue",
+        "slug": "36_osmie_cornue"
+      }
+    ],
+    "img": "assets/actions/08_mangeoire_eau.jpg",
+    "credit": "Kolforn, CC BY-SA 4.0"
+  },
+  {
+    "id": "muret-pierres-seches",
+    "num": "09",
+    "key": "09_muret",
+    "title": "Monter un muret avec des pierres sèches du jardin",
+    "cat": "Refuges & gîtes",
+    "season": "Automne / Printemps",
+    "effort": "Modéré • 1 journée",
+    "summary": "Un simple empilement de pierres calcaires ou moellons sans ciment crée un radiateur naturel et un labyrinthe d'abris recherché par lézards et auxiliaires.",
+    "howItWorks": "La pierre sèche possède une forte inertie thermique : dès les premiers rayons du soleil, elle se réchauffe lentement et restitue la chaleur jusqu'au crépuscule, permettant aux reptiles à sang froid (lézard des murailles, orvet) d'atteindre leur température d'activité. Les dizaines de fentes sèches, fraîches et profondes qui s'enfoncent au cœur du mur abritent carabes, araignées, osmies maçonnes, cloportes et lézards hors d'atteinte des prédateurs et du gel.",
+    "steps": [
+      "Choisissez un emplacement bien ensoleillé (idéalement orienté Sud ou Sud-Est) sur sol stable légèrement décaissé sur 10 cm et calé avec un lit de gravier drainant.",
+      "Empilez les pierres SANS ciment ni mortier en croisant bien les joints et en gardant un très léger fruit (inclinaison des faces vers l'intérieur) pour assurer la stabilité mécanique.",
+      "Posez les pierres les plus lourdes et plates à la base, comblez le cœur de cailloux tout en ménageant des fentes vers l'extérieur, et couronnez par de larges dalles plates (postes d'insolation pour les lézards).",
+      "Vous pouvez glisser quelques poches de terre pauvre au sommet pour accueillir sédums sauvages, orpins et thyms très mellifères."
+    ],
+    "pitfalls": "Le mortier/ciment bouche toutes les fentes et ruine 95 % de l'intérêt écologique d'un mur. Ne rejoignez jamais un vieux mur de pierre sèche au ciment !",
+    "species": [
+      {
+        "name": "Orvet fragile",
+        "slug": "60_orvet_fragile"
+      },
+      {
+        "name": "Escargot petit-gris",
+        "slug": "72_escargot_petit_gris"
+      },
+      {
+        "name": "Dysdère rouge",
+        "slug": "45_dysdera_crocata"
+      },
+      {
+        "name": "Lierre grimpant",
+        "slug": "77_lierre_grimpant"
+      }
+    ],
+    "img": "assets/actions/09_muret.jpg",
+    "credit": "nick macneill, CC BY-SA 2.0"
+  },
+  {
+    "id": "haie-sauvage-locale",
+    "num": "10",
+    "key": "10_haie_sauvage",
+    "title": "Planter une haie sauvage d'essences locales diversifiées",
+    "cat": "Eau, haies & sol",
+    "season": "Novembre à mars (hors gel)",
+    "effort": "Modéré • 1/2 journée",
+    "summary": "Remplacer thuyas et lauriers-cerises stériles par un mélange lorrain de 6 à 10 essences indigènes fleuries, fruitières et refuges à nids.",
+    "howItWorks": "Une haie monospécifique exotique (thuya, cyprès de Leyland, laurier-cerise) n'héberge presque aucun insecte local car notre faune n'a pas coévolué avec sa chimie foliaire. À l'inverse, une haie champêtre multi-essences échelonne floraisons (saule dès mars, prunellier en avril, aubépine et cornouiller en mai, troène en juin) et fructifications (merisier l'été, cornouiller et églantier l'automne, aubépine l'hiver), abritant des centaines d'espèces d'insectes qui nourrissent chauves-souris et passereaux.",
+    "steps": [
+      "Choisissez des jeunes plants en racines nues labellisés « Végétal Local » (Grand Est) : ils reprennent mieux, coûtent peu cher et sont parfaitement adaptés aux hivers et sols de Moselle.",
+      "Mélangez au moins 6 à 10 espèces locales en quinconce sur 1 ou 2 rangs (espacement 80 cm–1 m) : charme, érable champêtre, noisetier, aubépine monogyne, prunellier, cornouiller sanguin, viorne obier, troène commun, sureau noir, saule marsault, églantier.",
+      "Plantez entre fin novembre et mars hors période de gel, pralinez les racines et paillez généreusement le pied (BRF, feuilles, paille) pour garder la fraîcheur sans herbicide.",
+      "Ne taillez pas chaque année au cordeau et JAMAIS entre mars et fin août (période de nidification) : une taille douce tous les 3 à 4 ans permet fleurs et baies."
+    ],
+    "pitfalls": "Évitez les bâches plastiques noires au pied (qui étouffent la vie du sol et finissent en micro-plastiques). Renseignez-vous auprès du Pacte Haie / Grand Est pour d'éventuelles aides aux plantations champêtres.",
+    "species": [
+      {
+        "name": "Pie-grièche écorcheur",
+        "slug": "57_pie_grieche_ecorcheur"
+      },
+      {
+        "name": "Aubépine monogyne",
+        "slug": "74_aubepine_monogyne"
+      },
+      {
+        "name": "Cornouiller sanguin",
+        "slug": "75_cornouiller_sanguin"
+      },
+      {
+        "name": "Saule marsault",
+        "slug": "52_saule_marsault"
+      }
+    ],
+    "img": "assets/actions/10_haie_sauvage.jpg",
+    "credit": "Graham Horn, CC BY-SA 2.0"
+  },
+  {
+    "id": "semer-prairie-fleurie",
+    "num": "11",
+    "key": "11_prairie_fleurie",
+    "title": "Semer des fleurs sauvages locales (prairie fleurie)",
+    "cat": "Insectes & fleurs",
+    "season": "Sept.–Oct. (ou avril)",
+    "effort": "Facile • 2 h",
+    "summary": "Créer une bande ou un massif de plantes sauvages vivaces indigènes produisant véritablement pollen et nectar toute la belle saison.",
+    "howItWorks": "Contrairement aux fleurs horticoles à pétales doubles (souvent stériles et sans nectar), les fleurs sauvages indigènes ont des formes adaptées aux langues et mandibules de nos abeilles solitaires, bourdons, syrphes et papillons locaux. En semant des espèces adaptées au sol lorrain, on garantit aussi les plantes-hôtes exactes dont dépendent les chenilles (lotiers, centaurées, marguerites, achillées, gaillets, carotte sauvage).",
+    "steps": [
+      "Choisissez un mélange certifié « Végétal Local » ou fleurs sauvages vivaces de Lorraine (éviter les sachets bon marché « jachère fleurie » remplis d'annuelles exotiques comme les cosmos qui disparaissent en un an).",
+      "Préparez un lit de semence fin sur un sol PAUVRE (n'apportez ni terreau riche ni engrais : la fertilité profite aux orties et chénopodes étouffants). Pratiquez un « faux semis » 2 semaines avant pour éliminer les mauvaises herbes germées.",
+      "Semez de préférence en septembre-octobre (le froid hivernal lève la dormance naturelle des graines vivaces), ratissez très légèrement en surface et tassez au rouleau sans enfouir.",
+      "La première année, soyez patient : beaucoup de vivaces font d'abord leurs racines avant d'exploser en fleurs la deuxième année."
+    ],
+    "pitfalls": "Ne semez jamais dans un vieux gazon non travaillé (les graines ne touchent pas la terre et meurent) et méfiez-vous des mélanges incluant des plantes potentiellement envahissantes comme le solidage du Canada ou le lupin.",
+    "species": [
+      {
+        "name": "Belle-Dame",
+        "slug": "66_belle_dame"
+      },
+      {
+        "name": "Charançon de la carotte",
+        "slug": "69_charancon_carotte"
+      },
+      {
+        "name": "Bourdon grisé",
+        "slug": "34_bourdon_grise"
+      },
+      {
+        "name": "Petit Sphinx de la Vigne",
+        "slug": "19_petit_sphinx_vigne"
+      }
+    ],
+    "img": "assets/actions/11_prairie_fleurie.jpg",
+    "credit": "Steve Garvie, CC BY-SA 2.0"
+  },
+  {
+    "id": "installer-compost",
+    "num": "12",
+    "key": "12_compost",
+    "title": "Installer un compost au jardin (refuge du sol vivant)",
+    "cat": "Eau, haies & sol",
+    "season": "Toute l'année",
+    "effort": "Facile • 1 h",
+    "summary": "Transformer épluchures et tontes en or noir gratuit pour le potager tout en créant un haut lieu de vie pour vers, cétoines dorées et orvets.",
+    "howItWorks": "Un compost posé directement sur la terre nue est une véritable cité biologique. Des milliards de bactéries, champignons, collemboles, vers épigés (Eisenia) et cloportes recyclent les déchets végétaux en humus fertile. La douce chaleur dégagée par la fermentation attire fréquemment les pontes de Cétoine dorée (gros ver blanc potelé à petites pattes et gros arrière-train, totalement bénéfique : il ne mange jamais de racines vivantes mais uniquement le bois pourrissant !), ainsi que l'Orvet et le Hérisson venus chasser limaces et vers.",
+    "steps": [
+      "Installez un bac ouvert (palettes de récupération non traitées ou composteur ajouré) directement sur la terre nue à mi-ombre pour que vers de terre et micro-faune remontent librement.",
+      "Équilibrez à chaque apport matières « vertes » azotées et humides (épluchures de légumes, tontes en fine couche) avec autant de matières « brunes » carbonées et sèches (feuilles mortes, broyat de branches, carton brun brut, paille).",
+      "Aérez doucement de temps en temps et vérifiez l'humidité (comme une éponge essorée : ni sec poussiéreux ni gorgé d'eau malodorante).",
+      "Avant de brasser ou de prélever le compost mûr, procédez délicatement avec une fourche à dents plates ou à la main pour épargner les larves de cétoines (remettez-les dans le compost frais !) et les orvets."
+    ],
+    "pitfalls": "Ne jetez jamais viandes, poissons, produits laitiers ni plantes malades, et n'utilisez pas une bêche tranchante à l'aveugle dans un tas de compost susceptible d'abriter orvets ou hérissons.",
+    "species": [
+      {
+        "name": "Orvet fragile",
+        "slug": "60_orvet_fragile"
+      },
+      {
+        "name": "Dysdère rouge",
+        "slug": "45_dysdera_crocata"
+      },
+      {
+        "name": "Hérisson commun",
+        "slug": "01_herisson_commun"
+      },
+      {
+        "name": "Coprin chevelu",
+        "slug": "53_coprin_chevelu"
+      }
+    ],
+    "img": "assets/actions/12_compost.jpg",
+    "credit": "Richard Sutcliffe, CC BY-SA 2.0"
+  }
+]

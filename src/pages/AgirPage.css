@@ -1,0 +1,331 @@
+/* Actions en faveur de la biodiversité au jardin */
+.agir-wrap {
+  max-width: 1220px;
+  margin: 0 auto;
+  padding: 26px 18px 56px;
+}
+
+.agir-intro-band {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-left: 6px solid #15803d;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.04);
+  font-size: 14.5px;
+  color: #334155;
+}
+
+.agir-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.agir-chip {
+  border: 1.5px solid #cbd5e1;
+  background: #fff;
+  color: #1e293b;
+  border-radius: 22px;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.agir-chip:hover {
+  border-color: #2d6a4f;
+  background: #ecfdf5;
+}
+
+.agir-chip.active {
+  background: #1b4332;
+  border-color: #1b4332;
+  color: #fff;
+}
+
+.agir-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+  gap: 20px;
+}
+
+@media (max-width: 440px) {
+  .agir-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.agir-card {
+  background: #fff;
+  border: 1px solid #cbd5e1;
+  border-radius: 15px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
+  transition: transform 0.16s, border-color 0.16s, box-shadow 0.16s;
+  cursor: pointer;
+}
+
+.agir-card:hover {
+  transform: translateY(-3px);
+  border-color: #15803d;
+  box-shadow: 0 10px 24px rgba(20, 83, 45, 0.12);
+}
+
+.agir-photo {
+  position: relative;
+  height: 200px;
+  background: #e2e8f0;
+  overflow: hidden;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.agir-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.agir-num {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: rgba(20, 83, 45, 0.9);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 3px 9px;
+  border-radius: 12px;
+  letter-spacing: 0.4px;
+}
+
+.agir-cred {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  background: rgba(15, 23, 42, 0.72);
+  color: #f8fafc;
+  font-size: 10px;
+  padding: 2px 7px;
+  border-radius: 6px;
+}
+
+.agir-body {
+  padding: 16px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.agir-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.agir-tag {
+  font-size: 11px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #dcfce7;
+  color: #166534;
+}
+
+.agir-tag.season {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.agir-tag.effort {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.agir-body h3 {
+  margin: 2px 0 0;
+  font-size: 18px;
+  color: #14532d;
+  line-height: 1.25;
+}
+
+.agir-summary {
+  margin: 0;
+  font-size: 13.6px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.agir-sp-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+  margin-top: 2px;
+}
+
+.agir-sp-pill {
+  font-size: 11px;
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 2px 8px;
+  font-weight: 600;
+}
+
+.agir-cta {
+  margin-top: auto;
+  padding-top: 8px;
+  font-size: 13px;
+  font-weight: 800;
+  color: #15803d;
+}
+
+/* Modal détaillée d'une action */
+.agir-modal-bg {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.62);
+  z-index: 2200;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 24px 14px;
+  overflow-y: auto;
+}
+
+.agir-modal {
+  position: relative;
+  background: #fff;
+  border-radius: 16px;
+  max-width: 860px;
+  width: 100%;
+  overflow: hidden;
+  box-shadow: 0 24px 52px rgba(15, 23, 42, 0.34);
+  margin: auto 0;
+}
+
+.agir-modal-hero {
+  position: relative;
+  height: 250px;
+  background: #0f172a;
+}
+
+.agir-modal-hero img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.agir-modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(15, 23, 42, 0.72);
+  color: #fff;
+  font-size: 22px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.agir-modal-close:hover {
+  background: rgba(15, 23, 42, 0.92);
+}
+
+.agir-modal-content {
+  padding: 24px 26px 28px;
+}
+
+.agir-modal-content h2 {
+  margin: 6px 0 8px;
+  font-size: 24px;
+  color: #14532d;
+}
+
+.agir-blk {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 14px 16px;
+  margin-top: 14px;
+}
+
+.agir-blk.eco {
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+  border-left: 5px solid #15803d;
+}
+
+.agir-blk.warn {
+  background: #fffbeb;
+  border-color: #fde68a;
+  border-left: 5px solid #d97706;
+}
+
+.agir-blk h4 {
+  margin: 0 0 6px;
+  font-size: 13.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  color: #1b4332;
+}
+
+.agir-blk.warn h4 {
+  color: #92400e;
+}
+
+.agir-blk p {
+  margin: 0;
+  font-size: 14px;
+  color: #1e293b;
+  line-height: 1.58;
+}
+
+.agir-blk ul {
+  margin: 4px 0 0;
+  padding-left: 18px;
+  font-size: 13.8px;
+  color: #1e293b;
+}
+
+.agir-blk li {
+  margin-bottom: 5px;
+}
+
+.agir-links-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.agir-fiche-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 12.5px;
+  font-weight: 700;
+  padding: 5px 11px;
+  border-radius: 14px;
+  background: #dcfce7;
+  color: #14532d;
+  text-decoration: none;
+  border: 1px solid #86efac;
+  transition: background 0.14s;
+}
+
+.agir-fiche-link:hover {
+  background: #bbf7d0;
+}

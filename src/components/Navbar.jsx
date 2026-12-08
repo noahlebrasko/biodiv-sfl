@@ -1,4 +1,9 @@
-import { NavLink, Link } from 'react-router-dom';
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { NavLink, Link, useNavigate } from 'react-router-dom';
+import fichesData from '../data/fiches.json';
+import milieuxData from '../data/milieux.json';
+import taxaData from '../data/taxa_search.json';
+import actionsData from '../data/actions_biodiv.json';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Accueil', end: true },
@@ -6,36 +11,318 @@ const NAV_ITEMS = [
   { to: '/milieux', label: 'Milieux naturels' },
   { to: '/fiches', label: 'Fiches Espèces' },
   { to: '/aller-plus-loin', label: 'Aller plus loin' },
+  { to: '/agir', label: 'Actions jardin' },
   { to: '/quiz', label: 'Quiz' },
   { to: '/chiffres', label: 'Chiffres' },
   { to: '/participer', label: 'Participer' },
   { to: '/a-propos', label: 'À propos' },
 ];
 
+function norm(str) {
+  return String(str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '');
+}
+
 export default function Navbar() {
+  const navigate = useNavigate();
+  const [query, setQuery] = useState('');
+  const [open, setOpen] = useState(false);
+  const [activeIdx, setActiveIdx] = useState(-1);
+  const [selectedTaxon, setSelectedTaxon] = useState(null);
+  const boxRef = useRef(null);
+  const inputRef = useRef(null);
+
+  const ficheBySci = useMemo(() => {
+    const map = new Map();
+    for (const f of fichesData) {
+      map.set(norm(f.sci), f.slug);
+    }
+    return map;
+  }, []);
+
+  const results = useMemo(() => {
+    const q = norm(query.trim());
+    if (q.length < 2) return [];
+
+    const out = [];
+    const matchedSci = new Set();
+
+    // 1. Fiches Espèces (up to 5)
+    let ficheHits = 0;
+    for (const f of fichesData) {
+      if (ficheHits >= 5) break;
+      const hay = norm(`${f.fr} ${f.sci} ${f.grp}`);
+      if (hay.includes(q)) {
+        ficheHits++;
+        matchedSci.add(norm(f.sci));
+        out.push({
+          key: `fiche:${f.slug}`,
+          kind: 'fiche',
+          badge: 'Fiche',
+          label: f.fr,
+          sub: `${f.sci} • ${f.grp}`,
+          to: `/fiches/${f.slug}`,
+        });
+      }
+    }
+
+    // 2. Milieux naturels (up to 4)
+    let milHits = 0;
+    for (const m of milieuxData) {
+      if (milHits >= 4) break;
+      const hay = norm(`${m.name} ${m.cat} ${m.teaser || ''}`);
+      if (hay.includes(q)) {
+        milHits++;
+        out.push({
+          key: `mil:${m.id}`,
+          kind: 'milieu',
+          badge: 'Milieu',
+          label: m.name,
+          sub: m.cat,
+          to: `/milieux#${m.id}`,
+        });
+      }
+    }
+
+    // 3. Actions au jardin (up to 3)
+    let actHits = 0;
+    for (const a of actionsData) {
+      if (actHits >= 3) break;
+      const hay = norm(`${a.title} ${a.cat} ${a.summary || ''}`);
+      if (hay.includes(q)) {
+        actHits++;
+        out.push({
+          key: `act:${a.id}`,
+          kind: 'milieu',
+          badge: 'Action',
+          label: a.title,
+          sub: `${a.cat} • ${a.effort}`,
+          to: `/agir#${a.id}`,
+        });
+      }
+    }
+
+    // 3. Taxons observés SFL (up to 6)
+    let taxHits = 0;
+    for (const t of taxaData) {
+      if (taxHits >= 6) break;
+      if (matchedSci.has(norm(t.sci))) continue;
+      const hay = norm(`${t.fr || ''} ${t.sci} ${t.grp || ''}`);
+      if (hay.includes(q)) {
+        taxHits++;
+        const linkedSlug = ficheBySci.get(norm(t.sci));
+        out.push({
+          key: `tax:${t.sci}`,
+          kind: linkedSlug ? 'fiche' : 'taxon',
+          badge: linkedSlug ? 'Fiche' : 'Taxon SFL',
+          label: t.fr || t.sci,
+          sub: `${t.sci} • ${t.cnt} obs.${t.prot ? ' • Protégée/Patrimoniale' : ''}`,
+          to: linkedSlug ? `/fiches/${linkedSlug}` : null,
+          taxon: t,
+        });
+      }
+    }
+
+    return out;
+  }, [query, ficheBySci]);
+
+  useEffect(() => {
+    const onDocClick = (e) => {
+      if (boxRef.current && !boxRef.current.contains(e.target)) {
+        setOpen(false);
+      }
+    };
+    document.addEventListener('mousedown', onDocClick);
+    return () => document.removeEventListener('mousedown', onDocClick);
+  }, []);
+
+  useEffect(() => {
+    if (!selectedTaxon) return;
+    const onKey = (e) => {
+      if (e.key === 'Escape') setSelectedTaxon(null);
+    };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [selectedTaxon]);
+
+  const chooseItem = (item) => {
+    setOpen(false);
+    setActiveIdx(-1);
+    setQuery('');
+    if (item.to) {
+      navigate(item.to);
+    } else if (item.taxon) {
+      setSelectedTaxon(item.taxon);
+    }
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === 'Escape') {
+      setOpen(false);
+      setQuery('');
+      inputRef.current?.blur();
+      return;
+    }
+    if (!results.length) return;
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      setOpen(true);
+      setActiveIdx((prev) => (prev + 1) % results.length);
+    } else if (e.key === 'ArrowUp') {
+      e.preventDefault();
+      setOpen(true);
+      setActiveIdx((prev) => (prev <= 0 ? results.length - 1 : prev - 1));
+    } else if (e.key === 'Enter' && activeIdx >= 0 && results[activeIdx]) {
+      e.preventDefault();
+      chooseItem(results[activeIdx]);
+    }
+  };
+
   return (
-    <nav className="site-nav">
-      <div className="site-nav-in">
-        <Link className="site-brand" to="/">
-          <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
-          <div className="site-brand-txt">
-            <div className="t1">Nature à Saint-François-Lacroix</div>
-            <div className="t2">Observatoire communal de la biodiversité (57320)</div>
+    <>
+      <nav className="site-nav">
+        <div className="site-nav-in">
+          <Link className="site-brand" to="/">
+            <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
+            <div className="site-brand-txt">
+              <div className="t1">Nature à Saint-François-Lacroix</div>
+              <div className="t2">Observatoire communal de la biodiversité (57320)</div>
+            </div>
+          </Link>
+
+          <div className="nav-search-wrap" ref={boxRef}>
+            <input
+              ref={inputRef}
+              type="search"
+              className="nav-search-in"
+              value={query}
+              onFocus={() => setOpen(true)}
+              onChange={(e) => {
+                setQuery(e.target.value);
+                setOpen(true);
+                setActiveIdx(-1);
+              }}
+              onKeyDown={handleKeyDown}
+              placeholder="Rechercher espèce, milieu, taxon…"
+              aria-label="Recherche globale sur le site"
+              aria-expanded={open && results.length > 0}
+            />
+            {open && query.trim().length >= 2 && (
+              <div className="nav-search-drop" role="listbox">
+                {results.length === 0 ? (
+                  <div className="nav-search-empty">
+                    Aucun résultat pour « {query.trim()} »
+                  </div>
+                ) : (
+                  results.map((item, idx) => (
+                    <button
+                      key={item.key}
+                      type="button"
+                      role="option"
+                      aria-selected={idx === activeIdx}
+                      className={`nav-search-item${idx === activeIdx ? ' is-active' : ''}`}
+                      onMouseDown={(e) => {
+                        e.preventDefault();
+                        chooseItem(item);
+                      }}
+                    >
+                      <span className={`ns-badge ns-${item.kind}`}>{item.badge}</span>
+                      <span className="ns-txt">
+                        <strong>{item.label}</strong>
+                        <small>{item.sub}</small>
+                      </span>
+                    </button>
+                  ))
+                )}
+              </div>
+            )}
           </div>
-        </Link>
-        <div className="site-links">
-          {NAV_ITEMS.map((item) => (
-            <NavLink
-              key={item.to}
-              to={item.to}
-              end={item.end}
-              className={({ isActive }) => (isActive ? 'active' : '')}
-            >
-              {item.label}
-            </NavLink>
-          ))}
+
+          <div className="site-links">
+            {NAV_ITEMS.map((item) => (
+              <NavLink
+                key={item.to}
+                to={item.to}
+                end={item.end}
+                className={({ isActive }) => (isActive ? 'active' : '')}
+              >
+                {item.label}
+              </NavLink>
+            ))}
+          </div>
         </div>
-      </div>
-    </nav>
+      </nav>
+
+      {selectedTaxon && (
+        <div
+          className="taxon-modal-ov"
+          role="dialog"
+          aria-modal="true"
+          aria-label={selectedTaxon.fr || selectedTaxon.sci}
+          onClick={() => setSelectedTaxon(null)}
+        >
+          <div className="taxon-modal-card" onClick={(e) => e.stopPropagation()}>
+            <button
+              type="button"
+              className="taxon-modal-x"
+              onClick={() => setSelectedTaxon(null)}
+              aria-label="Fermer"
+            >
+              ×
+            </button>
+            <span className="taxon-modal-pill">
+              Observation communale SFL • {selectedTaxon.grp || 'Biodiversité'}
+            </span>
+            <h2>{selectedTaxon.fr || selectedTaxon.sci}</h2>
+            <p className="taxon-modal-sci">{selectedTaxon.sci}</p>
+            <div className="taxon-modal-stats">
+              <div>
+                <strong>{selectedTaxon.cnt}</strong>
+                <span>Observation(s) à SFL</span>
+              </div>
+              <div>
+                <strong style={{ fontSize: '12.5px', lineHeight: 1.25 }}>
+                  {(selectedTaxon.grp || 'Biodiversité').split(' (')[0]}
+                </strong>
+                <span>Groupe</span>
+              </div>
+              <div>
+                <strong>{selectedTaxon.prot ? 'Oui' : 'Non'}</strong>
+                <span>Protégée / Patrimoniale</span>
+              </div>
+            </div>
+            <p className="taxon-modal-note">
+              Ce taxon figure dans l&apos;inventaire communal (1 031 taxons recensés) et peut être
+              filtré directement sur la Carte Interactive ou recherché dans les Fiches Espèces.
+            </p>
+            <div className="taxon-modal-actions">
+              <button
+                type="button"
+                className="taxon-btn-prim"
+                onClick={() => {
+                  setSelectedTaxon(null);
+                  navigate('/carte');
+                }}
+              >
+                Explorer sur la Carte Interactive →
+              </button>
+              <button
+                type="button"
+                className="taxon-btn-sec"
+                onClick={() => {
+                  const q = selectedTaxon.fr || selectedTaxon.sci;
+                  setSelectedTaxon(null);
+                  navigate(`/fiches?q=${encodeURIComponent(q)}`);
+                }}
+              >
+                Chercher dans les Fiches
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+    </>
   );
 }
