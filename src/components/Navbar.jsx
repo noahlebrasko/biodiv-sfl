@@ -1,12 +1,11 @@
-import { useEffect, useState } from 'react';
-import { NavLink, Link, useLocation } from 'react-router-dom';
+import { NavLink, Link } from 'react-router-dom';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Accueil', end: true },
   { to: '/carte', label: 'Carte' },
-  { to: '/milieux', label: 'Milieux' },
-  { to: '/fiches', label: 'Fiches' },
-  { to: '/aller-plus-loin', label: 'Techniques' },
+  { to: '/milieux', label: 'Milieux naturels' },
+  { to: '/fiches', label: 'Fiches Espèces' },
+  { to: '/aller-plus-loin', label: 'Aller plus loin' },
   { to: '/quiz', label: 'Quiz' },
   { to: '/chiffres', label: 'Chiffres' },
   { to: '/participer', label: 'Participer' },
@@ -14,30 +13,17 @@ const NAV_ITEMS = [
 ];
 
 export default function Navbar() {
-  const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
-  const { pathname } = useLocation();
-
-  useEffect(() => {
-    setMenuOpen(false);
-  }, [pathname]);
-
-  useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 40);
-    onScroll();
-    window.addEventListener('scroll', onScroll, { passive: true });
-    return () => window.removeEventListener('scroll', onScroll);
-  }, []);
-
   return (
-    <nav className={`site-nav${scrolled ? ' scrolled' : ''}`}>
+    <nav className="site-nav">
       <div className="site-nav-in">
         <Link className="site-brand" to="/">
           <img src="assets/commune/blason_sfl.png" alt="Blason de Saint-François-Lacroix" />
-          <span className="site-brand-name">Saint-François-Lacroix</span>
+          <div className="site-brand-txt">
+            <div className="t1">Nature à Saint-François-Lacroix</div>
+            <div className="t2">Observatoire communal de la biodiversité (57320)</div>
+          </div>
         </Link>
-
-        <div className={`site-links${menuOpen ? ' open' : ''}`}>
+        <div className="site-links">
           {NAV_ITEMS.map((item) => (
             <NavLink
               key={item.to}
@@ -49,20 +35,6 @@ export default function Navbar() {
             </NavLink>
           ))}
         </div>
-
-        <Link className="nav-cta-pill" to="/carte">
-          Carte IGN
-        </Link>
-
-        <button
-          type="button"
-          className="nav-toggle"
-          onClick={() => setMenuOpen((prev) => !prev)}
-          aria-expanded={menuOpen}
-          aria-label="Ouvrir le menu"
-        >
-          {menuOpen ? 'Fermer' : 'Menu'}
-        </button>
       </div>
     </nav>
   );
