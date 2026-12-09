@@ -143,7 +143,7 @@ export default function HomePage() {
               <span className="sp-tag">1er ex æquo • PNA • Directive Habitats</span>
               <h4>Le Sonneur à ventre jaune</h4>
               <div className="sp-sci">Bombina variegata • 1 obs. Qualité recherche</div>
-              <p>Petit amphibien protégé en France et en Europe (vulnérable France, ZNIEFF Lorraine), témoin précieux des mares et ornières préservées (localisation masquée). Photo : Christian Fischer (CC BY-SA 3.0) — <a href="fiches/13_sonneur_ventre_jaune.html" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</a></p>
+              <p>Petit amphibien protégé en France et en Europe (vulnérable France, ZNIEFF Lorraine), témoin précieux des mares et ornières préservées (localisation masquée). Photo : Christian Fischer (CC BY-SA 3.0) — <Link to="/fiches/13_sonneur_ventre_jaune" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</Link></p>
             </div>
           </div>
           <div className="sp-card">

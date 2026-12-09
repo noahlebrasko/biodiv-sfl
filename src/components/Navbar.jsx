@@ -14,6 +14,7 @@ const NAV_ITEMS = [
   { to: '/agir', label: 'Actions jardin' },
   { to: '/quiz', label: 'Quiz' },
   { to: '/chiffres', label: 'Chiffres' },
+  { to: '/terrain', label: 'Mode Terrain' },
   { to: '/participer', label: 'Participer' },
   { to: '/a-propos', label: 'À propos' },
 ];
@@ -330,8 +331,9 @@ export default function Navbar() {
                 type="button"
                 className="taxon-btn-prim"
                 onClick={() => {
+                  const q = selectedTaxon.sci || selectedTaxon.fr;
                   setSelectedTaxon(null);
-                  navigate('/carte');
+                  navigate(`/carte?q=${encodeURIComponent(q)}`);
                 }}
               >
                 Explorer sur la Carte Interactive →
