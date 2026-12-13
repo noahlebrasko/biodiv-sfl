@@ -8,7 +8,7 @@ const LEVELS = [
   {
     id: '1',
     title: '1. Débutant',
-    desc: '24 stars familières du village (zéro piège)',
+    desc: 'Stars familières du village (zéro piège)',
   },
   {
     id: '2',
@@ -18,7 +18,7 @@ const LEVELS = [
   {
     id: '3',
     title: '3. Intermédiaire',
-    desc: 'Espèces courantes des haies & campagnes',
+    desc: 'Espèces courantes des haies & prairies',
   },
   {
     id: '4',
@@ -28,7 +28,12 @@ const LEVELS = [
   {
     id: '5',
     title: '5. Expert',
-    desc: 'Uniquement raretés, lichens & micro-faune',
+    desc: 'Raretés, lichens & micro-faune',
+  },
+  {
+    id: 'ALL',
+    title: 'Tous niveaux',
+    desc: 'Toutes les espèces Qualité recherche',
   },
 ];
 
@@ -50,7 +55,7 @@ function cleanAttribution(at) {
 }
 
 function pickDistractors(target, levelId, allItems) {
-  const numLv = Number(levelId) || 5;
+  const numLv = levelId === 'ALL' ? Number(target.level) || 3 : Number(levelId) || 5;
   let candidates = [];
 
   if (numLv === 1) {
@@ -142,7 +147,7 @@ export default function QuizPage() {
   }, []);
 
   const levelCounts = useMemo(() => {
-    const map = { '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, PAT: 0 };
+    const map = { '1': 0, '2': 0, '3': 0, '4': 0, '5': 0, ALL: quizItems.length, PAT: 0 };
     for (const it of quizItems) {
       const k = String(it.level);
       if (map[k] !== undefined) map[k]++;
@@ -153,6 +158,7 @@ export default function QuizPage() {
 
   const baseForLevel = useMemo(() => {
     if (onlyPat) return quizItems.filter((x) => x.pat === 1);
+    if (level === 'ALL') return quizItems;
     const lv = Number(level);
     return quizItems.filter((x) => x.level === lv);
   }, [level, onlyPat]);
@@ -236,8 +242,10 @@ export default function QuizPage() {
     }
   };
 
+  const defiTarget = Math.min(10, Math.max(1, activePool.length));
+
   const handleNext = () => {
-    if (mode === 'defi' && defiIdx >= 10) {
+    if (mode === 'defi' && defiIdx >= defiTarget) {
       setDefiDone(true);
       return;
     }
@@ -329,23 +337,30 @@ export default function QuizPage() {
           ))}
         </div>
 
+        <div className="quiz-quiz-group-wrap">
+          <div className="quiz-cat-pills" role="group" aria-label="Filtrer par groupe d'espèces">
+            <button
+              type="button"
+              className={`qcat-pill${catFilter === 'ALL' ? ' active' : ''}`}
+              onClick={() => setCatFilter('ALL')}
+            >
+              Tous les groupes ({baseForLevel.length})
+            </button>
+            {availableCats.map(([c, cnt]) => (
+              <button
+                key={c}
+                type="button"
+                className={`qcat-pill${catFilter === c ? ' active' : ''}`}
+                onClick={() => setCatFilter(c)}
+              >
+                {c.split(' (')[0]} ({cnt})
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="quiz-controls">
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-            <label htmlFor="quizCatSelect" style={{ fontSize: '12.5px', fontWeight: 700 }}>
-              Groupe :
-            </label>
-            <select
-              id="quizCatSelect"
-              value={catFilter}
-              onChange={(e) => setCatFilter(e.target.value)}
-            >
-              <option value="ALL">Tous les groupes ({baseForLevel.length})</option>
-              {availableCats.map(([c, cnt]) => (
-                <option key={c} value={c}>
-                  {c} ({cnt})
-                </option>
-              ))}
-            </select>
             <button
               type="button"
               className={`pat-toggle-btn${onlyPat ? ' active' : ''}`}
@@ -383,7 +398,7 @@ export default function QuizPage() {
               <div style={{ fontSize: '42px', marginBottom: '4px' }}>{medal.split(' ')[0]}</div>
               <h2 style={{ margin: '4px 0', color: '#14532d' }}>{medal}</h2>
               <p style={{ fontSize: '15px', color: '#334155' }}>
-                Votre score sur ce palier : <b>{defiOk} / 10</b> espèces reconnues !
+                Votre score sur ce palier : <b>{defiOk} / {defiTarget}</b> espèces reconnues !
               </p>
               <div
                 style={{
@@ -427,13 +442,13 @@ export default function QuizPage() {
                 {mode === 'defi' && (
                   <div className="quiz-challenge-bar">
                     <span style={{ fontSize: '13px', fontWeight: 800, color: '#14532d' }}>
-                      Question {defiIdx} / 10
+                      Question {defiIdx} / {defiTarget}
                     </span>
                     <div className="quiz-prog-track">
                       <div
                         className="quiz-prog-fill"
                         style={{
-                          width: `${((chosenTid ? defiIdx : defiIdx - 1) / 10) * 100}%`,
+                          width: `${((chosenTid ? defiIdx : defiIdx - 1) / defiTarget) * 100}%`,
                         }}
                       />
                     </div>
@@ -444,7 +459,15 @@ export default function QuizPage() {
                 )}
 
                 <div className="quiz-photo-box">
-                  <img src={`assets/thumbs/${current.tid}.jpg`} alt="Espèce de Saint-François-Lacroix" />
+                  <img
+                    src={`assets/thumbs/${current.tid}.jpg`}
+                    alt="Espèce de Saint-François-Lacroix"
+                    onError={(e) => {
+                      if (current.u && e.currentTarget.src !== current.u) {
+                        e.currentTarget.src = current.u;
+                      }
+                    }}
+                  />
                 </div>
                 <div className="quiz-attr">
                   {cleanAttribution(current.at) ? `Photo : ${cleanAttribution(current.at)}` : ''}
@@ -594,7 +617,7 @@ export default function QuizPage() {
                   </div>
 
                   <button type="button" className="q-btn-prim" onClick={handleNext}>
-                    {mode === 'defi' && defiIdx === 10
+                    {mode === 'defi' && defiIdx >= defiTarget
                       ? 'Voir mon bilan →'
                       : mode === 'defi'
                       ? 'Question suivante →'
