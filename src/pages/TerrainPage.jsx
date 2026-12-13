@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import fichesData from '../data/fiches.json';
+import dashData from '../data/dashboard_data.json';
 import {
   clearTerrainState,
   loadTerrainState,
@@ -26,7 +27,7 @@ export default function TerrainPage() {
   );
   const [installPrompt, setInstallPrompt] = useState(null);
   const [swReady, setSwReady] = useState(false);
-  const [cacheProgress, setCacheProgress] = useState(null); // { done, total, finished }
+  const [cacheProgress, setCacheProgress] = useState(null);
 
   const [cells, setCells] = useState([]);
   const [terrainState, setTerrainState] = useState(() => loadTerrainState());
@@ -35,6 +36,8 @@ export default function TerrainPage() {
   const [statusFilter, setStatusFilter] = useState('ALL'); // 'ALL' | 'TODO' | 'DONE'
   const [query, setQuery] = useState('');
   const [nearestInfo, setNearestInfo] = useState('');
+
+  const publicPoints = Number(dashData.metrics?.public_points || 1805).toLocaleString('fr-FR');
 
   useEffect(() => {
     const onOnline = () => setOnline(true);
@@ -131,13 +134,13 @@ export default function TerrainPage() {
 
   const handlePrecacheOffline = async () => {
     if (!('serviceWorker' in navigator)) {
-      alert("Ce navigateur ne supporte pas le mode hors-ligne (Service Worker).");
+      alert('Ce navigateur ne permet pas la consultation hors-ligne.');
       return;
     }
     const reg = await navigator.serviceWorker.ready;
     const worker = reg.active || navigator.serviceWorker.controller;
     if (!worker) {
-      alert('Service Worker en cours d’activation, rechargez la page et réessayez.');
+      alert('Préparation en cours : rechargez la page une fois puis réessayez.');
       return;
     }
 
@@ -160,10 +163,10 @@ export default function TerrainPage() {
 
   const handleFindNearestCell = () => {
     if (!navigator.geolocation || cells.length === 0) {
-      setNearestInfo('Géolocalisation indisponible.');
+      setNearestInfo('Géolocalisation indisponible sur cet appareil.');
       return;
     }
-    setNearestInfo('Localisation en cours…');
+    setNearestInfo('Recherche de votre position en cours…');
     navigator.geolocation.getCurrentPosition(
       (pos) => {
         const { latitude, longitude } = pos.coords;
@@ -181,11 +184,11 @@ export default function TerrainPage() {
           setScope('all_unexplored');
           setStatusFilter('ALL');
           setNearestInfo(
-            `Maille la plus proche : ${best.cell_id} (à ~${Math.round(bestDist)} m du centre).`
+            `Le secteur le plus proche de vous est ${best.cell_id} (à environ ${Math.round(bestDist)} m).`
           );
         }
       },
-      () => setNearestInfo('Autorisation GPS refusée ou signal indisponible.'),
+      () => setNearestInfo('Position GPS non autorisée ou signal indisponible.'),
       { enableHighAccuracy: true, timeout: 10000 }
     );
   };
@@ -204,7 +207,7 @@ export default function TerrainPage() {
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
     a.href = url;
-    a.download = `prospection_sfl_${new Date().toISOString().slice(0, 10)}.json`;
+    a.download = `carnet_balade_sfl_${new Date().toISOString().slice(0, 10)}.json`;
     a.click();
     URL.revokeObjectURL(url);
   };
@@ -215,25 +218,41 @@ export default function TerrainPage() {
     <div>
       <section className="tr-hero">
         <div className="tr-hero-in">
-          <span className="tr-pill">Mode Terrain &amp; PWA Hors-Ligne • Saint-François-Lacroix</span>
-          <h1>Carnet de prospection des 80 mailles blanches</h1>
+          <span className="tr-pill">Carnet de balade &amp; consultation sans réseau • Saint-François-Lacroix</span>
+          <h1>Mode Terrain : explorer les coins oubliés du village</h1>
           <p>
-            Préparez vos balades naturalistes : téléchargez les 100 fiches espèces et la carte pour
-            consulter l&apos;observatoire sans réseau 4G, puis cochez les carrés de 250 m explorés.
+            Certains chemins, haies et bosquets entre Saint-François et Lacroix n&apos;ont encore jamais reçu une seule observation. Cette page est votre carnet de promenade pour trouver ces secteurs encore vierges près de chez vous, noter ce que vous y voyez et garder le site sous la main même sans réseau 4G.
           </p>
         </div>
       </section>
 
       <main className="tr-wrap">
+        <section className="tr-guide-box" aria-label="À quoi sert le Mode Terrain">
+          <h2>À quoi sert cette page et comment s&apos;en servir ?</h2>
+          <div className="tr-guide-grid">
+            <div className="tr-guide-step">
+              <strong>1. Repérez un secteur encore vierge</strong>
+              La commune est découpée en carrés de 250 m × 250 m. Les {whiteCells.length || 80} secteurs ci-dessous n&apos;ont aucune observation connue : ce sont vos idées de balade !
+            </div>
+            <div className="tr-guide-step">
+              <strong>2. Gardez vos notes de promenade</strong>
+              Cochez un secteur quand vous y êtes passé et notez ce que vous y avez vu (mare, haie fleurie, traces…). Tout reste enregistré sur votre téléphone et s&apos;affiche en bleu sur la Carte.
+            </div>
+            <div className="tr-guide-step">
+              <strong>3. Emportez le site même sans 4G</strong>
+              Avant de partir en forêt ou vers Lacroix, cliquez sur « Télécharger pour consulter sans réseau » pour ouvrir les 100 fiches espèces et les points de la carte hors-ligne.
+            </div>
+          </div>
+        </section>
+
         <div className="tr-top-grid">
           <div className="tr-card">
             <span className={`tr-status-badge ${online ? 'is-online' : 'is-offline'}`}>
-              {online ? '🟢 Connexion active' : '🟠 Mode hors-ligne actif'}
+              {online ? '🟢 Connexion internet active' : '🟠 Mode hors-ligne actif (sans réseau)'}
             </span>
-            <h2>Pack Hors-Ligne (Fiches + Données Carte)</h2>
+            <h2>Emporter le site sans réseau (forêt, chemins…)</h2>
             <p>
-              Met en cache local les données GeoJSON (1 789 observations + grille 250 m) et les 100
-              fiches espèces pour les ouvrir en forêt même sans couverture mobile.
+              Télécharge sur votre appareil les {publicPoints} observations publiques, la carte des secteurs à explorer et les {fichesData.length} fiches espèces pour tout consulter même quand le téléphone ne capte plus.
             </p>
             <div className="tr-actions">
               <button
@@ -244,11 +263,11 @@ export default function TerrainPage() {
               >
                 {cacheProgress && !cacheProgress.finished
                   ? 'Téléchargement en cours…'
-                  : '📥 Télécharger pour usage hors-ligne'}
+                  : '📥 Télécharger pour consulter sans réseau'}
               </button>
               {installPrompt && (
                 <button type="button" className="tr-btn-sec" onClick={handleInstallApp}>
-                  📲 Installer l&apos;application
+                  📲 Ajouter sur l&apos;écran d&apos;accueil
                 </button>
               )}
             </div>
@@ -264,45 +283,44 @@ export default function TerrainPage() {
                 </div>
                 <div className="tr-progress-txt">
                   {cacheProgress.finished
-                    ? `✓ Pack hors-ligne prêt (${cacheProgress.done} fichiers en cache)`
-                    : `${cacheProgress.done} / ${cacheProgress.total} fichiers mis en cache…`}
+                    ? `✓ C'est prêt ! (${cacheProgress.done} fichiers enregistrés pour consultation sans réseau)`
+                    : `${cacheProgress.done} / ${cacheProgress.total} fichiers enregistrés…`}
                 </div>
               </div>
             )}
           </div>
 
           <div className="tr-card">
-            <h2>Avancement sur les 80 zones blanches</h2>
+            <h2>Votre progression dans les secteurs à découvrir</h2>
             <p>
-              Chaque carré mesure 250 m × 250 m. Vos coches et notes sont sauvegardées
-              automatiquement sur cet appareil et s&apos;affichent en bleu sur la Carte Interactive.
+              Chaque carré représente 250 m × 250 m autour du village. Vos coches sont enregistrées uniquement sur votre appareil et colorent la carte en bleu pour vous repérer.
             </p>
             <div className="tr-progress-wrap" style={{ marginBottom: '14px' }}>
               <div className="tr-progress-bar">
                 <div className="tr-progress-fill" style={{ width: `${pct}%` }} />
               </div>
               <div className="tr-progress-txt">
-                {exploredWhiteCount} / {whiteCells.length} mailles blanches explorées ({pct}%)
+                {exploredWhiteCount} / {whiteCells.length} secteurs encore vierges explorés ({pct}%)
               </div>
             </div>
             <div className="tr-actions">
               <button type="button" className="tr-btn" onClick={handleFindNearestCell}>
-                📍 Trouver ma maille (GPS)
+                📍 Quel secteur est à côté de moi ?
               </button>
               <button type="button" className="tr-btn-sec" onClick={handleExportNotes}>
-                💾 Exporter carnet
+                💾 Sauvegarder mes notes
               </button>
               {exploredWhiteCount > 0 && (
                 <button
                   type="button"
                   className="tr-btn-sec"
                   onClick={() => {
-                    if (window.confirm('Réinitialiser toute votre progression terrain locale ?')) {
+                    if (window.confirm('Effacer toutes vos coches et notes enregistrées sur cet appareil ?')) {
                       clearTerrainState();
                     }
                   }}
                 >
-                  Réinitialiser
+                  Tout effacer
                 </button>
               )}
             </div>
@@ -320,8 +338,8 @@ export default function TerrainPage() {
               type="search"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Chercher une maille (ex : SFL-R04C05) ou un mot de vos notes…"
-              aria-label="Filtrer les mailles"
+              placeholder="Chercher un secteur (ex : SFL-R04C05) ou un mot de vos notes…"
+              aria-label="Filtrer les secteurs"
             />
             <select
               value={scope}
@@ -329,20 +347,20 @@ export default function TerrainPage() {
               aria-label="Secteurs à afficher"
             >
               <option value="zone_blanche">
-                Zones blanches uniquement ({whiteCells.length})
+                Secteurs encore vierges uniquement ({whiteCells.length})
               </option>
               <option value="all_unexplored">
-                Zones blanches + sous-prospectées
+                Secteurs vierges + peu explorés
               </option>
             </select>
             <select
               value={statusFilter}
               onChange={(e) => setStatusFilter(e.target.value)}
-              aria-label="Statut de prospection"
+              aria-label="Votre avancement"
             >
-              <option value="ALL">Tous les statuts ({visibleCells.length})</option>
-              <option value="TODO">À explorer</option>
-              <option value="DONE">Déjà explorées</option>
+              <option value="ALL">Tous ({visibleCells.length})</option>
+              <option value="TODO">Pas encore visités</option>
+              <option value="DONE">Déjà visités</option>
             </select>
           </div>
 
@@ -361,22 +379,22 @@ export default function TerrainPage() {
                     <span className="tr-cell-id">{c.cell_id}</span>
                     <span className="tr-cell-tag">
                       {isDone
-                        ? `Explorée${entry.date ? ` (${entry.date})` : ''}`
+                        ? `Visité${entry.date ? ` (${entry.date})` : ''}`
                         : isLow
-                        ? `${c.obs_count} obs.`
-                        : '0 obs. (vierge)'}
+                        ? `${c.obs_count} obs. connues`
+                        : '0 obs. (à découvrir)'}
                     </span>
                   </div>
 
                   <div className="tr-cell-meta">
-                    Centroïde : {c.centroid_lat.toFixed(5)}, {c.centroid_lon.toFixed(5)}
+                    Secteur 250 m • {isLow ? 'Peu exploré' : 'Aucune donnée sur iNaturalist'}
                   </div>
 
                   <textarea
                     className="tr-cell-note"
                     value={entry.note || ''}
                     onChange={(e) => updateCellNote(c.cell_id, e.target.value)}
-                    placeholder="Notes terrain (milieu, mare, espèces vues…)"
+                    placeholder="Vos notes de balade (haie, mare, fleurs ou animaux vus…)"
                     aria-label={`Notes pour ${c.cell_id}`}
                   />
 
@@ -386,10 +404,10 @@ export default function TerrainPage() {
                       className="tr-cell-toggle"
                       onClick={() => toggleCellExplored(c.cell_id)}
                     >
-                      {isDone ? '✓ Explorée' : '☐ Cocher explorée'}
+                      {isDone ? '✓ Visité' : '☐ J’y suis passé'}
                     </button>
                     <Link to={`/carte?cell=${encodeURIComponent(c.cell_id)}`} className="tr-cell-link">
-                      Carte
+                      Voir sur la Carte
                     </Link>
                     <a
                       href={`https://www.google.com/maps/search/?api=1&query=${c.centroid_lat},${c.centroid_lon}`}
@@ -397,7 +415,7 @@ export default function TerrainPage() {
                       rel="noopener noreferrer"
                       className="tr-cell-link"
                     >
-                      GPS
+                      Y aller (GPS)
                     </a>
                   </div>
                 </article>

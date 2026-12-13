@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T16:12:01.000Z",
+  "updated_at": "2026-12-13T16:25:59.000Z",
   "source": "iNaturalist API v1 — Emprise communale Saint-François-Lacroix (57320)",
   "bbox": {
     "swlat": 49.331,
@@ -1394,9 +1394,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401529",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860735/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.33928,
-      "lng": 6.42857
+      "coordinates_masked": true
     },
     {
       "id": 418401528,
@@ -1514,9 +1512,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401510",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860694/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.33768,
-      "lng": 6.42434
+      "coordinates_masked": true
     },
     {
       "id": 418401507,
@@ -1613,9 +1609,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401496",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860664/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.3381,
-      "lng": 6.42411
+      "coordinates_masked": true
     },
     {
       "id": 418401494,
@@ -1671,9 +1665,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401485",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860640/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.33783,
-      "lng": 6.42911
+      "coordinates_masked": true
     },
     {
       "id": 418401481,
@@ -1744,9 +1736,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401474",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860606/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.343,
-      "lng": 6.44109
+      "coordinates_masked": true
     },
     {
       "id": 418401469,
@@ -1774,9 +1764,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401468",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860588/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34331,
-      "lng": 6.44083
+      "coordinates_masked": true
     },
     {
       "id": 418401467,
@@ -1909,9 +1897,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401447",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860502/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34353,
-      "lng": 6.43211
+      "coordinates_masked": true
     },
     {
       "id": 418401446,
@@ -1954,9 +1940,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418401443",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770860381/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34072,
-      "lng": 6.43133
+      "coordinates_masked": true
     },
     {
       "id": 418401442,
@@ -2119,9 +2103,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418396535",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770857125/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.33827,
-      "lng": 6.42578
+      "coordinates_masked": true
     },
     {
       "id": 418396531,
@@ -3615,9 +3597,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418104448",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770268430/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34225,
-      "lng": 6.44156
+      "coordinates_masked": true
     },
     {
       "id": 418104446,
@@ -3645,9 +3625,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418104444",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770268425/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34225,
-      "lng": 6.44156
+      "coordinates_masked": true
     },
     {
       "id": 418104441,
@@ -3675,9 +3653,7 @@
       "user_login": "gms-no1",
       "url": "https://www.inaturalist.org/observations/418104439",
       "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/770268408/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34225,
-      "lng": 6.44156
+      "coordinates_masked": true
     },
     {
       "id": 418104438,

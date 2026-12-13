@@ -4,9 +4,9 @@ import './InnerPages.css';
 
 const SITUATIONS = [
   { id: 'ALL', label: 'Toutes les méthodes (6)' },
-  { id: 'BALADE', label: '🌿 En balade (haies & prairies)' },
-  { id: 'JARDIN', label: '🏡 Dans mon jardin (jour & nuit)' },
-  { id: 'FAMILLE', label: '👨‍👩‍👧‍👦 En famille / avec des enfants' },
+  { id: 'BALADE', label: '🌿 En balade' },
+  { id: 'JARDIN', label: '🏡 Dans mon jardin' },
+  { id: 'FAMILLE', label: '👨‍👩‍👧‍👦 Avec des enfants' },
   { id: 'HIVER', label: '❄️ En automne & hiver' },
 ];
 
@@ -15,27 +15,25 @@ const TECHNIQUES = [
     id: 'vue',
     img: 'assets/techniques/vue.jpg',
     pos: 'center center',
-    cred: null,
+    cred: 'CC0 — Domaine public',
     situations: ['BALADE', 'JARDIN', 'FAMILLE', 'HIVER'],
-    badge: "Pour débuter • Toute l'année",
+    badge: "Toute l'année",
     title: 'La recherche à vue & aux jumelles',
     sub: 'Ralentir le pas pour voir ce qui se fond dans le décor',
-    why: "90 % des animaux et plantes du village passent inaperçus simplement parce qu'on marche trop vite. Cette approche apprend où poser les yeux sans aucun équipement coûteux.",
-    material: 'Vos yeux (et une paire de jumelles si vous en avez pour les oiseaux et rapaces).',
-    when: "Toute l'année : tôt le matin quand les insectes sont encore engourdis par la rosée, ou au soleil pour les papillons et lézards.",
-    where: 'Haies entre Saint-François et Lacroix, fleurs ensoleillées des talus, écorces fissurées des vieux arbres.',
+    why: "La plupart des animaux du village passent inaperçus simplement parce qu'on marche trop vite. En prenant quelques secondes pour observer calmement, on voit tout un monde apparaître.",
+    material: 'Vos yeux, et une paire de jumelles si vous en avez pour les oiseaux et rapaces.',
     bullets: [
       {
         bold: '1. Regardez sous les feuilles et sur les fleurs :',
-        text: "les ombelles de carotte sauvage, les ronces et les orties abritent chenilles, punaises et syrphes immobiles.",
+        text: 'les ombelles de carotte sauvage, les ronces et les orties cachent souvent chenilles, punaises et syrphes immobiles.',
       },
       {
-        bold: '2. Soulevez — puis reposez ! :',
-        text: "sous une pierre plate ou une vieille branche au sol vivent carabes, cloportes et orvets. Reposez toujours l'abri exactement comme il était.",
+        bold: '2. Soulevez — puis reposez : ',
+        text: "sous une pierre plate ou une vieille branche au sol vivent carabes, cloportes et orvets. Pensez simplement à reposer l'abri tel qu'il était.",
       },
       {
         bold: '3. Gardez vos distances aux jumelles :',
-        text: 'vous observez ainsi le Milan royal, la Buse variable ou un chevreuil à la lisière sans jamais les faire fuir.',
+        text: 'vous observez ainsi le Milan royal, la Buse variable ou un chevreuil à la lisière sans jamais les déranger.',
       },
     ],
     speciesLinks: [
@@ -47,28 +45,26 @@ const TECHNIQUES = [
   {
     id: 'parapluie',
     img: 'assets/techniques/parapluie_japonais.jpg',
-    pos: 'center center',
-    cred: null,
+    pos: 'center 38%',
+    cred: 'US Forest Service — Domaine public',
     situations: ['BALADE', 'JARDIN', 'FAMILLE'],
-    badge: 'Haies & vergers • Avril à octobre',
+    badge: 'Feuillages & branches',
     title: 'Le « parapluie japonais » (secouer une branche)',
-    sub: 'Faire apparaître les insectes cachés dans les feuilles en 5 secondes',
-    why: "Les haies d'aubépine, de prunellier et les vieux pommiers hébergent des dizaines de charançons, chenilles et araignées impossibles à voir depuis le chemin.",
-    material: 'Un grand parapluie clair retourné à l’envers (ou une nappe blanche tenue à deux) — inutile d’acheter du matériel spécialisé !',
-    when: "D'avril à octobre, par temps sec (évitez juste après la pluie, sinon tout colle aux feuilles).",
-    where: 'Branches basses des haies bocagères, noisetiers, saules et vieux vergers du village.',
+    sub: 'Faire apparaître les insectes cachés dans les feuilles en quelques secondes',
+    why: "Les haies d'aubépine, de prunellier et les vieux pommiers abritent plein de charançons, chenilles et araignées qu'on ne voit jamais depuis le chemin.",
+    material: 'Un grand parapluie clair retourné à l’envers ou un simple drap blanc tenu sous la branche.',
     bullets: [
       {
-        bold: '1. Placez le parapluie ouvert sous une branche :',
-        text: 'la toile claire permet de repérer immédiatement la moindre petite bête qui y tombe.',
+        bold: '1. Glissez la toile sous une branche :',
+        text: 'le fond clair permet de repérer tout de suite la moindre petite bête qui y tombe.',
       },
       {
         bold: '2. Donnez 2 ou 3 petites secousses :',
-        text: 'tapotez doucement le rameau avec la main ou un bâton léger, sans jamais casser de branche.',
+        text: 'tapotez doucement le rameau avec la main ou un bâton léger, sans casser de branche.',
       },
       {
         bold: '3. Observez vite et relâchez :',
-        text: 'coccinelles, punaises, araignées et balanins apparaissent sur la toile. Prenez votre photo puis inclinez le parapluie contre le buisson pour tout rendre au feuillage.',
+        text: 'coccinelles, punaises, araignées et balanins tombent sur la toile. Prenez votre photo puis inclinez le parapluie contre le buisson pour tout rendre aux feuilles.',
       },
     ],
     speciesLinks: [
@@ -81,22 +77,20 @@ const TECHNIQUES = [
     id: 'filet',
     img: 'assets/techniques/filet_fauchoir.jpg',
     pos: 'center center',
-    cred: null,
+    cred: 'Kieren, CC BY 3.0',
     situations: ['BALADE'],
-    badge: 'Prairies & talus • Mai à septembre',
+    badge: 'Herbes hautes',
     title: 'Le filet fauchoir & le filet à papillons',
-    sub: 'Découvrir la vie des herbes hautes sans piétiner les fleurs',
-    why: "Les prairies fleuries et talus herbeux sont pleins de criquets, punaises et papillons difficiles à photographier en vol. Le filet permet de les regarder 20 secondes puis de les relâcher indemnes.",
-    material: 'Un filet en tulle léger (papillons) ou en toile solide (herbes hautes), plus une petite boîte transparente pour la photo.',
-    when: "De mai à septembre, sur herbe sèche (l'herbe mouillée alourdit et abîme les ailes).",
-    where: 'Bordures de chemins ruraux, ourlets fleuris à marguerites et reines-des-prés (sans entrer dans les prairies de fauche).',
+    sub: 'Découvrir la vie des herbes hautes sans abîmer les fleurs',
+    why: 'Dans les herbes hautes vivent foule de criquets, punaises et papillons difficiles à photographier en vol. Le filet permet de les regarder de près quelques instants puis de les relâcher.',
+    material: 'Un filet en tulle léger (papillons) ou en toile solide (herbes), avec une petite boîte transparente pour la photo.',
     bullets: [
       {
         bold: '1. Balayez doucement le haut des herbes :',
-        text: "avec un filet fauchoir, faites des allers-retours souples en marchant sur le chemin : vous récoltez punaises, cicadelles et coléoptères des fleurs.",
+        text: 'avec un filet fauchoir, faites des allers-retours souples en longeant un chemin : vous récoltez punaises, cicadelles et coléoptères floricoles.',
       },
       {
-        bold: '2. Ne touchez jamais les ailes avec les doigts :',
+        bold: '2. Évitez de toucher les ailes :',
         text: 'si vous attrapez un papillon au filet en tulle, laissez-le entrer doucement dans une boîte transparente le temps d’une photo.',
       },
       {
@@ -114,27 +108,25 @@ const TECHNIQUES = [
     id: 'loupe',
     img: 'assets/techniques/loupe.jpg',
     pos: 'center center',
-    cred: null,
+    cred: 'Yuliya Krasylenko, CC BY-SA 4.0',
     situations: ['BALADE', 'JARDIN', 'FAMILLE', 'HIVER'],
-    badge: "Micro-monde • Toute l'année",
+    badge: "Toute l'année",
     title: 'La loupe de terrain (×10) & la boîte-loupe',
-    sub: "Changer d'échelle pour voir mousses, lichens et insectes de 3 mm",
-    why: "Une grande partie de la biodiversité du village mesure moins d'un centimètre ! La loupe transforme un vieux tronc de pommier ou un muret en véritable paysage miniature.",
-    material: 'Une petite loupe ×10 de poche (environ 10 €) ou une boîte-loupe transparente pour les enfants.',
-    when: "Toute l'année — c'est même l'outil idéal en hiver pour observer lichens, mousses et bourgeons.",
-    where: 'Écorces des vieux vergers, vieux murets du village, bois mort, fleurs et champignons.',
+    sub: "Changer d'échelle pour voir mousses, lichens et insectes minuscules",
+    why: "Une grande part de la biodiversité du village mesure moins d'un centimètre ! La loupe transforme un vieux tronc de pommier ou un muret en paysage miniature.",
+    material: 'Une petite loupe de poche ×10 ou une boîte-loupe transparente pour les enfants.',
     bullets: [
       {
         bold: '1. Collez la loupe près de votre œil :',
-        text: "au lieu d'éloigner la loupe, gardez-la tout près de l'œil et approchez doucement l'objet (ou votre main) jusqu'à ce que l'image soit nette.",
+        text: "au lieu d'éloigner la loupe, gardez-la tout près de l'œil et approchez doucement l'objet jusqu'à ce que l'image soit nette.",
       },
       {
         bold: '2. Parfait avec les enfants :',
-        text: 'la boîte-loupe permet à toute la famille d’observer une coccinelle ou un syrphe sous tous les angles sans l’écraser.',
+        text: 'la boîte-loupe permet à toute la famille d’observer une coccinelle ou un syrphe sous tous les angles sans le blesser.',
       },
       {
         bold: '3. Astuce smartphone :',
-        text: 'plaquez la lentille de la loupe directement contre l’objectif de votre téléphone pour réussir des photos macro bluffantes.',
+        text: 'plaquez la lentille de la loupe directement devant l’objectif de votre téléphone pour réussir des photos macro surprenantes.',
       },
     ],
     speciesLinks: [
@@ -147,19 +139,17 @@ const TECHNIQUES = [
     id: 'piege',
     img: 'assets/techniques/piege_lumineux.jpg',
     pos: 'center center',
-    cred: null,
+    cred: 'Ben Sale, CC BY 2.0',
     situations: ['JARDIN'],
-    badge: 'Soirée d’été • Mai à septembre',
-    title: 'La soirée drap blanc (observer les papillons de nuit)',
+    badge: 'Observation nocturne',
+    title: 'Le piège lumineux (observer les papillons de nuit)',
     sub: 'Découvrir dans son jardin un monde nocturne coloré et méconnu',
-    why: "Il existe environ dix fois plus d'espèces de papillons de nuit que de papillons de jour ! Beaucoup portent des couleurs superbes et vivent juste derrière nos maisons.",
-    material: 'Un drap blanc propre, deux piquets (ou une corde entre deux arbres) et une lampe riche en lumière bleue/UV (ou un projecteur LED blanc froid).',
-    when: 'Nuits douces (> 12 °C) de mai à septembre, sans grand vent ni pleine lune.',
-    where: 'Votre jardin ou verger calme, à l’abri des lampadaires de rue.',
+    why: "Il existe environ dix fois plus d'espèces de papillons de nuit que de papillons de jour ! Beaucoup portent des couleurs étonnantes et vivent juste derrière nos maisons.",
+    material: 'Un drap blanc propre et une lampe riche en lumière bleue/UV (ou un projecteur LED blanc froid).',
     bullets: [
       {
-        bold: '1. Tendez le drap avant la tombée du jour :',
-        text: 'installez-le verticalement ou légèrement incliné pour offrir une grande surface calme où les papillons peuvent se poser.',
+        bold: '1. Installez la lumière loin des lampadaires :',
+        text: 'tendez un drap blanc dans votre jardin ou votre verger au calme, à la tombée de la nuit.',
       },
       {
         bold: '2. Accueillez les visiteurs sans les toucher :',
@@ -167,7 +157,7 @@ const TECHNIQUES = [
       },
       {
         bold: '3. Éteignez la lampe avant de dormir :',
-        text: "dès que la lumière s'éteint, chacun repart librement vers la végétation avant le lever du jour et le passage des oiseaux.",
+        text: "dès que la lumière s'éteint, chaque papillon repart librement vers les haies avant le lever du jour.",
       },
     ],
     speciesLinks: [
@@ -180,27 +170,25 @@ const TECHNIQUES = [
     id: 'indices',
     img: 'assets/techniques/indices.jpg',
     pos: 'center center',
-    cred: '(c) DidierFy, CC BY-SA 4.0',
+    cred: 'DidierFy, CC BY-SA 4.0',
     situations: ['BALADE', 'FAMILLE', 'HIVER'],
-    badge: 'Faune discrète • Automne à printemps',
-    title: 'Pister les empreintes, chants & indices de présence',
+    badge: 'Sol & berges',
+    title: 'Empreintes, chants & indices de présence',
     sub: 'Deviner qui est passé la nuit sans même avoir à le croiser',
-    why: "Renards, blaireaux, chevreuils et chouettes sortent surtout la nuit. Apprendre à lire leurs traces dans la boue ou sous les noisetiers révèle leur vie secrète toute l'année.",
-    material: 'Aucun matériel ! Juste vos oreilles et, après la pluie ou la neige, un regard attentif sur les chemins boueux.',
-    when: 'Tôt le matin pour les chants d’oiseaux ; après la pluie, le givre ou la neige pour les empreintes fraîches.',
-    where: 'Chemins argileux humides, ornières, passages sous les haies et vieux noisetiers.',
+    why: 'Renards, blaireaux, chevreuils et chouettes sortent surtout la nuit. Lire leurs traces dans la boue ou sous les noisetiers raconte leur vie discrète toute l’année.',
+    material: 'Aucun matériel ! Juste vos oreilles et un regard attentif sur les chemins humides.',
     bullets: [
       {
         bold: '1. Lisez les chemins après la pluie :',
-        text: 'dans la boue, les deux petits sabots pointus du Chevreuil, les 5 griffes longues du Blaireau ou la trace en ligne droite du Renard racontent leur trajet nocturne.',
+        text: 'dans la boue des ornières ou au bord des ruisseaux, les sabots pointus du Chevreuil, les 5 griffes du Blaireau ou la trace en ligne droite du Renard racontent leur passage.',
       },
       {
         bold: '2. Observez les restes de repas :',
         text: 'une noisette percée d’un petit trou bien rond trahit le Mulot ou le Muscardin ; sous une grange, une pelote noire vernissée signale la Chouette effraie.',
       },
       {
-        bold: '3. Écoutez 5 chants faciles :',
-        text: 'reconnaître le Pic vert qui « rit », le Merle noir ou le Criquet ensanglanté en août double le plaisir de chaque promenade.',
+        bold: '3. Écoutez quelques chants faciles :',
+        text: 'reconnaître le Pic vert qui « rit », le Merle noir ou le Criquet ensanglanté en été double le plaisir de chaque balade.',
       },
     ],
     speciesLinks: [
@@ -226,29 +214,29 @@ export default function AllerPlusLoinPage() {
           <span className="hero-pill">Guide pratique d&apos;observation • Pour curieux, familles et naturalistes</span>
           <h1>Aller plus loin : comment voir la nature cachée ?</h1>
           <p className="lead">
-            Cette rubrique est un <b>mode d&apos;emploi de terrain</b> : elle vous montre 6 façons simples, douces et accessibles de repérer les animaux discrets de Saint-François-Lacroix — dans votre jardin ou en promenade — sans jamais les blesser ni déranger leurs milieux.
+            Cette rubrique est un petit <b>mode d&apos;emploi de terrain</b> : elle vous montre 6 façons simples de repérer les animaux et plantes discrets de Saint-François-Lacroix — dans votre jardin ou en promenade — sans matériel compliqué.
           </p>
         </div>
       </section>
 
       <main className="wrap">
         <section className="apl-purpose-box" aria-label="À quoi sert cette rubrique">
-          <h2>À quoi sert cette rubrique et comment l&apos;utiliser ?</h2>
+          <h2>À quoi sert cette page ?</h2>
           <p>
-            Lorsqu&apos;on se promène normalement, on voit surtout les grands oiseaux et quelques fleurs. Pourtant, l&apos;essentiel de la biodiversité du village se cache sous les feuilles, dans l&apos;herbe haute, dans l&apos;écorce ou ne sort qu&apos;à la nuit tombée. Choisissez une méthode ci-dessous selon votre sortie du jour :
+            Lorsqu&apos;on se promène normalement, on voit surtout les grands oiseaux et quelques fleurs. Pourtant, l&apos;essentiel de la vie sauvage du village se cache sous les feuilles, dans l&apos;herbe haute, sur les écorces ou ne sort qu&apos;à la nuit tombée. Choisissez une méthode ci-dessous selon votre sortie :
           </p>
           <div className="apl-steps-3">
             <div className="apl-step-mini">
-              <strong>1. Choisissez votre situation</strong>
+              <strong>1. Choisissez votre envie</strong>
               Balade, jardin, sortie avec des enfants ou promenade d&apos;hiver : filtrez les méthodes adaptées ci-dessous.
             </div>
             <div className="apl-step-mini">
-              <strong>2. Suivez les 3 gestes simples</strong>
-              Chaque méthode indique le matériel du quotidien utile (un vieux parapluie, une loupe…) et le bon moment.
+              <strong>2. Essayez avec les moyens du bord</strong>
+              Un simple parapluie clair, une loupe de poche ou juste vos oreilles suffisent largement pour commencer.
             </div>
             <div className="apl-step-mini">
-              <strong>3. Partagez ou identifiez</strong>
-              Prenez une photo nette pour <Link to="/participer" style={{ color: '#15803d', fontWeight: 700 }}>l&apos;envoyer sur iNaturalist</Link> ou retrouvez l&apos;espèce dans les <Link to="/fiches" style={{ color: '#15803d', fontWeight: 700 }}>Fiches Espèces</Link>.
+              <strong>3. Gardez une trace de vos découvertes</strong>
+              Prenez une photo nette pour <Link to="/participer" style={{ color: '#15803d', fontWeight: 700 }}>la partager sur iNaturalist</Link> ou retrouvez l&apos;espèce dans nos <Link to="/fiches" style={{ color: '#15803d', fontWeight: 700 }}>Fiches Espèces</Link>.
             </div>
           </div>
         </section>
@@ -285,8 +273,6 @@ export default function AllerPlusLoinPage() {
 
                 <div className="tech-meta">
                   <div><b>Matériel :</b> {t.material}</div>
-                  <div><b>Quand :</b> {t.when}</div>
-                  <div><b>Où autour du village :</b> {t.where}</div>
                 </div>
 
                 <ul className="tech-list">
@@ -314,19 +300,19 @@ export default function AllerPlusLoinPage() {
 
         <section className="kit-box">
           <h2 style={{ margin: '0 0 6px', color: '#14532d', fontSize: '21px' }}>
-            La petite trousse du promeneur curieux (sans se ruiner)
+            La petite trousse du promeneur curieux
           </h2>
           <p style={{ margin: 0, fontSize: '14px', color: '#475569' }}>
-            Inutile d&apos;acheter du matériel de laboratoire pour explorer Saint-François-Lacroix : quatre petits objets suffisent pour 95 % des sorties.
+            Pas besoin d&apos;équipement coûteux pour débuter autour de Saint-François-Lacroix : quatre petits objets suffisent pour presque toutes les sorties.
           </p>
           <div className="kit-grid">
             <div className="kit-item">
               <b>1. Une loupe de poche ×10</b>
-              <p>Tient dans la poche pour admirer lichens dorés sur pommiers, mousses des murets et petits coléoptères.</p>
+              <p>Tient dans la poche pour admirer lichens sur les pommiers, mousses des murets et petits coléoptères.</p>
             </div>
             <div className="kit-item">
               <b>2. Une boîte-loupe transparente</b>
-              <p>Parfaite en famille pour photographier une coccinelle ou un criquet 20 secondes avant de le reposer sur sa plante.</p>
+              <p>Parfaite en famille pour photographier une coccinelle ou un criquet quelques secondes avant de le reposer sur sa plante.</p>
             </div>
             <div className="kit-item">
               <b>3. Un vieux parapluie clair</b>
@@ -337,24 +323,7 @@ export default function AllerPlusLoinPage() {
               <p>Pour garder la date et le lieu de chaque trouvaille et recevoir l&apos;aide gratuite des naturalistes sur le nom de l&apos;espèce.</p>
             </div>
           </div>
-        </section>
-
-        <section className="ethics-box">
-          <h2 style={{ margin: '0 0 8px', color: '#14532d', fontSize: '19px' }}>
-            Trois règles d&apos;or pour respecter la nature
-          </h2>
-          <ul style={{ margin: 0, paddingLeft: '18px', fontSize: '14px', color: '#1e293b' }}>
-            <li style={{ marginBottom: '6px' }}>
-              <b>Toujours relâcher sur place :</b> chaque insecte ou araignée observé quelques secondes en boîte-loupe retrouve immédiatement la plante exacte où il vivait.
-            </li>
-            <li style={{ marginBottom: '6px' }}>
-              <b>Ne jamais capturer les espèces protégées :</b> amphibiens (Sonneur à ventre jaune, tritons, grenouilles), reptiles (Orvet) et oiseaux se regardent à distance sans les toucher.
-            </li>
-            <li>
-              <b>Rester sur les chemins et ourlets :</b> respectez les cultures, les vergers privés et les prairies de fauche destinées au foin.
-            </li>
-          </ul>
-          <div style={{ marginTop: '14px', display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
+          <div style={{ marginTop: '18px', display: 'flex', flexWrap: 'wrap', gap: '10px' }}>
             <Link className="btn" to="/participer">Apprendre à poster sur iNaturalist &rarr;</Link>
             <Link className="btn-outline" to="/carte">Repérer les secteurs à explorer sur la Carte</Link>
             <Link className="btn-outline" to="/fiches">Parcourir les Fiches Espèces</Link>

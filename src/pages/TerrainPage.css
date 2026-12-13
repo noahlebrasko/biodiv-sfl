@@ -41,6 +41,45 @@
   padding: 24px 20px 56px;
 }
 
+.tr-guide-box {
+  background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+  border: 1px solid #bbf7d0;
+  border-left: 6px solid #15803d;
+  border-radius: 14px;
+  padding: 18px 20px;
+  margin-bottom: 20px;
+}
+
+.tr-guide-box h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  font-weight: 800;
+  color: #14532d;
+}
+
+.tr-guide-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px;
+}
+
+.tr-guide-step {
+  background: #fff;
+  border: 1px solid #dcfce7;
+  border-radius: 10px;
+  padding: 11px 13px;
+  font-size: 13px;
+  color: #334155;
+  line-height: 1.48;
+}
+
+.tr-guide-step strong {
+  display: block;
+  color: #15803d;
+  margin-bottom: 3px;
+  font-size: 13.5px;
+}
+
 .tr-top-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));

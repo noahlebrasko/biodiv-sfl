@@ -3,6 +3,7 @@ import { Link, useNavigate, useSearchParams } from 'react-router-dom';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import fichesData from '../data/fiches.json';
+import dashData from '../data/dashboard_data.json';
 import { loadTerrainState, toggleCellExplored } from '../utils/terrainStorage';
 import './CartePage.css';
 
@@ -686,15 +687,16 @@ export default function CartePage() {
           </div>
           <div className="carte-stat-box">
             <div className="carte-stat-val" style={{ color: '#92400e' }}>
-              51
+              {dashData.metrics?.patrimonial || 61}
             </div>
             <div className="carte-stat-lbl">Protégées (masquées)</div>
           </div>
         </div>
 
         <div className="carte-sb-warn">
-          <b>Protection des milieux sensibles :</b> la localisation GPS exacte des 51 espèces
-          protégées ou menacées (mares, orchidées, rapaces…) est volontairement masquée.
+          <b>Protection de la faune &amp; des milieux sensibles :</b> la localisation GPS des{' '}
+          {dashData.metrics?.patrimonial || 61} espèces protégées ou menacées ainsi que celle des
+          mammifères et oiseaux chassables (blaireau, renard, chevreuil…) est volontairement masquée.
         </div>
 
         <div className="carte-sb-body">

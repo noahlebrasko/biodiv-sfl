@@ -55,7 +55,7 @@ export default function HomePage() {
         <div className="stats-bar">
           <div className="st-card"><div className="v">{totalTaxa}</div><div className="l">Espèces &amp; groupes observés</div><div className="s">dont {speciesLevel} identifiées à l&apos;espèce</div></div>
           <div className="st-card"><div className="v">{totalObs}</div><div className="l">Observations recensées</div><div className="s">dont {publicPoints} points publics cartographiés</div></div>
-          <div className="st-card"><div className="v">{patrimonialCount}</div><div className="l">Espèces protégées ou rares</div><div className="s">localisations masquées par protection</div></div>
+          <div className="st-card"><div className="v">{patrimonialCount}</div><div className="l">Espèces protégées ou rares</div><div className="s">et faune sensible masquée sur la carte</div></div>
           <div className="st-card"><div className="v">80</div><div className="l">Secteurs encore vierges</div><div className="s">carrés de 250 m à explorer en balade</div></div>
           <div className="st-card"><div className="v">{quizCount}</div><div className="l">Espèces en Quiz photo</div><div className="s">validées « Qualité recherche »</div></div>
         </div>
@@ -82,15 +82,15 @@ export default function HomePage() {
         </section>
 
         <div className="sec-hdr">
-          <h2>À quoi sert cet observatoire communal ?</h2>
-          <p>Des outils interactifs et accessibles à tous les habitants de Saint-François-Lacroix.</p>
+          <h2>Ce que vous trouverez sur ce site</h2>
+          <p>Des outils simples et gratuits pour découvrir la faune et la flore de Saint-François-Lacroix.</p>
         </div>
         <div className="grid3">
           <div className="card">
             <div>
               <div className="ico">🗺️</div>
               <h3>1. Carte du village</h3>
-              <p>Parcourez les <b>{publicPoints} observations publiques</b> sur fond IGN officiel et repérez les <b>80 secteurs encore peu explorés</b> pour vos balades. Les <b>{patrimonialCount} espèces sensibles restent masquées</b> pour protéger leurs refuges.</p>
+              <p>Parcourez les <b>{publicPoints} observations publiques</b> sur fond IGN officiel et repérez les <b>80 secteurs encore peu explorés</b> pour vos balades. Les espèces protégées et la faune sensible restent masquées pour leur tranquillité.</p>
             </div>
             <Link className="btn" to="/carte">Ouvrir la Carte &rarr;</Link>
           </div>
@@ -247,8 +247,8 @@ export default function HomePage() {
         <div className="steps">
           <div style={{ display: 'flex', flexWrap: 'wrap', justifyContent: 'space-between', alignItems: 'center', gap: '10px', marginBottom: '12px' }}>
             <div>
-              <h2 style={{ margin: '0 0 2px', color: '#14532d', fontSize: '20px' }}>Comment participer depuis votre jardin ou en balade ?</h2>
-              <p style={{ margin: 0, fontSize: '13.5px', color: '#166534' }}>Pas besoin d&apos;être spécialiste : chaque photo compte pour mieux connaître le village.</p>
+              <h2 style={{ margin: '0 0 2px', color: '#14532d', fontSize: '20px' }}>Envie de donner un coup de main depuis votre jardin ou en balade ?</h2>
+              <p style={{ margin: 0, fontSize: '13.5px', color: '#166534' }}>Pas besoin d&apos;être spécialiste : chaque photo prise près de chez vous fait avancer la connaissance du village.</p>
             </div>
             <Link className="btn" to="/participer">Guide complet pour installer iNaturalist &rarr;</Link>
           </div>
