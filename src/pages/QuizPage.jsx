@@ -524,6 +524,37 @@ export default function QuizPage() {
                       })}
                     </div>
 
+                    <div className="q-actions" style={{ marginTop: '12px', marginBottom: chosenTid !== null ? '12px' : '0' }}>
+                      <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
+                        {chosenTid !== null && (
+                          <>
+                            {linkedSlug ? (
+                              <Link className="q-btn-sec" to={`/fiches/${linkedSlug}`}>
+                                📖 Lire sa Fiche Espèce &rarr;
+                              </Link>
+                            ) : (
+                              <a
+                                className="q-btn-sec"
+                                href={`https://www.inaturalist.org/taxa/${current.tid}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                En savoir plus sur iNaturalist &rarr;
+                              </a>
+                            )}
+                          </>
+                        )}
+                      </div>
+
+                      <button type="button" className="q-btn-prim" onClick={handleNext}>
+                        {mode === 'defi' && defiIdx >= defiTarget
+                          ? 'Voir mon bilan →'
+                          : mode === 'defi'
+                          ? 'Question suivante →'
+                          : 'Espèce suivante →'}
+                      </button>
+                    </div>
+
                     {chosenTid !== null && (
                       <div className={`q-feedback ${chosenTid === current.tid ? 'ok' : 'ko'}`}>
                         {chosenTid === current.tid ? (
@@ -554,76 +585,73 @@ export default function QuizPage() {
                   </>
                 )}
 
-                {mode === 'flash' && flashOpen && (
-                  <div className="fc-reveal">
-                    <div style={{ fontSize: '18px', fontWeight: 800, color: '#14532d' }}>
-                      {current.fr}
-                    </div>
-                    <div style={{ fontSize: '14px', fontStyle: 'italic', color: '#475569', marginBottom: '8px' }}>
-                      {current.s} (Famille : {current.fam})
-                    </div>
-                    <div style={{ fontSize: '13.5px', color: '#334155' }}>
-                      <b>Où la voir chez nous :</b> {current.hab}
-                      <br />
-                      {current.stat && (
-                        <>
-                          <b>Statut :</b> {current.stat}
-                          <br />
-                        </>
-                      )}
-                      {current.eco && (
-                        <>
-                          <b>À savoir :</b> {current.eco}
-                        </>
-                      )}
-                    </div>
-                  </div>
-                )}
-
-                <div className="q-actions">
-                  <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
-                    {mode === 'flash' && (
-                      <button
-                        type="button"
-                        className="q-btn-sec"
-                        onClick={() => {
-                          const next = !flashOpen;
-                          setFlashOpen(next);
-                          if (next) markMastered(current.tid);
-                        }}
-                      >
-                        {flashOpen ? 'Masquer la réponse' : "Voir le nom & l'histoire"}
-                      </button>
-                    )}
-
-                    {(chosenTid !== null || (mode === 'flash' && flashOpen)) && (
-                      <>
-                        {linkedSlug ? (
-                          <Link className="q-btn-sec" to={`/fiches/${linkedSlug}`}>
-                            📖 Lire sa Fiche Espèce &rarr;
-                          </Link>
-                        ) : (
-                          <a
-                            className="q-btn-sec"
-                            href={`https://www.inaturalist.org/taxa/${current.tid}`}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                          >
-                            En savoir plus sur iNaturalist &rarr;
-                          </a>
+                {mode === 'flash' && (
+                  <>
+                    <div className="q-actions" style={{ marginTop: '8px', marginBottom: flashOpen ? '12px' : '0' }}>
+                      <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', alignItems: 'center' }}>
+                        <button
+                          type="button"
+                          className="q-btn-sec"
+                          onClick={() => {
+                            const next = !flashOpen;
+                            setFlashOpen(next);
+                            if (next) markMastered(current.tid);
+                          }}
+                        >
+                          {flashOpen ? 'Masquer la réponse' : "Voir le nom & l'histoire"}
+                        </button>
+                        {flashOpen && (
+                          <>
+                            {linkedSlug ? (
+                              <Link className="q-btn-sec" to={`/fiches/${linkedSlug}`}>
+                                📖 Lire sa Fiche Espèce &rarr;
+                              </Link>
+                            ) : (
+                              <a
+                                className="q-btn-sec"
+                                href={`https://www.inaturalist.org/taxa/${current.tid}`}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                              >
+                                En savoir plus sur iNaturalist &rarr;
+                              </a>
+                            )}
+                          </>
                         )}
-                      </>
-                    )}
-                  </div>
+                      </div>
 
-                  <button type="button" className="q-btn-prim" onClick={handleNext}>
-                    {mode === 'defi' && defiIdx >= defiTarget
-                      ? 'Voir mon bilan →'
-                      : mode === 'defi'
-                      ? 'Question suivante →'
-                      : 'Espèce suivante →'}
-                  </button>
-                </div>
+                      <button type="button" className="q-btn-prim" onClick={handleNext}>
+                        Espèce suivante →
+                      </button>
+                    </div>
+
+                    {flashOpen && (
+                      <div className="fc-reveal">
+                        <div style={{ fontSize: '18px', fontWeight: 800, color: '#14532d' }}>
+                          {current.fr}
+                        </div>
+                        <div style={{ fontSize: '14px', fontStyle: 'italic', color: '#475569', marginBottom: '8px' }}>
+                          {current.s} (Famille : {current.fam})
+                        </div>
+                        <div style={{ fontSize: '13.5px', color: '#334155' }}>
+                          <b>Où la voir chez nous :</b> {current.hab}
+                          <br />
+                          {current.stat && (
+                            <>
+                              <b>Statut :</b> {current.stat}
+                              <br />
+                            </>
+                          )}
+                          {current.eco && (
+                            <>
+                              <b>À savoir :</b> {current.eco}
+                            </>
+                          )}
+                        </div>
+                      </div>
+                    )}
+                  </>
+                )}
               </>
             )
           )}
