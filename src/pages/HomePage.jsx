@@ -9,7 +9,7 @@ export default function HomePage() {
           <div>
             <h1>À la découverte de la nature vivante autour de notre village</h1>
             <p className="lead">
-              Saviez-vous que plus de <b>1 031 espèces sauvages</b> — oiseaux, insectes, papillons, fleurs des prés, amphibiens et champignons — ont déjà été recensées sur le territoire de Saint-François-Lacroix ? Pensé pour être simple et concret, ce site invite chaque habitant, enfant, promeneur ou passionné de la nature à mieux observer, reconnaître et préserver ce patrimoine vivant.
+              On croise souvent la nature autour de Saint-François-Lacroix sans toujours savoir qui l&apos;habite vraiment. Pourtant, plus de <b>1 031 espèces</b> d&apos;oiseaux, d&apos;insectes, de plantes, d&apos;amphibiens et de champignons y ont déjà été recensées. Que vous soyez simple promeneur, curieux, enfant ou passionné, ce site est là pour vous faire découvrir les voisins sauvages de notre magnifique commune et apprendre à les préserver au quotidien.
             </p>
             <div className="cta-row">
               <Link className="cta-main" to="/carte">Explorer la carte du village &rarr;</Link>
@@ -52,10 +52,10 @@ export default function HomePage() {
             <span className="ed-tag">Manifeste local • Vie sauvage de proximité</span>
             <h2>La biodiversité extraordinaire qui se cache au cœur de nos bocages et de notre petite commune</h2>
             <p>
-              On imagine souvent la nature remarquable loin d&apos;ici, dans les grands parcs nationaux ou en montagne. Pourtant, elle bat à plein poumon juste derrière nos jardins : dans les <b>haies vives d&apos;aubépine et de prunellier</b>, les <b>vieux vergers de mirabelliers et pommiers</b>, les talus fleuris, les fossés humides et les lisières qui relient Saint-François et Lacroix au sein de notre même village.
+              On pense souvent qu&apos;il faut aller en montagne ou dans un grand parc national pour voir une nature riche. En réalité, elle est déjà là, juste derrière nos jardins : dans les <b>haies d&apos;aubépine et de prunellier</b>, les <b>vieux vergers de mirabelliers et de pommiers</b>, les talus fleuris, les fossés humides et les lisières qui relient Saint-François à Lacroix.
             </p>
             <p>
-              Dans une commune rurale à taille humaine comme <b>Saint-François-Lacroix</b>, chaque haie préservée sert d&apos;autoroute à la vie : une simple bande enherbée abrite des dizaines d&apos;abeilles sauvages et de papillons de nuit ; une mare discrète ou un creux d&apos;ornière permet encore au rare <b>Sonneur à ventre jaune</b> de survivre ; un vieux tronc mort nourrit pics, coléoptères et lichens. Notre territoire bocager regorge d&apos;une vie insoupçonnée qu&apos;il suffit d&apos;apprendre à regarder pour avoir envie de la protéger ensemble.
+              Dans notre village, chaque élément du paysage compte. Une bande d&apos;herbe non tondue abrite des dizaines d&apos;abeilles sauvages et de papillons de nuit ; une mare ou une simple ornière humide permet encore au <b>Sonneur à ventre jaune</b>, un petit crapaud devenu rare, de se reproduire ; un vieux tronc mort nourrit pics, coléoptères et lichens. C&apos;est toute cette vie discrète que ce site propose de mieux regarder, pour apprendre à la préserver ensemble.
             </p>
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', marginTop: '12px' }}>
               <Link className="btn" to="/fiches">Découvrir les Fiches Espèces &rarr;</Link>
