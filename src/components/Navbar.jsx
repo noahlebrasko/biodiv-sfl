@@ -323,7 +323,7 @@ export default function Navbar() {
               </div>
             </div>
             <p className="taxon-modal-note">
-              Ce taxon figure dans l&apos;inventaire communal (1 031 taxons recensés) et peut être
+              Ce taxon figure dans l&apos;inventaire communal ({taxaData.length.toLocaleString('fr-FR')} taxons recensés) et peut être
               filtré directement sur la Carte Interactive ou recherché dans les Fiches Espèces.
             </p>
             <div className="taxon-modal-actions">

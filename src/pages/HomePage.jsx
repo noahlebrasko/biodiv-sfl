@@ -1,7 +1,20 @@
 import { Link } from 'react-router-dom';
+import dashData from '../data/dashboard_data.json';
+import quizItems from '../data/quiz_items.json';
+import fichesData from '../data/fiches.json';
 import './HomePage.css';
 
 export default function HomePage() {
+  const m = dashData.metrics || {};
+  const fmt = (n) => Number(n || 0).toLocaleString('fr-FR');
+  const totalTaxa = fmt(m.total_taxa || 1084);
+  const speciesLevel = fmt(m.species_level || 834);
+  const totalObs = fmt(m.total_obs || 2000);
+  const publicPoints = fmt(m.public_points || 1877);
+  const patrimonialCount = fmt(m.patrimonial || 61);
+  const quizCount = fmt(quizItems.length || 376);
+  const fichesCount = fmt(fichesData.length || 100);
+
   return (
     <>
       <section className="hero">
@@ -9,7 +22,7 @@ export default function HomePage() {
           <div>
             <h1>À la découverte de la nature vivante autour de notre village</h1>
             <p className="lead">
-              On croise souvent la nature autour de Saint-François-Lacroix sans toujours savoir qui l&apos;habite vraiment. Pourtant, plus de <b>1 031 espèces</b> d&apos;oiseaux, d&apos;insectes, de plantes, d&apos;amphibiens et de champignons y ont déjà été recensées. Que vous soyez simple promeneur, curieux, enfant ou passionné, ce site est là pour vous faire découvrir les voisins sauvages de notre magnifique commune et apprendre à les préserver au quotidien.
+              On croise souvent la nature autour de Saint-François-Lacroix sans toujours savoir qui l&apos;habite vraiment. Pourtant, plus de <b>{totalTaxa} espèces</b> d&apos;oiseaux, d&apos;insectes, de plantes, d&apos;amphibiens et de champignons y ont déjà été recensées. Que vous soyez simple promeneur, curieux, enfant ou passionné, ce site est là pour vous faire découvrir les voisins sauvages de notre magnifique commune et apprendre à les préserver au quotidien.
             </p>
             <div className="cta-row">
               <Link className="cta-main" to="/carte">Explorer la carte du village &rarr;</Link>
@@ -40,11 +53,11 @@ export default function HomePage() {
 
       <main className="wrap">
         <div className="stats-bar">
-          <div className="st-card"><div className="v">1 031</div><div className="l">Espèces &amp; groupes observés</div><div className="s">dont 799 identifiées à l&apos;espèce</div></div>
-          <div className="st-card"><div className="v">1 895</div><div className="l">Observations recensées</div><div className="s">dont 1 789 points publics cartographiés</div></div>
-          <div className="st-card"><div className="v">51</div><div className="l">Espèces protégées ou rares</div><div className="s">localisations masquées par protection</div></div>
+          <div className="st-card"><div className="v">{totalTaxa}</div><div className="l">Espèces &amp; groupes observés</div><div className="s">dont {speciesLevel} identifiées à l&apos;espèce</div></div>
+          <div className="st-card"><div className="v">{totalObs}</div><div className="l">Observations recensées</div><div className="s">dont {publicPoints} points publics cartographiés</div></div>
+          <div className="st-card"><div className="v">{patrimonialCount}</div><div className="l">Espèces protégées ou rares</div><div className="s">localisations masquées par protection</div></div>
           <div className="st-card"><div className="v">80</div><div className="l">Secteurs encore vierges</div><div className="s">carrés de 250 m à explorer en balade</div></div>
-          <div className="st-card"><div className="v">376</div><div className="l">Espèces en Quiz photo</div><div className="s">validées « Qualite recherche »</div></div>
+          <div className="st-card"><div className="v">{quizCount}</div><div className="l">Espèces en Quiz photo</div><div className="s">validées « Qualité recherche »</div></div>
         </div>
 
         <section className="editorial-band">
@@ -77,7 +90,7 @@ export default function HomePage() {
             <div>
               <div className="ico">🗺️</div>
               <h3>1. Carte du village</h3>
-              <p>Explorez les <b>1 789 observations publiques</b> sur fond IGN officiel et repérez les <b>80 secteurs encore vierges</b> pour vos promenades. Les <b>51 espèces protégées restent masquées</b> pour préserver leurs milieux de vie.</p>
+              <p>Parcourez les <b>{publicPoints} observations publiques</b> sur fond IGN officiel et repérez les <b>80 secteurs encore peu explorés</b> pour vos balades. Les <b>{patrimonialCount} espèces sensibles restent masquées</b> pour protéger leurs refuges.</p>
             </div>
             <Link className="btn" to="/carte">Ouvrir la Carte &rarr;</Link>
           </div>
@@ -85,15 +98,15 @@ export default function HomePage() {
             <div>
               <div className="ico">🌿</div>
               <h3>2. Les 13 milieux naturels</h3>
-              <p>Prairies mésophiles ou humides, mégaphorbiaies, haies, saulaies, boisements, mares, ruisseaux, bois mort, vergers et bâtis : cliquez sur chaque habitat pour ouvrir sa fiche.</p>
+              <p>Prairies fleuries, haies bocagères, saulaies, boisements, mares, ruisseaux, vieux vergers et murets du village : cliquez sur chaque habitat pour voir qui y vit et comment le préserver.</p>
             </div>
             <Link className="btn" to="/milieux">Explorer les milieux &rarr;</Link>
           </div>
           <div className="card">
             <div>
               <div className="ico">📚</div>
-              <h3>3. 100 Fiches Espèces &amp; Saisons</h3>
-              <p>Consultez nos <b>100 fiches espèces illustrées</b> (planches naturalistes, critères amateur &amp; scientifiques + tirage aléatoire) et la rubrique <b>Chiffres</b>.</p>
+              <h3>3. {fichesCount} Fiches Espèces &amp; Saisons</h3>
+              <p>Feuilletez nos <b>{fichesCount} fiches illustrées</b> (repères simples pour reconnaître chaque espèce sur le terrain, conseils de préservation et tirage aléatoire) et suivez le rythme des saisons dans <b>Chiffres</b>.</p>
             </div>
             <Link className="btn" to="/fiches">Voir les Fiches Espèces &rarr;</Link>
           </div>
@@ -101,23 +114,23 @@ export default function HomePage() {
             <div>
               <div className="ico">🎯</div>
               <h3>4. Quiz naturaliste</h3>
-              <p>Testez vos connaissances sur les <b>376 espèces « Qualité recherche »</b> de la commune : 5 niveaux progressifs (de <i>Découverte débutant</i> à <i>Expert</i> + <i>Trésors protégés</i>), défi en 10 questions et carnet personnel.</p>
+              <p>Reconnaissez en photo les <b>{quizCount} espèces validées</b> de la commune : 5 niveaux progressifs (de <i>Débutant</i> à <i>Expert</i>), défi express en 10 questions et carnet personnel de découvertes.</p>
             </div>
             <Link className="btn" to="/quiz">Jouer au quiz &rarr;</Link>
           </div>
           <div className="card">
             <div>
               <div className="ico">🔦</div>
-              <h3>5. Aller plus loin (Techniques)</h3>
-              <p>Découvrez 6 techniques de terrain respectueuses pour observer la vie discrète : <b>recherche à vue, piège lumineux, parapluie japonais, filet fauchoir, loupe et indices de présence</b>.</p>
+              <h3>5. Observer sur le terrain</h3>
+              <p>Apprenez 6 astuces simples et douces pour voir la vie discrète dans votre jardin ou en promenade : <b>jumelles, parapluie japonais, filet, loupe, drap nocturne et indices de présence</b>.</p>
             </div>
-            <Link className="btn" to="/aller-plus-loin">Découvrir les techniques &rarr;</Link>
+            <Link className="btn" to="/aller-plus-loin">Découvrir les méthodes &rarr;</Link>
           </div>
           <div className="card">
             <div>
               <div className="ico">📱</div>
               <h3>6. Participer (iNaturalist)</h3>
-              <p>Installez gratuitement <b>iNaturalist</b> (ou <i>Seek</i> pour les enfants) et publiez vos photos prises dans votre jardin ou en promenade : chaque observation enrichit l&apos;atlas communal !</p>
+              <p>Installez gratuitement <b>iNaturalist</b> (ou <i>Seek</i> avec les enfants) et partagez vos photos du jardin ou des chemins : des naturalistes vous aident à identifier l&apos;espèce et vos trouvailles complètent l&apos;atlas !</p>
             </div>
             <Link className="btn" to="/participer">Installer &amp; participer &rarr;</Link>
           </div>
@@ -161,7 +174,7 @@ export default function HomePage() {
               <span className="sp-tag">4e rang • Oiseaux Annexe I • En danger Grand Est</span>
               <h4>Le Busard Saint-Martin</h4>
               <div className="sp-sci">Circus cyaneus • 1 obs. Qualité recherche</div>
-              <p>Rapace élégant des plaines et milieux ouverts (mâle gris pâle et blanc à pointes noires), protégé en France et en Europe, classé En danger en Grand Est (localisation masquée). Photo : Ron Knight (CC BY) — <a href="fiches/06_busard_saint_martin.html" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</a></p>
+              <p>Rapace élégant des plaines et milieux ouverts (mâle gris pâle et blanc à pointes noires), protégé en France et en Europe, classé En danger en Grand Est (localisation masquée). Photo : Ron Knight (CC BY) — <Link to="/fiches/06_busard_saint_martin" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</Link></p>
             </div>
           </div>
           <div className="sp-card">
@@ -170,7 +183,7 @@ export default function HomePage() {
               <span className="sp-tag">5e rang • Protégé FR &amp; Europe • Directive Habitats</span>
               <h4>Le Sphinx de l&apos;épilobe</h4>
               <div className="sp-sci">Proserpinus proserpina • 1 obs. Qualité recherche</div>
-              <p>Papillon crépusculaire vert mousse aux ailes dentelées, protégé en France et en Europe (Annexe IV Directive Habitats), lié aux lisières humides à épilobes et salicaire. Photo : Lucarelli (CC BY-SA 3.0) — <a href="fiches/20_sphinx_epilobe.html" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</a></p>
+              <p>Papillon crépusculaire vert mousse aux ailes dentelées, protégé en France et en Europe (Annexe IV Directive Habitats), lié aux lisières humides à épilobes et salicaire. Photo : Lucarelli (CC BY-SA 3.0) — <Link to="/fiches/20_sphinx_epilobe" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</Link></p>
             </div>
           </div>
           <div className="sp-card">
@@ -179,7 +192,7 @@ export default function HomePage() {
               <span className="sp-tag">6e rang • ZNIEFF Lorraine • Zones humides</span>
               <h4>Le Criquet ensanglanté</h4>
               <div className="sp-sci">Stethophyma grossum • 1 obs. Qualité recherche</div>
-              <p>Grand criquet coloré des prairies humides (déterminant ZNIEFF Lorraine, quasi menacé en Grand Est), véritable indicateur de la santé des zones humides. Photo : Andreas Eichler (CC BY-SA 4.0) — <a href="fiches/39_criquet_ensanglante.html" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</a></p>
+              <p>Grand criquet coloré des prairies humides (déterminant ZNIEFF Lorraine, quasi menacé en Grand Est), véritable indicateur de la santé des zones humides. Photo : Andreas Eichler (CC BY-SA 4.0) — <Link to="/fiches/39_criquet_ensanglante" style={{ color: '#15803d', fontWeight: 700, textDecoration: 'none' }}>Voir sa fiche &rarr;</Link></p>
             </div>
           </div>
         </div>
@@ -280,8 +293,8 @@ export default function HomePage() {
           <div className="doc-box">
             <div>
               <span className="doc-tag">Tableau Excel (6 onglets)</span>
-              <h3 style={{ margin: '4px 0', fontSize: '15px' }}>Base complète des 1 031 espèces</h3>
-              <p style={{ margin: 0, fontSize: '12.5px', color: '#475569' }}>Catalogue filtrable avec statuts protégés, calendrier mensuel, file d&apos;identification et registre complet des 1 895 observations.</p>
+              <h3 style={{ margin: '4px 0', fontSize: '15px' }}>Base complète des espèces recensées</h3>
+              <p style={{ margin: 0, fontSize: '12.5px', color: '#475569' }}>Catalogue filtrable avec statuts protégés, calendrier mensuel, file d&apos;identification et registre des observations de la commune.</p>
             </div>
             <a className="btn-sm" href="04_Base_Biodiversite_Saint_Francois_Lacroix.xlsx">Ouvrir le classeur Excel &rarr;</a>
           </div>
@@ -289,7 +302,7 @@ export default function HomePage() {
             <div>
               <span className="doc-tag">Cartographie QGIS / Google Earth</span>
               <h3 style={{ margin: '4px 0', fontSize: '15px' }}>Fichiers SIG (espèces protégées masquées)</h3>
-              <p style={{ margin: 0, fontSize: '12.5px', color: '#475569' }}>Contours de la commune, grille 250 m des secteurs à explorer et 1 789 observations publiques prêtes pour logiciel cartographique.</p>
+              <p style={{ margin: 0, fontSize: '12.5px', color: '#475569' }}>Contours de la commune, grille 250 m des secteurs à explorer et {publicPoints} observations publiques prêtes pour logiciel cartographique.</p>
             </div>
             <div style={{ display: 'flex', gap: '6px', flexWrap: 'wrap' }}>
               <a className="btn-sm" href="02_Observations_Saint_Francois_Lacroix.kml">Google Earth (.kml)</a>

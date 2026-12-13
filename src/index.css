@@ -55,18 +55,28 @@ button, a, select, input, summary {
 .site-brand {
   display: flex;
   align-items: center;
-  gap: 9px;
+  gap: 10px;
   text-decoration: none;
   color: #fff;
   min-width: 0;
+  padding: 4px 11px 4px 7px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.09);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  transition: background 0.16s, border-color 0.16s;
+}
+
+.site-brand:hover {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.32);
 }
 
 .site-brand img {
-  width: 31px;
-  height: 35px;
+  width: 34px;
+  height: 38px;
   flex-shrink: 0;
   object-fit: contain;
-  filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.3));
+  filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.35));
 }
 
 .site-brand-txt {
@@ -74,15 +84,17 @@ button, a, select, input, summary {
 }
 
 .site-brand-txt .t1 {
-  font-size: 15px;
-  font-weight: 800;
+  font-size: 16.5px;
+  font-weight: 900;
   line-height: 1.15;
-  letter-spacing: -0.2px;
+  letter-spacing: -0.25px;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.25);
 }
 
 .site-brand-txt .t2 {
-  font-size: 10.5px;
-  color: #d8f3dc;
+  font-size: 11px;
+  font-weight: 600;
+  color: #bbf7d0;
 }
 
 .nav-burger {
@@ -491,13 +503,18 @@ button, a, select, input, summary {
 }
 
 @media (max-width: 540px) {
+  .site-brand {
+    padding: 3px 9px 3px 6px;
+    gap: 8px;
+  }
+
   .site-brand img {
-    width: 28px;
-    height: 32px;
+    width: 30px;
+    height: 34px;
   }
 
   .site-brand-txt .t1 {
-    font-size: 13.8px;
+    font-size: 14.8px;
   }
 
   .site-brand-txt .t2 {

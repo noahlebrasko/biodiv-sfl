@@ -1,8 +1,12 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import dashData from '../data/dashboard_data.json';
 import './InnerPages.css';
 
 export default function ParticiperPage() {
+  const m = dashData.metrics || {};
+  const totalObs = Number(m.total_obs || 2000).toLocaleString('fr-FR');
+  const totalTaxa = Number(m.total_taxa || 1084).toLocaleString('fr-FR');
   const [liveData, setLiveData] = useState(null);
 
   useEffect(() => {
@@ -37,7 +41,7 @@ export default function ParticiperPage() {
 
       <main className="wrap">
         <div className="alert-ok">
-          <b>Comment vos sorties nourrissent aussi l&apos;inventaire local :</b> si <b>1 895 observations et 1 031 espèces</b> ont déjà été relevées sur Saint-François-Lacroix via iNaturalist, certains secteurs comme le côté de <b>Lacroix</b> ne possèdent pas encore d&apos;observations ! Vos balades complètent directement cet atlas vivant.
+          <b>Comment vos sorties nourrissent aussi l&apos;inventaire local :</b> si <b>{totalObs} observations et {totalTaxa} espèces</b> ont déjà été relevées sur Saint-François-Lacroix via iNaturalist, certains secteurs comme le côté de <b>Lacroix</b> manquent encore d&apos;observations ! Vos balades complètent directement cet atlas vivant.
         </div>
 
         <div className="sec-hdr">

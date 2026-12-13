@@ -278,7 +278,7 @@ export default function QuizPage() {
             <h1>Quiz Biodiversité de Saint-François-Lacroix</h1>
             <p>
               Progressez à votre rythme sur <b>5 niveaux gradués</b> — des animaux et plantes les
-              plus familiers du village jusqu&apos;aux trésors naturalistes confirmés (376 espèces).
+              plus familiers du village jusqu&apos;aux trésors naturalistes confirmés ({quizItems.length.toLocaleString('fr-FR')} espèces).
             </p>
           </div>
           <div className="quiz-mode-tabs">

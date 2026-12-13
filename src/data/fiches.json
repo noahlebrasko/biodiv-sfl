@@ -216,12 +216,12 @@
     "grp": "Mammifères",
     "hab": "Lisières boisées, prairies fauchées, champs et haies",
     "img": "assets/fiches/04_renard_roux_1.jpg",
-    "cnt": 6,
+    "cnt": 7,
     "prot": false,
     "plate": false,
     "pills": [
       "Mammifères • Fiche 4 / 100",
-      "Observée à Saint-François-Lacroix : 6 obs. (2 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 7 obs. (3 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -1494,12 +1494,12 @@
     "grp": "Papillons",
     "hab": "Prairies naturelles, ourlets de haies, landes et vergers",
     "img": "assets/fiches/22_bombyx_ronce_1.jpg",
-    "cnt": 7,
+    "cnt": 8,
     "prot": false,
     "plate": false,
     "pills": [
       "Papillons • Fiche 22 / 100",
-      "Observée à Saint-François-Lacroix : 7 obs. (7 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 8 obs. (8 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -2740,12 +2740,12 @@
     "grp": "Arachnides",
     "hab": "Feuillages de haies, lisières boisées et vieux vergers (écorces en hiver)",
     "img": "assets/fiches/40_anyphene_chevrons_1.jpg",
-    "cnt": 11,
+    "cnt": 12,
     "prot": false,
     "plate": false,
     "pills": [
       "Arachnides • Fiche 40 / 100",
-      "Observée à Saint-François-Lacroix : 11 obs. (11 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 12 obs. (12 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -2809,12 +2809,12 @@
     "grp": "Arachnides",
     "hab": "Caves, salles de bains, tas de bois, cavités de talus et vieux murs",
     "img": "assets/fiches/41_eratigena_atrica_1.jpg",
-    "cnt": 1,
+    "cnt": 4,
     "prot": false,
     "plate": false,
     "pills": [
       "Arachnides • Fiche 41 / 100",
-      "Observée à Saint-François-Lacroix : 1 obs. (0 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 4 obs. (0 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -4122,7 +4122,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Espèce patrimoniale observée à Saint-François-Lacroix (1 obs. Qualité recherche, espèce déterminante ZNIEFF Lorraine et Quasi menacée en Grand Est). Cavernicole secondaire qui réutilise d'anciennes loges de pics ou cavités de vieux arbres fruitiers dans les vergers haute-tige proches de prairies pâturées ou sèches riches en fourmilières (*Lasius*, *Formica*)."
+        "text": "Espèce patrimoniale observée à Saint-François-Lacroix (1 obs. Qualité recherche, espèce déterminante ZNIEFF Lorraine et Quasi menacée en Grand Est). Cavernicole secondaire qui réutilise d'anciennes loges de pics ou cavités de vieux arbres fruitiers dans les vergers haute-tige proches de prairies pâturées ou sèches riches en fourmilières (Lasius, Formica)."
       }
     ],
     "care": "Conserver impérativement les vieux fruitiers creux dans les vergers communaux, préserver les talus et prairies non retournés ni traités abritant les fourmilières, et installer si besoin des nichoirs spécifiques à trou de 32-35 mm.",
@@ -4188,7 +4188,7 @@
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
-        "text": "Saurien apode recouvert d'écailles cycloïdes imbriquées soutenues par des ostéodermes lui donnant un aspect luisant et rigide. Comme beaucoup de lézards, il pratique l'autotomie caudale (d'où *fragilis*) : saisie par un prédateur, la queue se détache et s'agite pour faire diversion ; les vieux mâles présentent parfois des ponctuations bleutées dorsales."
+        "text": "Saurien apode recouvert d'écailles cycloïdes imbriquées soutenues par des ostéodermes lui donnant un aspect luisant et rigide. Comme beaucoup de lézards, il pratique l'autotomie caudale (d'où fragilis) : saisie par un prédateur, la queue se détache et s'agite pour faire diversion ; les vieux mâles présentent parfois des ponctuations bleutées dorsales."
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
@@ -4245,7 +4245,7 @@
       "L'extrémité noire de l'aile antérieure est ornée de taches blanches éclatantes, et la bordure de l'aile postérieure est elle aussi rouge.",
       "Le revers des ailes inférieures imite une écorce brun-gris finement marbrée, permettant un excellent camouflage ailes fermées."
     ],
-    "confusion": "Inconfondable sur le territoire communal dès qu'il ouvre les ailes ; seule la Belle-Dame (*Vanessa cardui*) a une silhouette proche, mais sans noir uni ni bande rouge.",
+    "confusion": "Inconfondable sur le territoire communal dès qu'il ouvre les ailes ; seule la Belle-Dame (Vanessa cardui) a une silhouette proche, mais sans noir uni ni bande rouge.",
     "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Nymphalidae — Vanessa atalanta (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -4254,7 +4254,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Migrateur à grande distance arrivant du sud au printemps et produisant 1 à 2 générations estivales sur nos orties (*Urtica dioica*), où chaque chenille solitaire plie une feuille en abri soyeux. Très friand des fleurs automnales de lierre (*Hedera helix*) et des fruits tombés dans nos vergers avant la descente automnale vers le Midi."
+        "text": "Migrateur à grande distance arrivant du sud au printemps et produisant 1 à 2 générations estivales sur nos orties (Urtica dioica), où chaque chenille solitaire plie une feuille en abri soyeux. Très friand des fleurs automnales de lierre (Hedera helix) et des fruits tombés dans nos vergers avant la descente automnale vers le Midi."
       }
     ],
     "care": "Conserver des stations de Grande Ortie au soleil près des haies, préserver les lierres florissant en septembre-octobre et laisser quelques pommes ou prunes tombées au pied des vieux fruitiers en fin d'été.",
@@ -4314,7 +4314,7 @@
       "Tonalité très variable mêlant vert olive, chamois, rose tendre et brun-roux, avec une large bande médiane sombre souvent coupée en deux taches.",
       "Grosse chenille verte rayée obliquement de jaune bordé de rouge sur les flancs, portant une corne caudale bleu-vert."
     ],
-    "confusion": "Les ailes échancrées rappellent le Sphinx du peuplier (*Laothoe populi*) ou le Sphinx demi-paon (*Smerinthus ocellata*), mais ces deux espèces ne présentent pas de vert olive ni la bande centrale découpée typique du Sphinx du tilleul.",
+    "confusion": "Les ailes échancrées rappellent le Sphinx du peuplier (Laothoe populi) ou le Sphinx demi-paon (Smerinthus ocellata), mais ces deux espèces ne présentent pas de vert olive ni la bande centrale découpée typique du Sphinx du tilleul.",
     "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Sphingidae — Mimas tiliae (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -4376,7 +4376,7 @@
       "À l'aile antérieure, une petite tache blanche ronde bien isolée se distingue juste sous la grande tache centrale claire.",
       "S'envole fréquemment pour quelques mètres lorsqu'on frôle les branches basses de sureau en lisière ou au bord des chemins."
     ],
-    "confusion": "Très proche du Botys des épiaires (*Anania stachydalis*), légèrement plus petit et sans la petite tache ronde supplémentaire sous la tache discale ; *Anania lancealis* a les ailes nettement plus allongées (30-34 mm).",
+    "confusion": "Très proche du Botys des épiaires (Anania stachydalis), légèrement plus petit et sans la petite tache ronde supplémentaire sous la tache discale ; Anania lancealis a les ailes nettement plus allongées (30-34 mm).",
     "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Crambidae — Anania coronata (Hufnagel, 1767)",
     "sciBlocks": [
       {
@@ -4388,7 +4388,7 @@
         "text": "Recensé à Saint-François-Lacroix (1 obs. Qualité recherche). La chenille vert pâle vit sous les feuilles de Sureau noir abritée par un léger voile soyeux durant l'été, avant d'hiverner en cocon puis de se nymphoser au printemps."
       }
     ],
-    "care": "Conserver les pieds de Sureau noir (*Sambucus nigra*) dans les haies communales, fonds de jardins et fossés frais sans broyage intégral.",
+    "care": "Conserver les pieds de Sureau noir (Sambucus nigra) dans les haies communales, fonds de jardins et fossés frais sans broyage intégral.",
     "sources": "Observation communale SFL (iNaturalist : 1 obs. / 1 QR) • INPN / TAXREF (491390) • Lépi'Net."
   },
   {
@@ -4514,7 +4514,7 @@
       "Les deux sexes arborent une large bande transversale jaune crème sur les quatre ailes et un point blanc net cerclé de sombre aux ailes antérieures.",
       "Grosse chenille (jusqu'à 7-8 cm) gris-brun laineuse marquée d'anneaux intersegmentaires noir velouté et de taches blanches latérales."
     ],
-    "confusion": "Peut rappeler le Bombyx du trèfle (*Lasiocampa trifolii*), plus petit, plus roussâtre terne et à bande claire étroite ; sa chenille est bien connue des promeneurs sur les chemins de haies dès le printemps.",
+    "confusion": "Peut rappeler le Bombyx du trèfle (Lasiocampa trifolii), plus petit, plus roussâtre terne et à bande claire étroite ; sa chenille est bien connue des promeneurs sur les chemins de haies dès le printemps.",
     "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Lasiocampidae — Lasiocampa quercus (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -4583,7 +4583,7 @@
       "Ailes fermées, le revers est finement marbré de gris-beige et de blanc crème avec quatre à cinq petits ocelles alignés près du bord.",
       "Vol vif et soutenu souvent en ligne droite au-dessus des champs fleuris et talus ensoleillés."
     ],
-    "confusion": "Se distingue de la Petite Tortue et des nacrés (*Argynnis* / *Issoria*) par l'apex noir à taches blanches des ailes antérieures et l'absence de taches nacrées argentées sous les ailes postérieures.",
+    "confusion": "Se distingue de la Petite Tortue et des nacrés (Argynnis / Issoria) par l'apex noir à taches blanches des ailes antérieures et l'absence de taches nacrées argentées sous les ailes postérieures.",
     "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Nymphalidae — Vanessa cardui (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -4645,7 +4645,7 @@
       "Ses élytres presque parallèles sont profondément striés et dotés d'un petit angle saillant aux « épaules ».",
       "Le corselet (pronotum) est large et presque carré avec deux fentes nettes allongées de chaque côté vers l'arrière."
     ],
-    "confusion": "Se distingue d'autres grands carabes noirs forestiers (*Abax parallelus*, plus petit 14-17 mm, *Abax ovalis*, plus court et arrondi, ou *Pterostichus niger*, au pronotum rétréci vers la base) par son pronotum large et carré et sa carène humérale saillante.",
+    "confusion": "Se distingue d'autres grands carabes noirs forestiers (Abax parallelus, plus petit 14-17 mm, Abax ovalis, plus court et arrondi, ou Pterostichus niger, au pronotum rétréci vers la base) par son pronotum large et carré et sa carène humérale saillante.",
     "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Carabidae — Abax parallelepipedus (Piller & Mitterpacher, 1783)",
     "sciBlocks": [
       {
@@ -4707,7 +4707,7 @@
       "Élytres orange vif sur le devant, largement marqués d'une grande tache noire sur la moitié arrière en forme de « selle ».",
       "Le tout premier article des antennes (scape) est entièrement orange clair, sans pointe noircie."
     ],
-    "confusion": "Quasi sosie de *Badister lacertosus* (un peu plus grand, 6,2-7,2 mm, à 1er article antennaire assombri au bout) et *B. meridionalis* ; beaucoup plus petit et glabre que *Panagaeus cruxmajor* (8 mm, velu, orné d'une croix noire complète).",
+    "confusion": "Quasi sosie de Badister lacertosus (un peu plus grand, 6,2-7,2 mm, à 1er article antennaire assombri au bout) et B. meridionalis ; beaucoup plus petit et glabre que Panagaeus cruxmajor (8 mm, velu, orné d'une croix noire complète).",
     "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Carabidae — Badister bullatus (Schrank, 1798)",
     "sciBlocks": [
       {
@@ -4769,7 +4769,7 @@
       "Le bord arrière du thorax est souligné par un collier continu d'écailles jaune doré prolongé de deux taches jaunes sur les côtés (d'où « couronné »).",
       "Se promène lentement sur les chemins de terre ou au pied des pieds de carottes sauvages et cerfeuils au printemps."
     ],
-    "confusion": "Se distingue des gros charançons voisins *Liparus germanus* (montagnard, élytres constellés de mouchetures jaunes et bande thoracique interrompue) et *L. glabrirostris* (encore plus gros, 14-19 mm, sur pétasites, sans collier continu jaune).",
+    "confusion": "Se distingue des gros charançons voisins Liparus germanus (montagnard, élytres constellés de mouchetures jaunes et bande thoracique interrompue) et L. glabrirostris (encore plus gros, 14-19 mm, sur pétasites, sans collier continu jaune).",
     "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Curculionidae — Liparus coronatus (Goeze, 1777)",
     "sciBlocks": [
       {
@@ -4778,7 +4778,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observé à Saint-François-Lacroix (1 obs. Qualité recherche). L'adulte broute tiges et feuillages de carottes sauvages (*Daucus carota*), cerfeuils (*Anthriscus sylvestris*, *Chaerophyllum*) et panais (*Pastinaca*) tandis que la larve apode mine le collet et la racine pivotante avant de se nymphoser dans le sol."
+        "text": "Observé à Saint-François-Lacroix (1 obs. Qualité recherche). L'adulte broute tiges et feuillages de carottes sauvages (Daucus carota), cerfeuils (Anthriscus sylvestris, Chaerophyllum) et panais (Pastinaca) tandis que la larve apode mine le collet et la racine pivotante avant de se nymphoser dans le sol."
       }
     ],
     "care": "Conserver des accotements enherbés et talus fauchés tardivement en fin d'été le long des chemins ruraux pour permettre le développement complet des ombellifères sauvages.",
@@ -4831,7 +4831,7 @@
       "Antennes filiformes extrêmement longues, dépassant souvent la longueur totale du corps.",
       "La femelle arbore une très longue et fine tarière de ponte (oviscapte) dépassant longuement l'abdomen pour atteindre les larves sous l'écorce."
     ],
-    "confusion": "Se confond aisément sur le terrain avec d'autres Braconidae du genre *Macrocentrus* ou avec des Ichneumonidae élancés à longue tarière ; la confirmation exacte de l'espèce nécessite l'examen de la nervation alaire et des tibias sous loupe binoculaire.",
+    "confusion": "Se confond aisément sur le terrain avec d'autres Braconidae du genre Macrocentrus ou avec des Ichneumonidae élancés à longue tarière ; la confirmation exacte de l'espèce nécessite l'examen de la nervation alaire et des tibias sous loupe binoculaire.",
     "taxo": "Classe : Insecta › Ordre : Hymenoptera › Famille : Braconidae — Macrocentrus marginator (Nees, 1811)",
     "sciBlocks": [
       {
@@ -4840,7 +4840,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observé à Saint-François-Lacroix (1 obs.). Endoparasitoïde koinobionte spécialisé sur les chenilles de petits papillons Sesiidae (sésies du groseillier *Synanthedon tipuliformis*, sésie du pommier *S. myopaeformis*, sésies des saules et peupliers) dissimulées dans les galeries sous l'écorce ou la moelle des tiges, régulant naturellement ces foreurs."
+        "text": "Observé à Saint-François-Lacroix (1 obs.). Endoparasitoïde koinobionte spécialisé sur les chenilles de petits papillons Sesiidae (sésies du groseillier Synanthedon tipuliformis, sésie du pommier S. myopaeformis, sésies des saules et peupliers) dissimulées dans les galeries sous l'écorce ou la moelle des tiges, régulant naturellement ces foreurs."
       }
     ],
     "care": "Éviter les insecticides dans les vergers et jardins du village et conserver des haies diversifiées (saules, groseilliers, framboisiers, pommiers) abritant cet auxiliaire très utile.",
@@ -4900,7 +4900,7 @@
       "Une troisième longue corne sinueuse part du bouclier thoracique vers l'arrière, flottant librement au-dessus des ailes transparentes brunâtres.",
       "Immobile le long d'un rameau de ronce ou d'aubépine, il imite parfaitement une épine ou un vieux bourgeon avant de disparaître d'un saut."
     ],
-    "confusion": "Seul membre fréquent de sa famille en Lorraine avec le très discret *Gargara genistae* (3,5-5 mm, sans cornes latérales, sur genêts) ; le Membracide bison (*Stictocephala bisonia*), introduit, est vert pomme vif sans pointe libre au-dessus des ailes.",
+    "confusion": "Seul membre fréquent de sa famille en Lorraine avec le très discret Gargara genistae (3,5-5 mm, sans cornes latérales, sur genêts) ; le Membracide bison (Stictocephala bisonia), introduit, est vert pomme vif sans pointe libre au-dessus des ailes.",
     "taxo": "Classe : Insecta › Ordre : Hemiptera › Famille : Membracidae — Centrotus cornutus (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -4969,7 +4969,7 @@
       "Le rebord de l'ouverture de la coquille (péristome) chez l'adulte est épaissi, retroussé et d'un blanc pur très net.",
       "Abondant après les pluies dans les jardins, haies de lierre et le long des vieux murets du village."
     ],
-    "confusion": "Plus petit et plus sombrement marbré que l'Escargot de Bourgogne (*Helix pomatia*, 35-50 mm, coquille plus uniforme à ouverture beige-rosée) ; nettement plus grand que les escargots des haies (*Cepaea*, 18-25 mm, jaunes ou roses).",
+    "confusion": "Plus petit et plus sombrement marbré que l'Escargot de Bourgogne (Helix pomatia, 35-50 mm, coquille plus uniforme à ouverture beige-rosée) ; nettement plus grand que les escargots des haies (Cepaea, 18-25 mm, jaunes ou roses).",
     "taxo": "Classe : Gastropoda › Ordre : Stylommatophora › Famille : Helicidae — Cornu aspersum (O. F. Müller, 1774)",
     "sciBlocks": [
       {
@@ -5038,7 +5038,7 @@
       "Forme rapidement des tapis au sol grâce à ses longues tiges rampantes feuillées appelées stolons.",
       "Tige carrée portant des poils sur seulement deux faces opposées (en alternance d'un étage à l'autre)."
     ],
-    "confusion": "Se distingue de la Bugle de Genève (*Ajuga genevensis*, velue sur les 4 faces de la tige et dépourvue de stolons rampants) et de la Brunelle commune (*Prunella vulgaris*, à fleurs estivales groupées en tête courte compacte munie d'un casque supérieur).",
+    "confusion": "Se distingue de la Bugle de Genève (Ajuga genevensis, velue sur les 4 faces de la tige et dépourvue de stolons rampants) et de la Brunelle commune (Prunella vulgaris, à fleurs estivales groupées en tête courte compacte munie d'un casque supérieur).",
     "taxo": "Classe : Magnoliopsida › Ordre : Lamiales › Famille : Lamiaceae — Ajuga reptans L., 1753",
     "sciBlocks": [
       {
@@ -5107,7 +5107,7 @@
       "Feuilles vert franc profondément découpées en 3 à 7 lobes étroits et pointus (les entailles dépassent la moitié de la feuille).",
       "Bouquets de fleurs blanches à un seul style au centre en mai, suivis de petites baies rouge sombre (cenelles) renfermant un seul noyau."
     ],
-    "confusion": "Souvent confondue avec l'Aubépine à deux styles (*Crataegus laevigata*), plus forestière, aux feuilles moins découpées à lobes arrondis et à fleurs portant 2 à 3 styles ; le Prunellier (*Prunus spinosa*) fleurit en mars-avril avant les feuilles et porte des fruits bleu-noir.",
+    "confusion": "Souvent confondue avec l'Aubépine à deux styles (Crataegus laevigata), plus forestière, aux feuilles moins découpées à lobes arrondis et à fleurs portant 2 à 3 styles ; le Prunellier (Prunus spinosa) fleurit en mars-avril avant les feuilles et porte des fruits bleu-noir.",
     "taxo": "Classe : Magnoliopsida › Ordre : Rosales › Famille : Rosaceae — Crataegus monogyna Jacq., 1775",
     "sciBlocks": [
       {
@@ -5169,7 +5169,7 @@
       "Feuilles opposées ovales, au bord lisse, parcourues de nervures latérales fortement courbées qui remontent toutes vers la pointe.",
       "Test infaillible : en déchirant doucement une feuille en travers, de minuscules fils élastiques blanchâtres restent reliés entre les deux morceaux."
     ],
-    "confusion": "Se distingue du Cornouiller mâle (*Cornus mas*), qui fleurit en jaune très tôt en février-mars avant les feuilles et porte des fruits rouges allongés, ainsi que de la Bourdaine (*Frangula alnus*) aux feuilles alternes et rameaux gris-brun.",
+    "confusion": "Se distingue du Cornouiller mâle (Cornus mas), qui fleurit en jaune très tôt en février-mars avant les feuilles et porte des fruits rouges allongés, ainsi que de la Bourdaine (Frangula alnus) aux feuilles alternes et rameaux gris-brun.",
     "taxo": "Classe : Magnoliopsida › Ordre : Cornales › Famille : Cornaceae — Cornus sanguinea L., 1753",
     "sciBlocks": [
       {
@@ -5231,7 +5231,7 @@
       "Feuilles triangulaires-losangiques finement dentées, montées sur un long pétiole aplati faisant frémir tout le feuillage au moindre vent.",
       "Aucune petite glande bosselée visible à la jonction entre la feuille et son pétiole."
     ],
-    "confusion": "Souvent confondu avec les peupliers hybrides cultivés (*Populus × canadensis*), omniprésents en plaine lorraine : l'hybride a un tronc beaucoup plus droit sans gros broussins, de jeunes feuilles souvent rougeâtres-cuivrées au débourrement et 1 à 2 petites glandes à la base du limbe.",
+    "confusion": "Souvent confondu avec les peupliers hybrides cultivés (Populus × canadensis), omniprésents en plaine lorraine : l'hybride a un tronc beaucoup plus droit sans gros broussins, de jeunes feuilles souvent rougeâtres-cuivrées au débourrement et 1 à 2 petites glandes à la base du limbe.",
     "taxo": "Classe : Magnoliopsida › Ordre : Malpighiales › Famille : Salicaceae — Populus nigra L., 1753",
     "sciBlocks": [
       {
@@ -5300,7 +5300,7 @@
       "Deux formes de feuilles sur la même plante : feuilles à 3 à 5 lobes en étoile sur les tiges à l'ombre, et feuilles ovales sans lobes sur les rameaux fleuris en haut au soleil.",
       "Boules de fleurs jaune-vert bourdonnantes d'insectes en septembre-octobre, donnant des grappes de baies noir-bleuté en fin d'hiver."
     ],
-    "confusion": "Inconfondable à l'état sauvage en Lorraine ; quelques cultivars de jardin (*Hedera hibernica*) à feuilles plus larges et lobes moins profonds peuvent ponctuellement s'échapper aux abords des villages.",
+    "confusion": "Inconfondable à l'état sauvage en Lorraine ; quelques cultivars de jardin (Hedera hibernica) à feuilles plus larges et lobes moins profonds peuvent ponctuellement s'échapper aux abords des villages.",
     "taxo": "Classe : Magnoliopsida › Ordre : Apiales › Famille : Araliaceae — Hedera helix L., 1753",
     "sciBlocks": [
       {
@@ -5369,7 +5369,7 @@
       "Chapeau d'abord convexe puis nettement creusé en entonnoir, mais conservant toujours un petit mamelon central pointu.",
       "Lames serrées crème descendant loin le long d'un pied épais, robuste et fibreux (lames très décurrentes)."
     ],
-    "confusion": "Risque de confusion avec les clitocybes blancs toxiques (comme le Clitocybe blanchi *Clitocybe rivulosa*/*dealbata*, beaucoup plus petit et dépourvu de mamelon), avec le Clitocybe nébuleux (*Clitocybe nebularis*, plus grisâtre, sans mamelon central net) ou avec *Infundibulicybe gibba* (beaucoup plus grêle).",
+    "confusion": "Risque de confusion avec les clitocybes blancs toxiques (comme le Clitocybe blanchi Clitocybe rivulosa/dealbata, beaucoup plus petit et dépourvu de mamelon), avec le Clitocybe nébuleux (Clitocybe nebularis, plus grisâtre, sans mamelon central net) ou avec Infundibulicybe gibba (beaucoup plus grêle).",
     "taxo": "Règne : Fungi › Classe : Agaricomycetes › Ordre : Agaricales › Famille : Omphalinaceae / Incertae sedis — Infundibulicybe geotropa (Bull.) Harmaja, 2003",
     "sciBlocks": [
       {
@@ -5438,16 +5438,16 @@
       "Face extérieure blanchâtre à rosâtre finement feutrée, portée par un pied court enfoui sous la mousse ou l'humus.",
       "Pousse toujours ancrée sur du bois mort humide (branchettes de saule, noisetier, aulne ou érable), jamais directement sur terre nue."
     ],
-    "confusion": "En Lorraine, *Sarcoscypha austriaca* (la plus fréquente dans le Grand Est) et *Sarcoscypha coccinea* sont indiscernables à l'œil nu et nécessitent l'examen des poils externes et des spores au microscope (d'où la validation au rang *Sarcoscypha* sur photo). Ne pas confondre avec la Pézize orangée (*Aleuria aurantia*), orange vif et poussant sur sol nu en automne.",
+    "confusion": "En Lorraine, Sarcoscypha austriaca (la plus fréquente dans le Grand Est) et Sarcoscypha coccinea sont indiscernables à l'œil nu et nécessitent l'examen des poils externes et des spores au microscope (d'où la validation au rang Sarcoscypha sur photo). Ne pas confondre avec la Pézize orangée (Aleuria aurantia), orange vif et poussant sur sol nu en automne.",
     "taxo": "Règne : Fungi › Classe : Pezizomycetes › Ordre : Pezizales › Famille : Sarcoscyphaceae — Sarcoscypha (Fr.) Boud., 1885",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
-        "text": "Ascomycète discomycète à apothécie cupuliforme (1–5 cm) tapissée d'un hyménium carmin riche en caroténoïdes. Au microscope, les poils de l'excipulum externe sont nettement enroulés en tire-bouchon chez *S. austriaca* (spores à pôles tronqués), contre des poils droits ou flexueux chez *S. coccinea* (spores arrondies)."
+        "text": "Ascomycète discomycète à apothécie cupuliforme (1–5 cm) tapissée d'un hyménium carmin riche en caroténoïdes. Au microscope, les poils de l'excipulum externe sont nettement enroulés en tire-bouchon chez S. austriaca (spores à pôles tronqués), contre des poils droits ou flexueux chez S. coccinea (spores arrondies)."
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observée à Saint-François-Lacroix (1 observation Qualité recherche au rang genre *Sarcoscypha* le 25/01/2026). Lors des redoux hivernaux, les asques libèrent activement leurs spores par déclenchement turgescent en petit nuage blanc dès qu'un souffle d'air effleure la coupe."
+        "text": "Observée à Saint-François-Lacroix (1 observation Qualité recherche au rang genre Sarcoscypha le 25/01/2026). Lors des redoux hivernaux, les asques libèrent activement leurs spores par déclenchement turgescent en petit nuage blanc dès qu'un souffle d'air effleure la coupe."
       }
     ],
     "care": "Conserver les branchettes mortes au sol et les zones fraîches moussues dans les boisements et ripisylves communaux ; éviter le « nettoyage » systématique du petit bois mort en sous-bois.",
@@ -5508,7 +5508,7 @@
       "Pied très long, mince et fragile, décoré de petites guirlandes ou flocons blancs (restes du voile) sous les lames.",
       "Pousse exclusivement « les pieds dans l'eau », enfoncé au cœur des tapis de sphaignes (mousses gorgées d'eau)."
     ],
-    "confusion": "Se distingue de la Galère marginée (*Galerina marginata*, mortellement toxique) qui pousse sur bois mort pourrissant et jamais dans les sphaignes vivantes, et des galères sphagnicoles voisines (*G. tibiicystis* sans anneau ni flocons blancs nets sur le pied).",
+    "confusion": "Se distingue de la Galère marginée (Galerina marginata, mortellement toxique) qui pousse sur bois mort pourrissant et jamais dans les sphaignes vivantes, et des galères sphagnicoles voisines (G. tibiicystis sans anneau ni flocons blancs nets sur le pied).",
     "taxo": "Règne : Fungi › Classe : Agaricomycetes › Ordre : Agaricales › Famille : Hymenogastraceae — Galerina paludosa (Fr.) Kühner, 1935",
     "sciBlocks": [
       {
@@ -5517,7 +5517,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Signalée à Saint-François-Lacroix (1 observation le 01/12/2026). Espèce tyrphophile bio-indicatrice d'intérêt patrimonial (déterminante ZNIEFF en Lorraine), dégradant la base sénescente des tiges de *Sphagnum* dont elle suit la croissance verticale."
+        "text": "Signalée à Saint-François-Lacroix (1 observation le 01/12/2026). Espèce tyrphophile bio-indicatrice d'intérêt patrimonial (déterminante ZNIEFF en Lorraine), dégradant la base sénescente des tiges de Sphagnum dont elle suit la croissance verticale."
       }
     ],
     "care": "Protéger strictement l'hydrologie des mouillères, sources acides et suintements boisés de la commune : aucun drainage, aucun remblaiement, aucune eutrophisation ni piétinement.",
@@ -5577,7 +5577,7 @@
       "Porte toute l'année de petits « cônes » ligneux noirs ressemblant à de minuscules pommes de pin.",
       "Arbre des pieds dans l'eau : pousse le long des ruisseaux, mares et dépressions argileuses détrempées."
     ],
-    "confusion": "Se distingue aisément du Noisetier (*Corylus avellana*, feuilles velues pointues, noisettes) et de l'Aulne blanc (*Alnus incana*, rare en plaine mosellane, feuilles pointues blanchâtres dessous).",
+    "confusion": "Se distingue aisément du Noisetier (Corylus avellana, feuilles velues pointues, noisettes) et de l'Aulne blanc (Alnus incana, rare en plaine mosellane, feuilles pointues blanchâtres dessous).",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Fagales › Famille : Betulaceae — Alnus glutinosa (L.) Gaertn., 1790",
     "sciBlocks": [
       {
@@ -5586,7 +5586,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observé à Saint-François-Lacroix (1 observation Qualité recherche le 07/06/2025, secteur des mares sud). Ses racines immergées résistent à l'anoxie, maintiennent solidement les berges contre l'érosion et forment des nodules symbiotiques avec *Frankia alni* fixant l'azote atmosphérique."
+        "text": "Observé à Saint-François-Lacroix (1 observation Qualité recherche le 07/06/2025, secteur des mares sud). Ses racines immergées résistent à l'anoxie, maintiennent solidement les berges contre l'érosion et forment des nodules symbiotiques avec Frankia alni fixant l'azote atmosphérique."
       }
     ],
     "care": "Conserver les ripisylves d'aulnes le long des ruisseaux et mares communales ; éviter le dessouchage des berges et les coupes à blanc en bordure de cours d'eau.",
@@ -5646,7 +5646,7 @@
       "Grandes feuilles composées de 5 à 9 folioles ovales à bord lisse, libérant une forte odeur aromatique quand on les froisse.",
       "Gros fruits ronds à enveloppe charnue verte (le brou) s'ouvrant à l'automne sur la noix ridée."
     ],
-    "confusion": "Se distingue du Frêne commun (*Fraxinus excelsior*) à ses folioles entières (non dentées) au nombre de 5 à 9 (contre 9–15 dentées chez le frêne) et à ses bourgeons brun-olive (noirs chez le frêne) ; le Noyer noir d'Amérique (*Juglans nigra*) possède 15 à 23 folioles finement dentées.",
+    "confusion": "Se distingue du Frêne commun (Fraxinus excelsior) à ses folioles entières (non dentées) au nombre de 5 à 9 (contre 9–15 dentées chez le frêne) et à ses bourgeons brun-olive (noirs chez le frêne) ; le Noyer noir d'Amérique (Juglans nigra) possède 15 à 23 folioles finement dentées.",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Fagales › Famille : Juglandaceae — Juglans regia L., 1753",
     "sciBlocks": [
       {
@@ -5715,7 +5715,7 @@
       "Élytres traversés par deux bandes obliques jaune-beige encadrant une tache noire bien nette sur chaque bord latéral.",
       "S'observe au printemps sur les troncs abattus ou en train de consommer du pollen sur les fleurs d'aubépine et d'ombellifères."
     ],
-    "confusion": "Très proche de *Rhagium sycophanta* (plus grande, tache noire latérale absente ou indistincte, bandes jaunes plus diffuses, tempes plus renflées derrière les yeux) et de *Rhagium inquisitor* (plus petite, gris cendré, liée aux résineux).",
+    "confusion": "Très proche de Rhagium sycophanta (plus grande, tache noire latérale absente ou indistincte, bandes jaunes plus diffuses, tempes plus renflées derrière les yeux) et de Rhagium inquisitor (plus petite, gris cendré, liée aux résineux).",
     "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Coleoptera › Famille : Cerambycidae — Rhagium mordax (De Geer, 1775)",
     "sciBlocks": [
       {
@@ -5784,7 +5784,7 @@
       "Feuilles toutes étalées en rosette au ras du sol et profondément découpées en lobes triangulaires (« dents de lion »).",
       "Donne ensuite une sphère aérienne blanche d'akènes surmontés d'un parachute plumeux dispersé par le vent."
     ],
-    "confusion": "Souvent confondu avec les Porcelles (*Hypochaeris radicata*, tige pleine souvent ramifiée avec petites écailles), les Liondents (*Leontodon*, tige pleine sans latex abondant) ou les Crépis et Laiterons (*Crepis*, *Sonchus*, tiges feuillées et ramifiées).",
+    "confusion": "Souvent confondu avec les Porcelles (Hypochaeris radicata, tige pleine souvent ramifiée avec petites écailles), les Liondents (Leontodon, tige pleine sans latex abondant) ou les Crépis et Laiterons (Crepis, Sonchus, tiges feuillées et ramifiées).",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asterales › Famille : Asteraceae — Taraxacum officinale F.H.Wigg., 1780",
     "sciBlocks": [
       {
@@ -5853,7 +5853,7 @@
       "Dégage une odeur forte et caractéristique (souvent jugée désagréable) dès qu'on froisse une feuille.",
       "Longs épis de fleurs rouge-pourpre foncé (lie-de-vin) dessinées de fines marbrures blanches sur la lèvre inférieure."
     ],
-    "confusion": "Hors fleur, ressemble à la Grande Ortie (*Urtica dioica*, piquante et sans odeur fétide) ou au Lamier rouge (*Lamium purpureum*, beaucoup plus petit à floraison printanière rose). En fleur, l'Épiaire des marais (*Stachys palustris*) a des feuilles étroites non pétiolées et des fleurs rose pâle.",
+    "confusion": "Hors fleur, ressemble à la Grande Ortie (Urtica dioica, piquante et sans odeur fétide) ou au Lamier rouge (Lamium purpureum, beaucoup plus petit à floraison printanière rose). En fleur, l'Épiaire des marais (Stachys palustris) a des feuilles étroites non pétiolées et des fleurs rose pâle.",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Lamiales › Famille : Lamiaceae — Stachys sylvatica L., 1753",
     "sciBlocks": [
       {
@@ -5862,7 +5862,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observée à 2 reprises à Saint-François-Lacroix (2 Qualité recherche en avril 2026). Se propage activement par stolons souterrains le long des ourlets forestiers et pieds de haies ; ses fleurs mellifères sont particulièrement visitées par les bourdons (notamment *Bombus pascuorum*) et les anthidies."
+        "text": "Observée à 2 reprises à Saint-François-Lacroix (2 Qualité recherche en avril 2026). Se propage activement par stolons souterrains le long des ourlets forestiers et pieds de haies ; ses fleurs mellifères sont particulièrement visitées par les bourdons (notamment Bombus pascuorum) et les anthidies."
       }
     ],
     "care": "Conserver les bandes herbeuses ombragées le long des haies, fossés frais et lisières du secteur sud sans fauche rase estivale systématique.",
@@ -5922,7 +5922,7 @@
       "Floraison d'un blanc pur en avril en petits bouquets, reconnaissable de près à ses étamines à pointes rouge-violacé (anthères pourpres).",
       "Écorce gris-brun découpée en petites écailles carrées (« en damier »), avec rameaux parfois épineux sur les sujets sauvages."
     ],
-    "confusion": "Se différencie du Pommier (*Malus domestica* / *M. sylvestris*) qui a des fleurs teintées de rose à anthères jaunes, des feuilles plus mates/veloutées dessous (formes cultivées) et un pétiole plus court, ainsi que par les 5 styles libres de sa fleur.",
+    "confusion": "Se différencie du Pommier (Malus domestica / M. sylvestris) qui a des fleurs teintées de rose à anthères jaunes, des feuilles plus mates/veloutées dessous (formes cultivées) et un pétiole plus court, ainsi que par les 5 styles libres de sa fleur.",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Rosales › Famille : Rosaceae — Pyrus communis L., 1753",
     "sciBlocks": [
       {
@@ -5989,10 +5989,10 @@
     ],
     "amateur": [
       "Aiguilles courtes et piquantes plantées tout autour du rameau (« en brosse ») sur de minuscules coussinets bruns qui rendent le rameau nu râpeux.",
-      "Grands cônes (10 à 16 cm) toujours **pendants vers le bas** et tombant entiers au sol sans s'écailler sur l'arbre.",
+      "Grands cônes (10 à 16 cm) toujours pendants vers le bas et tombant entiers au sol sans s'écailler sur l'arbre.",
       "Écorce brun-cuivré à rougeâtre se détachant en fines écailles, et jeunes pousses vert tendre très visibles en mai."
     ],
-    "confusion": "Se distingue du Sapin pectiné (*Abies alba*) qui a des aiguilles plates non piquantes disposées sur un seul plan (avec deux raies blanches dessous) et des cônes dressés vers le ciel qui se désarticulent sur l'arbre ; le Douglas (*Pseudotsuga menziesii*) a des aiguilles à odeur de citronnelle et des cônes à petites languettes tridentées saillantes.",
+    "confusion": "Se distingue du Sapin pectiné (Abies alba) qui a des aiguilles plates non piquantes disposées sur un seul plan (avec deux raies blanches dessous) et des cônes dressés vers le ciel qui se désarticulent sur l'arbre ; le Douglas (Pseudotsuga menziesii) a des aiguilles à odeur de citronnelle et des cônes à petites languettes tridentées saillantes.",
     "taxo": "Règne : Plantae › Classe : Pinopsida › Ordre : Pinales › Famille : Pinaceae — Picea abies (L.) H.Karst., 1881",
     "sciBlocks": [
       {
@@ -6001,7 +6001,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observé à Saint-François-Lacroix (1 observation Qualité recherche dans le secteur du village). En Lorraine, l'épicéa est uniquement indigène en altitude dans les Hautes-Vosges (où il est classé NT en Liste rouge régionale, fragilisé par les sécheresses et le scolyte *Ips typographus*) ; sur le plateau mosellan, il s'agit de plantations ornementales ou sylvicoles hors aire naturelle."
+        "text": "Observé à Saint-François-Lacroix (1 observation Qualité recherche dans le secteur du village). En Lorraine, l'épicéa est uniquement indigène en altitude dans les Hautes-Vosges (où il est classé NT en Liste rouge régionale, fragilisé par les sécheresses et le scolyte Ips typographus) ; sur le plateau mosellan, il s'agit de plantations ornementales ou sylvicoles hors aire naturelle."
       }
     ],
     "care": "À Saint-François-Lacroix (hors aire vosgienne indigène), ne pas planter de nouveaux massifs monospécifiques d'épicéas en milieu naturel ou humide (acidification des sols, forte vulnérabilité au sec), tout en préservant les vieux sujets sains des jardins servant d'abri hivernal aux roitelets et rapaces nocturnes.",
@@ -6061,7 +6061,7 @@
       "Couronnes étagées (verticilles) de grandes fleurs d'un blanc pur à crème serrées contre la tige carrée.",
       "Chaque fleur forme une gueule ouverte surmontée d'un capuchon velu abritant quatre étamines brun-noir très visibles."
     ],
-    "confusion": "Avant floraison, confusion fréquente avec la Grande Ortie (*Urtica dioica*, couverte de poils urticants) ; en fleur, impossible à confondre avec les lamiers roses (*Lamium purpureum*, *L. maculatum*) ou jaunes (*Lamium galeobdolon*).",
+    "confusion": "Avant floraison, confusion fréquente avec la Grande Ortie (Urtica dioica, couverte de poils urticants) ; en fleur, impossible à confondre avec les lamiers roses (Lamium purpureum, L. maculatum) ou jaunes (Lamium galeobdolon).",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Lamiales › Famille : Lamiaceae — Lamium album L., 1753",
     "sciBlocks": [
       {
@@ -6070,7 +6070,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observée à Saint-François-Lacroix (1 observation Qualité recherche le 15/04/2026, Rue des Lilas). Sa corolle profonde privilégie les bourdons et anthophores printanières à langue moyenne à longue (ex. *Bombus pascuorum*, *Anthophora plumipes*), jouant un rôle précieux pour l'alimentation des reines fondatrices au printemps."
+        "text": "Observée à Saint-François-Lacroix (1 observation Qualité recherche le 15/04/2026, Rue des Lilas). Sa corolle profonde privilégie les bourdons et anthophores printanières à langue moyenne à longue (ex. Bombus pascuorum, Anthophora plumipes), jouant un rôle précieux pour l'alimentation des reines fondatrices au printemps."
       }
     ],
     "care": "Tolérer les ourlets herbeux le long des murets, clôtures, haies et chemins ruraux sans herbicides ni fauche trop précoce au printemps.",
@@ -6131,7 +6131,7 @@
       "Deux tailles de « pétales » : 3 grands tépales blancs ouverts à l'extérieur et 3 petits tépales internes courts bordés d'une tache verte en croissant.",
       "Deux feuilles allongées très étroites d'un vert bleuté (glauque) sortant ensemble du bulbe."
     ],
-    "confusion": "Se distingue aisément de la Nivéole de printemps (*Leucojum vernum*), un peu plus grande et plus tardive (mars–avril), dont les 6 tépales ont **tous exactement la même longueur** et portent chacun une pointe vert-jaune.",
+    "confusion": "Se distingue aisément de la Nivéole de printemps (Leucojum vernum), un peu plus grande et plus tardive (mars–avril), dont les 6 tépales ont tous exactement la même longueur et portent chacun une pointe vert-jaune.",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asparagales › Famille : Amaryllidaceae — Galanthus nivalis L., 1753",
     "sciBlocks": [
       {
@@ -6197,10 +6197,10 @@
     ],
     "amateur": [
       "Grand « chardon » très peu piquant à tige élancée lisse et feuilles vert clair souples bordées de cils mous inoffensifs.",
-      "Fleurs d'un **jaune très pâle (blanc crème)** groupées en paquets au sommet, contrairement aux chardons violets classiques.",
+      "Fleurs d'un jaune très pâle (blanc crème) groupées en paquets au sommet, contrairement aux chardons violets classiques.",
       "Les capitules sont cachés et protégés par de grandes feuilles jaunâtres ovales (bractées) formant une collerette sous les fleurs."
     ],
-    "confusion": "Inconfondable en fleur dans les prairies humides lorraines grâce à ses têtes blanc-jaunâtre entourées de larges bractées vert-jaune pâle ; le Cirse des marais (*Cirsium palustre*) possède une tige ailée très épineuse et des fleurs pourpres.",
+    "confusion": "Inconfondable en fleur dans les prairies humides lorraines grâce à ses têtes blanc-jaunâtre entourées de larges bractées vert-jaune pâle ; le Cirse des marais (Cirsium palustre) possède une tige ailée très épineuse et des fleurs pourpres.",
     "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asterales › Famille : Asteraceae — Cirsium oleraceum (L.) Scop., 1769",
     "sciBlocks": [
       {
@@ -6209,7 +6209,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observé à Saint-François-Lacroix (1 observation Qualité recherche le 25/06/2025, prairies humides du secteur sud). Espèce caractéristique des mégaphorbiaies et prairies humides du *Calthion* / *Filipendulion*, particulièrement visitée en plein été par les bourdons, abeilles, syrphes et vanesses."
+        "text": "Observé à Saint-François-Lacroix (1 observation Qualité recherche le 25/06/2025, prairies humides du secteur sud). Espèce caractéristique des mégaphorbiaies et prairies humides du Calthion / Filipendulion, particulièrement visitée en plein été par les bourdons, abeilles, syrphes et vanesses."
       }
     ],
     "care": "Préserver l'humidité des fossés et prairies basses de la commune sans drainage ; pratiquer une fauche tardive (fin août–septembre) ou par bandes refuges pour préserver la ressource florale estivale.",
@@ -6223,12 +6223,12 @@
     "grp": "Mollusques",
     "hab": "Jardins ombragés, vieux murs humides, tas de bois, lisières et caves fraîches",
     "img": "assets/fiches/91_limace_leopard_1.jpg",
-    "cnt": 3,
+    "cnt": 4,
     "prot": false,
     "plate": false,
     "pills": [
       "Mollusques • Fiche 91 / 100",
-      "Observée à Saint-François-Lacroix : 3 obs. (3 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 4 obs. (4 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -6269,7 +6269,7 @@
       "Bouclier avant (manteau) parsemé de taches noires irrégulières façon léopard, tandis que le reste du corps porte 2 à 3 rangées de taches ou bandes sombres.",
       "Orifice respiratoire (pneumostome) situé à l'arrière du côté droit du bouclier ; produit un mucus transparent et vit souvent près des abris en bois."
     ],
-    "confusion": "Se distingue de la Grande Limace cendrée forestière (*Limax cinereoniger*, pouvant dépasser 20 cm) par sa sole ventrale (le dessous du pied) uniformément blanc-crème unie, alors que *L. cinereoniger* présente une sole tricolore (bords noirs encadrant une bande centrale blanche) et un manteau généralement uni sans taches.",
+    "confusion": "Se distingue de la Grande Limace cendrée forestière (Limax cinereoniger, pouvant dépasser 20 cm) par sa sole ventrale (le dessous du pied) uniformément blanc-crème unie, alors que L. cinereoniger présente une sole tricolore (bords noirs encadrant une bande centrale blanche) et un manteau généralement uni sans taches.",
     "taxo": "Règne : Animalia › Classe : Gastropoda › Ordre : Stylommatophora › Famille : Limacidae — Limax maximus Linnaeus, 1758",
     "sciBlocks": [
       {
@@ -6278,7 +6278,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Observée à 3 reprises à Saint-François-Lacroix (3 Qualité recherche en février, avril et mai 2026). Contrairement aux petites loches qui attaquent les jeunes semis du potager, la Limace léopard consomme champignons, débris végétaux, lichens et chasse activement les autres limaces phytophages (*Arion*, *Deroceras*). Célèbre pour sa parade nuptiale nocturne acrobatique suspendue à un fil de mucus sous une branche."
+        "text": "Observée à 3 reprises à Saint-François-Lacroix (3 Qualité recherche en février, avril et mai 2026). Contrairement aux petites loches qui attaquent les jeunes semis du potager, la Limace léopard consomme champignons, débris végétaux, lichens et chasse activement les autres limaces phytophages (Arion, Deroceras). Célèbre pour sa parade nuptiale nocturne acrobatique suspendue à un fil de mucus sous une branche."
       }
     ],
     "care": "Bannir les granulés anti-limaces chimiques dans les jardins du village qui empoisonnent cette auxiliaire précieuse (et ses prédateurs comme le Hérisson et les carabes) ; laisser souches, pierres et zones fraîches ombragées.",
@@ -6335,10 +6335,10 @@
     ],
     "amateur": [
       "Mille-pattes aplati brun-roux châtain très luisant, qui détale à toute vitesse dès qu'on soulève une pierre ou une vieille planche.",
-      "Possède exactement **15 paires de pattes** à l'âge adulte (une seule paire par anneau), dont la dernière paire est très longue et dirigée vers l'arrière.",
+      "Possède exactement 15 paires de pattes à l'âge adulte (une seule paire par anneau), dont la dernière paire est très longue et dirigée vers l'arrière.",
       "Longues antennes souples à l'avant et deux crochets à venin rougeâtres (« pinces » ou forcipules) sous la tête pour capturer ses proies."
     ],
-    "confusion": "Se distingue immédiatement des iules et polydesmes (Diplopodes lents, souvent cylindriques ou noirs, à **deux paires** de pattes par anneau, végétariens) et des géophiles (beaucoup plus minces et allongés, jaune-orangé, comptant plus de 30 paires de pattes). La distinction précise d'autres *Lithobius* plus petits nécessite une loupe (ocelles et éperons des pattes).",
+    "confusion": "Se distingue immédiatement des iules et polydesmes (Diplopodes lents, souvent cylindriques ou noirs, à deux paires de pattes par anneau, végétariens) et des géophiles (beaucoup plus minces et allongés, jaune-orangé, comptant plus de 30 paires de pattes). La distinction précise d'autres Lithobius plus petits nécessite une loupe (ocelles et éperons des pattes).",
     "taxo": "Règne : Animalia › Classe : Chilopoda › Ordre : Lithobiomorpha › Famille : Lithobiidae — Lithobius forficatus (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -6414,7 +6414,7 @@
       "Au repos sur un jonc ou un brin d'herbe, tend ses pattes avant droit devant et ses pattes arrière droit derrière pour se confondre avec une brindille.",
       "Possède à l'avant de la tête deux longs crochets (chélicères) impressionnants projetés vers l'avant."
     ],
-    "confusion": "Plusieurs espèces voisines du genre *Tetragnatha* fréquentent les bords d'eau (notamment *T. montana*). *Tetragnatha extensa* se distingue nettement sur vue ventrale par son **sternum sombre orné d'une tache centrale claire argentée ou jaunâtre en triangle/coin** (alors que *T. montana* présente un sternum entièrement brun-noir uni sans bande claire médiane).",
+    "confusion": "Plusieurs espèces voisines du genre Tetragnatha fréquentent les bords d'eau (notamment T. montana). Tetragnatha extensa se distingue nettement sur vue ventrale par son sternum sombre orné d'une tache centrale claire argentée ou jaunâtre en triangle/coin (alors que T. montana présente un sternum entièrement brun-noir uni sans bande claire médiane).",
     "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Tetragnathidae — Tetragnatha extensa (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -6423,7 +6423,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Recensée à Saint-François-Lacroix (1 observation de *T. extensa* le 13/04/2026 + 5 observations de *Tetragnatha* sp. autour des mares et zones humides). Tisse au crépuscule une toile orbiculaire horizontale fragile à moyeu ouvert juste au-dessus de l'eau ou dans les joncs pour piéger les insectes émergeants."
+        "text": "Recensée à Saint-François-Lacroix (1 observation de T. extensa le 13/04/2026 + 5 observations de Tetragnatha sp. autour des mares et zones humides). Tisse au crépuscule une toile orbiculaire horizontale fragile à moyeu ouvert juste au-dessus de l'eau ou dans les joncs pour piéger les insectes émergeants."
       }
     ],
     "care": "Conserver une frange de roselières, joncs et laîches non fauchées au bord des mares et ruisseaux de Saint-François-Lacroix ; éviter tout curage ou faucardage simultané de la totalité des berges.",
@@ -6437,12 +6437,12 @@
     "grp": "Arachnides",
     "hab": "Hautes herbes des prairies naturelles, ourlets de haies, orties et friches ensoleillées",
     "img": "assets/fiches/94_pisaure_admirable_1.jpg",
-    "cnt": 5,
+    "cnt": 6,
     "prot": false,
     "plate": false,
     "pills": [
       "Arachnides • Fiche 94 / 100",
-      "Observée à Saint-François-Lacroix : 5 obs. (5 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 6 obs. (6 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -6480,10 +6480,10 @@
     ],
     "amateur": [
       "Grande araignée fine et élancée (beige, rousse, grise ou brun sombre), se tenant souvent au soleil sur une feuille les deux paires de pattes avant jointes vers l'avant.",
-      "Motif très constant malgré les variations de couleur : une **ligne médiane blanche/crème** bien nette sur le devant du corps (céphalothorax).",
+      "Motif très constant malgré les variations de couleur : une ligne médiane blanche/crème bien nette sur le devant du corps (céphalothorax).",
       "En été, la femelle porte son gros cocon sphérique blanc sous ses mâchoires, puis tisse une grande « tente » de soie blanche au sommet des herbes pour abriter ses jeunes."
     ],
-    "confusion": "Se distingue des araignées-loups (Lycosidae), qui transportent leur cocon accroché à l'arrière de l'abdomen (aux filières) et ont deux énormes yeux frontaux, et de la Philodrome/Tibelle (*Tibellus oblongus*), plus petite et aplatie, portant souvent deux petits points noirs en bout d'abdomen.",
+    "confusion": "Se distingue des araignées-loups (Lycosidae), qui transportent leur cocon accroché à l'arrière de l'abdomen (aux filières) et ont deux énormes yeux frontaux, et de la Philodrome/Tibelle (Tibellus oblongus), plus petite et aplatie, portant souvent deux petits points noirs en bout d'abdomen.",
     "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Pisauridae — Pisaura mirabilis (Clerck, 1757)",
     "sciBlocks": [
       {
@@ -6506,12 +6506,12 @@
     "grp": "Arachnides",
     "hab": "Vieux troncs à écorces fissurées (vergers, haies), piquets en bois et vieux murs ensoleillés",
     "img": "assets/fiches/95_marpisse_ecorces_1.jpg",
-    "cnt": 2,
+    "cnt": 3,
     "prot": false,
     "plate": false,
     "pills": [
       "Arachnides • Fiche 95 / 100",
-      "Observée à Saint-François-Lacroix : 2 obs. (2 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 3 obs. (3 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -6552,7 +6552,7 @@
       "Tête carrée portant deux immenses yeux frontaux brillants comme des phares, soulignés d'une barre claire/orangée sous le visage chez la femelle.",
       "Chasse sur les troncs d'arbres, piquets de clôture et murs exposés au soleil en tournant la tête vers ce qui bouge avant de bondir."
     ],
-    "confusion": "Se différencie de *Marpissa radiata* (liée aux roselières humides, à rayures nettes longitudinales) et des araignées-crabes des écorces (*Philodromus*, qui écartent leurs pattes latéralement à plat et n'ont pas ces gros yeux frontaux télescopiques). Parmi les plus grandes araignées sauteuses du nord-est de la France.",
+    "confusion": "Se différencie de Marpissa radiata (liée aux roselières humides, à rayures nettes longitudinales) et des araignées-crabes des écorces (Philodromus, qui écartent leurs pattes latéralement à plat et n'ont pas ces gros yeux frontaux télescopiques). Parmi les plus grandes araignées sauteuses du nord-est de la France.",
     "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Salticidae — Marpissa muscosa (Clerck, 1757)",
     "sciBlocks": [
       {
@@ -6619,7 +6619,7 @@
     ],
     "amateur": [
       "Grand insecte allongé vert vif ou brun paille (parfois beige), à tête triangulaire très mobile capable de tourner presque à 180°.",
-      "Pattes avant repliées en attitude de « prière », garnies d'épines et portant une **tache noire (souvent cerclée de blanc) à la face interne de chaque hanche avant**.",
+      "Pattes avant repliées en attitude de « prière », garnies d'épines et portant une tache noire (souvent cerclée de blanc) à la face interne de chaque hanche avant.",
       "Guette ses proies immobile au sommet des herbes sèches ou buissons bas en fin d'été."
     ],
     "confusion": "Inconfondable en Lorraine : c'est l'unique espèce de mante présente dans le nord-est de la France (l'Empuse et les petites mantes méditerranéennes ne remontent pas en Moselle). La Grande Sauterelle verte a de très longues antennes filiformes et d'énormes pattes arrière sauteuses sans pattes avant ravisseuses.",
@@ -6645,12 +6645,12 @@
     "grp": "Orthoptères",
     "hab": "Haies buissonnantes, hautes herbes, ronciers, vergers et jardins du village",
     "img": "assets/fiches/97_grande_sauterelle_verte_1.jpg",
-    "cnt": 6,
+    "cnt": 7,
     "prot": false,
     "plate": false,
     "pills": [
       "Orthoptères • Fiche 97 / 100",
-      "Observée à Saint-François-Lacroix : 6 obs. (6 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 7 obs. (7 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -6691,7 +6691,7 @@
       "Antennes fines au moins aussi longues que le corps (contrairement aux criquets aux antennes courtes et épaisses).",
       "La femelle possède un long « sabre » droit (oviscapte) à l'arrière ; le mâle émet une stridulation continue très sonore les soirs d'été."
     ],
-    "confusion": "Se distingue en plaine mosellane de la Sauterelle cymbalière (*Tettigonia cantans*, cantonnée aux Vosges et aux ailes bien plus courtes ne dépassant guère l'abdomen) et du Dectique verrucivore (*Decticus verrucivorus*, plus trapu, souvent moucheté et à sabre courbé vers le haut).",
+    "confusion": "Se distingue en plaine mosellane de la Sauterelle cymbalière (Tettigonia cantans, cantonnée aux Vosges et aux ailes bien plus courtes ne dépassant guère l'abdomen) et du Dectique verrucivore (Decticus verrucivorus, plus trapu, souvent moucheté et à sabre courbé vers le haut).",
     "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Orthoptera › Famille : Tettigoniidae — Tettigonia viridissima (Linnaeus, 1758)",
     "sciBlocks": [
       {
@@ -6757,10 +6757,10 @@
     ],
     "amateur": [
       "Insecte trapu noir brillant à grosse tête ronde très lisse, muni de pattes arrière sauteuses et de longues antennes.",
-      "Porte une nette **tache jaune-orangé à la base des ailes (élytres)** juste derrière le bouclier thoracique.",
+      "Porte une nette tache jaune-orangé à la base des ailes (élytres) juste derrière le bouclier thoracique.",
       "Le mâle chante au soleil d'avril à juillet un « cri-cri-cri » mélodieux juste devant l'entrée de son terrier creusé dans la terre."
     ],
-    "confusion": "Impossible à confondre avec le petit Grillon des bois (*Nemobius sylvestris*, 7–11 mm, brun, forestier, vivant dans les feuilles mortes sans terrier) ni avec le Grillon domestique (*Acheta domesticus*, brun pâle jaunâtre près des bâtiments chauffés).",
+    "confusion": "Impossible à confondre avec le petit Grillon des bois (Nemobius sylvestris, 7–11 mm, brun, forestier, vivant dans les feuilles mortes sans terrier) ni avec le Grillon domestique (Acheta domesticus, brun pâle jaunâtre près des bâtiments chauffés).",
     "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Orthoptera › Famille : Gryllidae — Gryllus campestris Linnaeus, 1758",
     "sciBlocks": [
       {
@@ -6783,12 +6783,12 @@
     "grp": "Hémiptères",
     "hab": "Pieds de tilleuls, massifs de mauves et roses trémières, vieux murs et litières ensoleillées",
     "img": "assets/fiches/99_gendarme_1.jpg",
-    "cnt": 2,
+    "cnt": 3,
     "prot": false,
     "plate": false,
     "pills": [
       "Hémiptères • Fiche 99 / 100",
-      "Observée à Saint-François-Lacroix : 2 obs. (2 Qualité recherche)"
+      "Observée à Saint-François-Lacroix : 3 obs. (3 Qualité recherche)"
     ],
     "gallery": [
       {
@@ -6829,12 +6829,12 @@
       "Ne vole pratiquement jamais (ailes courtes atrophiées) et forme souvent de gros attroupements au soleil sur les troncs ou murets (« cherche-midi »).",
       "Souvent observée au printemps en couples accrochés « dos à dos » pendant de longues heures au pied des tilleuls."
     ],
-    "confusion": "Se distingue de la Punaise écuyère (*Lygaeus equestris*, avec une membrane noire transparente et un rond blanc à l'arrière des ailes, capable de voler) et de *Corizus hyoscyami* (corps plus étroit à membrane alaire translucide sombre et motif différent).",
+    "confusion": "Se distingue de la Punaise écuyère (Lygaeus equestris, avec une membrane noire transparente et un rond blanc à l'arrière des ailes, capable de voler) et de Corizus hyoscyami (corps plus étroit à membrane alaire translucide sombre et motif différent).",
     "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Hemiptera › Famille : Pyrrhocoridae — Pyrrhocoris apterus (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
-        "text": "Hétéroptère Pyrrhocoridae (9–12 mm), corps ovale aplati rouge vif et noir mat. Pronotum noir bordé de rouge, scutellum triangulaire noir, hémélytres habituellement brachyptères (membrane atrophiée ne dépassant pas l'apex de la corie, d'où l'épithète *apterus*, bien que de rares formes macroptères existent). Chaque corie porte une grosse tache circulaire noire centrale et une plus petite antérieure."
+        "text": "Hétéroptère Pyrrhocoridae (9–12 mm), corps ovale aplati rouge vif et noir mat. Pronotum noir bordé de rouge, scutellum triangulaire noir, hémélytres habituellement brachyptères (membrane atrophiée ne dépassant pas l'apex de la corie, d'où l'épithète apterus, bien que de rares formes macroptères existent). Chaque corie porte une grosse tache circulaire noire centrale et une plus petite antérieure."
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
@@ -6898,7 +6898,7 @@
       "Se poste bien en vue au sommet des fleurs blanches ou jaunes en parapluie (ombelles de carotte sauvage, berce, fenouil).",
       "Ventre entièrement rouge parsemé de points noirs et pattes presque entièrement noires."
     ],
-    "confusion": "Inconfondable en Lorraine ! Anciennement confondue dans la littérature avec *Graphosoma lineatum* (désormais restreinte à l'Afrique du Nord et au sud de l'Italie, aux pattes entièrement orange-rouge) ; *Graphosoma semipunctatum* (méridionale) porte des rangées de points noirs sur le pronotum au lieu de bandes continues.",
+    "confusion": "Inconfondable en Lorraine ! Anciennement confondue dans la littérature avec Graphosoma lineatum (désormais restreinte à l'Afrique du Nord et au sud de l'Italie, aux pattes entièrement orange-rouge) ; Graphosoma semipunctatum (méridionale) porte des rangées de points noirs sur le pronotum au lieu de bandes continues.",
     "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Hemiptera › Famille : Pentatomidae — Graphosoma italicum italicum (O.F. Müller, 1766)",
     "sciBlocks": [
       {
