@@ -274,7 +274,18 @@ export default function CartePage() {
     layersRef.current.live = L.layerGroup().addTo(map);
     layersRef.current.gps = L.layerGroup().addTo(map);
 
+    const t1 = window.setTimeout(() => map.invalidateSize(), 150);
+    const t2 = window.setTimeout(() => map.invalidateSize(), 600);
+    let ro = null;
+    if (typeof ResizeObserver !== 'undefined' && mapContainerRef.current) {
+      ro = new ResizeObserver(() => map.invalidateSize());
+      ro.observe(mapContainerRef.current);
+    }
+
     return () => {
+      window.clearTimeout(t1);
+      window.clearTimeout(t2);
+      if (ro) ro.disconnect();
       map.remove();
       mapRef.current = null;
     };
