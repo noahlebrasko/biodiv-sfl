@@ -139,7 +139,7 @@ const TECHNIQUES = [
     id: 'piege',
     img: 'assets/techniques/piege_lumineux.jpg',
     pos: 'center center',
-    cred: 'Ben Sale, CC BY 2.0',
+    cred: null,
     situations: ['JARDIN'],
     badge: 'Observation nocturne',
     title: 'Le piège lumineux (observer les papillons de nuit)',

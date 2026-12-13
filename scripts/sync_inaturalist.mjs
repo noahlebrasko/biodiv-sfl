@@ -47,13 +47,36 @@ async function fetchJson(url) {
   return res.json();
 }
 
+// Espèces dites « nuisibles » (ESOD) et chassables en France :
+// coordonnées GPS masquées sur le site pour éviter tout ciblage.
+const SENSITIVE_HUNTED_OR_ESOD = new Set([
+  'meles meles',
+  'vulpes vulpes',
+  'martes',
+  'martes foina',
+  'martes martes',
+  'mustela nivalis',
+  'mustela putorius',
+  'capreolus capreolus',
+  'lepus europaeus',
+  'sus scrofa',
+  'pica pica',
+  'corvus corone',
+  'corvus frugilegus',
+  'garrulus glandarius',
+  'sturnus vulgaris',
+  'phasianus colchicus',
+  'columba palumbus',
+  'anas platyrhynchos',
+]);
+
 function isSensitiveObservation(obs, protectedSet) {
   if (obs.obscured === true) return true;
   if (obs.geoprivacy === 'obscured' || obs.geoprivacy === 'private') return true;
   if (obs.taxon_geoprivacy === 'obscured' || obs.taxon_geoprivacy === 'private') return true;
   if (obs.taxon?.threatened === true) return true;
   const sci = String(obs.taxon?.name || '').trim().toLowerCase();
-  if (sci && protectedSet.has(sci)) return true;
+  if (sci && (protectedSet.has(sci) || SENSITIVE_HUNTED_OR_ESOD.has(sci))) return true;
   return false;
 }
 

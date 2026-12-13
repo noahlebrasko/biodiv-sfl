@@ -106,6 +106,43 @@ export default function ParticiperPage() {
           </div>
         </div>
 
+        <section
+          aria-label="Que deviennent vos données"
+          style={{
+            background: 'linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%)',
+            border: '1px solid #bbf7d0',
+            borderLeft: '6px solid #15803d',
+            borderRadius: '14px',
+            padding: '20px 22px',
+            marginTop: '22px',
+          }}
+        >
+          <h2 style={{ margin: '0 0 8px', fontSize: '19px', color: '#14532d' }}>
+            Que deviennent vos observations une fois envoyées ?
+          </h2>
+          <p style={{ margin: '0 0 12px', fontSize: '14px', color: '#334155', lineHeight: 1.55 }}>
+            Votre photo ne reste pas perdue dans votre téléphone : elle sert concrètement à deux échelles, tout en restant 100 % gratuite et anonyme sur la carte du village.
+          </p>
+          <div className="grid2">
+            <div style={{ background: '#fff', border: '1px solid #dcfce7', borderRadius: '10px', padding: '14px' }}>
+              <strong style={{ display: 'block', color: '#15803d', marginBottom: '4px', fontSize: '14.5px' }}>
+                🏡 1. Ici, pour l&apos;atlas communal de Saint-François-Lacroix
+              </strong>
+              <p style={{ margin: 0, fontSize: '13.5px', color: '#334155', lineHeight: 1.5 }}>
+                Chaque observation prise sur la commune remonte directement dans cet observatoire que je mets à jour : cela permet de recenser les espèces qui vivent autour de chez nous, de repérer les secteurs encore peu explorés (notamment côté Lacroix) et de mieux protéger nos haies, mares et vergers.
+              </p>
+            </div>
+            <div style={{ background: '#fff', border: '1px solid #dcfce7', borderRadius: '10px', padding: '14px' }}>
+              <strong style={{ display: 'block', color: '#15803d', marginBottom: '4px', fontSize: '14.5px' }}>
+                🌍 2. Pour les scientifiques et les cartes de répartition mondiales
+              </strong>
+              <p style={{ margin: 0, fontSize: '13.5px', color: '#334155', lineHeight: 1.5 }}>
+                Dès qu&apos;une observation est confirmée (« Qualité recherche »), elle rejoint les grandes bases scientifiques ouvertes : l&apos;<b>INPN</b> en France (Muséum national d&apos;Histoire naturelle) et le <b>GBIF</b> à l&apos;international. Les chercheurs du monde entier s&apos;en servent pour tracer les cartes de répartition des espèces et suivre leur évolution face au climat.
+              </p>
+            </div>
+          </div>
+        </section>
+
         <div className="sec-hdr">
           <h2>Observer sans nuire : charte de respect &amp; protection des lieux sensibles</h2>
           <p>Prendre soin de la faune et de la flore reste toujours la priorité absolue.</p>
