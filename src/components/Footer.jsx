@@ -1,10 +1,9 @@
 import { Link } from 'react-router-dom';
-import dashData from '../data/dashboard_data.json';
+import siteStats from '../data/site_stats.json';
 
 export default function Footer() {
-  const m = dashData.metrics || {};
-  const obs = Number(m.total_obs || 2000).toLocaleString('fr-FR');
-  const taxa = Number(m.total_taxa || 1084).toLocaleString('fr-FR');
+  const obs = Number(siteStats.total_obs || 2000).toLocaleString('fr-FR');
+  const taxa = Number(siteStats.total_taxa || 1084).toLocaleString('fr-FR');
   return (
     <footer className="site-foot">
       <b>Observatoire Citoyen de la Biodiversité — Saint-François-Lacroix (57320)</b>

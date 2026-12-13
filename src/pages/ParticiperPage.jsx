@@ -1,12 +1,11 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import dashData from '../data/dashboard_data.json';
+import siteStats from '../data/site_stats.json';
 import './InnerPages.css';
 
 export default function ParticiperPage() {
-  const m = dashData.metrics || {};
-  const totalObs = Number(m.total_obs || 2000).toLocaleString('fr-FR');
-  const totalTaxa = Number(m.total_taxa || 1084).toLocaleString('fr-FR');
+  const totalObs = Number(siteStats.total_obs || 2000).toLocaleString('fr-FR');
+  const totalTaxa = Number(siteStats.total_taxa || 1084).toLocaleString('fr-FR');
   const [liveData, setLiveData] = useState(null);
 
   useEffect(() => {

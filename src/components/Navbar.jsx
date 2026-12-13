@@ -1,9 +1,6 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { NavLink, Link, useLocation, useNavigate } from 'react-router-dom';
-import fichesData from '../data/fiches.json';
-import milieuxData from '../data/milieux.json';
-import taxaData from '../data/taxa_search.json';
-import actionsData from '../data/actions_biodiv.json';
+import siteStats from '../data/site_stats.json';
 
 const NAV_ITEMS = [
   { to: '/', label: 'Accueil', end: true },
@@ -34,27 +31,51 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [activeIdx, setActiveIdx] = useState(-1);
   const [selectedTaxon, setSelectedTaxon] = useState(null);
+  const [searchIndex, setSearchIndex] = useState(null);
+  const loadingIndexRef = useRef(false);
   const boxRef = useRef(null);
   const inputRef = useRef(null);
 
+  const ensureSearchIndex = () => {
+    if (searchIndex || loadingIndexRef.current) return;
+    loadingIndexRef.current = true;
+    Promise.all([
+      import('../data/fiches.json'),
+      import('../data/milieux.json'),
+      import('../data/taxa_search.json'),
+      import('../data/actions_biodiv.json'),
+    ])
+      .then(([fMod, mMod, tMod, aMod]) => {
+        setSearchIndex({
+          fiches: fMod.default || [],
+          milieux: mMod.default || [],
+          taxa: tMod.default || [],
+          actions: aMod.default || [],
+        });
+      })
+      .catch(() => {
+        loadingIndexRef.current = false;
+      });
+  };
+
   const ficheBySci = useMemo(() => {
     const map = new Map();
-    for (const f of fichesData) {
+    for (const f of searchIndex?.fiches || []) {
       map.set(norm(f.sci), f.slug);
     }
     return map;
-  }, []);
+  }, [searchIndex]);
 
   const results = useMemo(() => {
     const q = norm(query.trim());
-    if (q.length < 2) return [];
+    if (q.length < 2 || !searchIndex) return [];
 
     const out = [];
     const matchedSci = new Set();
 
     // 1. Fiches Espèces (up to 5)
     let ficheHits = 0;
-    for (const f of fichesData) {
+    for (const f of searchIndex.fiches) {
       if (ficheHits >= 5) break;
       const hay = norm(`${f.fr} ${f.sci} ${f.grp}`);
       if (hay.includes(q)) {
@@ -73,7 +94,7 @@ export default function Navbar() {
 
     // 2. Milieux naturels (up to 4)
     let milHits = 0;
-    for (const m of milieuxData) {
+    for (const m of searchIndex.milieux) {
       if (milHits >= 4) break;
       const hay = norm(`${m.name} ${m.cat} ${m.teaser || ''}`);
       if (hay.includes(q)) {
@@ -91,7 +112,7 @@ export default function Navbar() {
 
     // 3. Actions au jardin (up to 3)
     let actHits = 0;
-    for (const a of actionsData) {
+    for (const a of searchIndex.actions) {
       if (actHits >= 3) break;
       const hay = norm(`${a.title} ${a.cat} ${a.summary || ''}`);
       if (hay.includes(q)) {
@@ -107,9 +128,9 @@ export default function Navbar() {
       }
     }
 
-    // 3. Taxons observés SFL (up to 6)
+    // 4. Taxons observés SFL (up to 6)
     let taxHits = 0;
-    for (const t of taxaData) {
+    for (const t of searchIndex.taxa) {
       if (taxHits >= 6) break;
       if (matchedSci.has(norm(t.sci))) continue;
       const hay = norm(`${t.fr || ''} ${t.sci} ${t.grp || ''}`);
@@ -129,7 +150,7 @@ export default function Navbar() {
     }
 
     return out;
-  }, [query, ficheBySci]);
+  }, [query, ficheBySci, searchIndex]);
 
   useEffect(() => {
     setMenuOpen(false);
@@ -228,8 +249,12 @@ export default function Navbar() {
               type="search"
               className="nav-search-in"
               value={query}
-              onFocus={() => setOpen(true)}
+              onFocus={() => {
+                ensureSearchIndex();
+                setOpen(true);
+              }}
               onChange={(e) => {
+                ensureSearchIndex();
                 setQuery(e.target.value);
                 setOpen(true);
                 setActiveIdx(-1);
@@ -323,7 +348,7 @@ export default function Navbar() {
               </div>
             </div>
             <p className="taxon-modal-note">
-              Ce taxon figure dans l&apos;inventaire communal ({taxaData.length.toLocaleString('fr-FR')} taxons recensés) et peut être
+              Ce taxon figure dans l&apos;inventaire communal ({Number(siteStats.total_taxa || 1084).toLocaleString('fr-FR')} taxons recensés) et peut être
               filtré directement sur la Carte Interactive ou recherché dans les Fiches Espèces.
             </p>
             <div className="taxon-modal-actions">

@@ -1,19 +1,16 @@
 import { Link } from 'react-router-dom';
-import dashData from '../data/dashboard_data.json';
-import quizItems from '../data/quiz_items.json';
-import fichesData from '../data/fiches.json';
+import siteStats from '../data/site_stats.json';
 import './HomePage.css';
 
 export default function HomePage() {
-  const m = dashData.metrics || {};
   const fmt = (n) => Number(n || 0).toLocaleString('fr-FR');
-  const totalTaxa = fmt(m.total_taxa || 1084);
-  const speciesLevel = fmt(m.species_level || 834);
-  const totalObs = fmt(m.total_obs || 2000);
-  const publicPoints = fmt(m.public_points || 1877);
-  const patrimonialCount = fmt(m.patrimonial || 61);
-  const quizCount = fmt(quizItems.length || 376);
-  const fichesCount = fmt(fichesData.length || 100);
+  const totalTaxa = fmt(siteStats.total_taxa || 1084);
+  const speciesLevel = fmt(siteStats.species_level || 834);
+  const totalObs = fmt(siteStats.total_obs || 2000);
+  const publicPoints = fmt(siteStats.public_points || 1805);
+  const patrimonialCount = fmt(siteStats.patrimonial || 61);
+  const quizCount = fmt(siteStats.quiz_count || 691);
+  const fichesCount = fmt(siteStats.fiches_count || 100);
 
   return (
     <>

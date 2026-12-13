@@ -1,4 +1,4 @@
-const CACHE_NAME = 'biodiv-sfl-v1';
+const CACHE_NAME = 'biodiv-sfl-v2';
 
 const CORE_ASSETS = [
   './',

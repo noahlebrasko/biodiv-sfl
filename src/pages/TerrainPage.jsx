@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
-import fichesData from '../data/fiches.json';
-import dashData from '../data/dashboard_data.json';
+import siteStats from '../data/site_stats.json';
 import {
   clearTerrainState,
   loadTerrainState,
@@ -37,7 +36,8 @@ export default function TerrainPage() {
   const [query, setQuery] = useState('');
   const [nearestInfo, setNearestInfo] = useState('');
 
-  const publicPoints = Number(dashData.metrics?.public_points || 1805).toLocaleString('fr-FR');
+  const publicPoints = Number(siteStats.public_points || 1805).toLocaleString('fr-FR');
+  const fichesCount = Number(siteStats.fiches_count || 100);
 
   useEffect(() => {
     const onOnline = () => setOnline(true);
@@ -144,11 +144,12 @@ export default function TerrainPage() {
       return;
     }
 
+    const fichesMod = await import('../data/fiches.json');
     const urls = [
       './02_Commune_et_Grille_ZonesBlanches_250m.geojson',
       './02_Observations_Saint_Francois_Lacroix.geojson',
       './data/inaturalist_live.json',
-      ...fichesData.map((f) => `./fiches/${f.slug}.html`),
+      ...(fichesMod.default || []).map((f) => `./fiches/${f.slug}.html`),
     ];
     setCacheProgress({ done: 0, total: urls.length, finished: false });
     worker.postMessage({ type: 'PRECACHE_TERRAIN', urls });
@@ -252,7 +253,7 @@ export default function TerrainPage() {
             </span>
             <h2>Emporter le site sans réseau (forêt, chemins…)</h2>
             <p>
-              Télécharge sur votre appareil les {publicPoints} observations publiques, la carte des secteurs à explorer et les {fichesData.length} fiches espèces pour tout consulter même quand le téléphone ne capte plus.
+              Télécharge sur votre appareil les {publicPoints} observations publiques, la carte des secteurs à explorer et les {fichesCount} fiches espèces pour tout consulter même quand le téléphone ne capte plus.
             </p>
             <div className="tr-actions">
               <button
