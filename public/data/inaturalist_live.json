@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T21:46:30.426Z",
+  "updated_at": "2026-12-16T00:49:01.647Z",
   "source": "iNaturalist API v1 — Emprise communale Saint-François-Lacroix (57320)",
   "bbox": {
     "swlat": 49.331,
@@ -7,8 +7,8 @@
     "nelat": 49.359,
     "nelng": 6.473
   },
-  "total_observations": 2000,
-  "research_grade_observations": 1346,
+  "total_observations": 2004,
+  "research_grade_observations": 1349,
   "total_species": 931,
   "recent_observations": [
     {
@@ -70,6 +70,21 @@
       "coordinates_masked": false,
       "lat": 49.34283,
       "lng": 6.44191
+    },
+    {
+      "id": 420278736,
+      "observed_on": "2026-12-09",
+      "quality_grade": "research",
+      "taxon_id": 42069,
+      "sci": "Vulpes vulpes",
+      "fr": "Renard roux",
+      "iconic_taxon": "Mammalia",
+      "user_login": "gms-no1",
+      "url": "https://www.inaturalist.org/observations/420278736",
+      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/774707596/medium.jpg",
+      "coordinates_masked": true,
+      "lat": null,
+      "lng": null
     },
     {
       "id": 418637510,
@@ -295,21 +310,6 @@
       "coordinates_masked": false,
       "lat": 49.34244,
       "lng": 6.44145
-    },
-    {
-      "id": 418636990,
-      "observed_on": "2026-12-04",
-      "quality_grade": "research",
-      "taxon_id": 60780,
-      "sci": "Operophtera brumata",
-      "fr": "Phalène brumeuse",
-      "iconic_taxon": "Insecta",
-      "user_login": "gms-no1",
-      "url": "https://www.inaturalist.org/observations/418636990",
-      "photo": "https://inaturalist-open-data.s3.amazonaws.com/photos/771341126/medium.jpg",
-      "coordinates_masked": false,
-      "lat": 49.34248,
-      "lng": 6.4415
     }
   ]
 }
