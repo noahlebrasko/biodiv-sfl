@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T15:41:25.026Z",
+  "updated_at": "2026-12-17T11:18:56.939Z",
   "source": "iNaturalist API v1 — Emprise communale Saint-François-Lacroix (57320)",
   "bbox": {
     "swlat": 49.331,
@@ -8,7 +8,7 @@
     "nelng": 6.473
   },
   "total_observations": 2004,
-  "research_grade_observations": 1350,
+  "research_grade_observations": 1349,
   "total_species": 931,
   "recent_observations": [
     {
@@ -29,7 +29,7 @@
     {
       "id": 419826375,
       "observed_on": "2026-12-12",
-      "quality_grade": "research",
+      "quality_grade": "casual",
       "taxon_id": 2599,
       "sci": "Alcedo atthis",
       "fr": "Martin-pêcheur d'Europe",
