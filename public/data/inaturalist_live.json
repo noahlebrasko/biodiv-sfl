@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T10:51:39.748Z",
+  "updated_at": "2026-12-19T10:22:34.875Z",
   "source": "iNaturalist API v1 — Emprise communale Saint-François-Lacroix (57320)",
   "bbox": {
     "swlat": 49.331,
@@ -8,7 +8,7 @@
     "nelng": 6.473
   },
   "total_observations": 2004,
-  "research_grade_observations": 1349,
+  "research_grade_observations": 1356,
   "total_species": 931,
   "recent_observations": [
     {
