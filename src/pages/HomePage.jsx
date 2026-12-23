@@ -7,7 +7,7 @@ export default function HomePage() {
   const totalTaxa = fmt(siteStats.total_taxa || 1084);
   const totalObs = fmt(siteStats.total_obs || 2000);
   const publicPoints = fmt(siteStats.public_points || 1805);
-  const patrimonialCount = fmt(siteStats.patrimonial || 61);
+  const patrimonialCount = fmt(siteStats.patrimonial ?? 51);
   const quizCount = fmt(siteStats.quiz_count || 691);
   const fichesCount = fmt(siteStats.fiches_count || 100);
 
@@ -56,7 +56,7 @@ export default function HomePage() {
     },
     {
       ico: '🔦',
-      title: 'Observer sur le terrain',
+      title: 'Aller plus loin',
       desc: '6 méthodes simples et respectueuses pour observer la petite faune discrète.',
       to: '/aller-plus-loin',
       cta: 'Découvrir les méthodes →',

@@ -531,9 +531,10 @@ export default function QuizPage() {
                             onClick={() => handleChoose(ch)}
                           >
                             <span className="fr">{ch.fr}</span>
-                            {(level !== '1' || chosenTid !== null) && (
-                              <span className="sc">{ch.s}</span>
-                            )}
+                            {(level !== '1' || chosenTid !== null) &&
+                              String(ch.fr || '').toLowerCase() !== String(ch.s || '').toLowerCase() && (
+                                <span className="sc">{ch.s}</span>
+                              )}
                           </button>
                         );
                       })}
@@ -574,13 +575,19 @@ export default function QuizPage() {
                       <div className={`q-feedback ${chosenTid === current.tid ? 'ok' : 'ko'}`}>
                         {chosenTid === current.tid ? (
                           <>
-                            <b>Bravo !</b> Il s&apos;agit bien de <b>{current.fr}</b> (
-                            <i>{current.s}</i>), observée {current.cnt} fois à Saint-François-Lacroix.
+                            <b>Bravo !</b> Il s&apos;agit bien de <b>{current.fr}</b>
+                            {String(current.fr || '').toLowerCase() !== String(current.s || '').toLowerCase() && (
+                              <> (<i>{current.s}</i>)</>
+                            )}
+                            , observée {current.cnt} fois à Saint-François-Lacroix.
                           </>
                         ) : (
                           <>
-                            <b>Pas tout à fait :</b> c&apos;était <b>{current.fr}</b> (
-                            <i>{current.s}</i>).
+                            <b>Pas tout à fait :</b> c&apos;était <b>{current.fr}</b>
+                            {String(current.fr || '').toLowerCase() !== String(current.s || '').toLowerCase() && (
+                              <> (<i>{current.s}</i>)</>
+                            )}
+                            .
                           </>
                         )}
                         {current.eco && (
@@ -646,7 +653,16 @@ export default function QuizPage() {
                           {current.fr}
                         </div>
                         <div style={{ fontSize: '14px', fontStyle: 'italic', color: '#475569', marginBottom: '8px' }}>
-                          {current.s} (Famille : {current.fam})
+                          {String(current.fr || '').toLowerCase() !== String(current.s || '').toLowerCase()
+                            ? current.s
+                            : ''}
+                          {current.fam
+                            ? `${
+                                String(current.fr || '').toLowerCase() !== String(current.s || '').toLowerCase()
+                                  ? ' '
+                                  : ''
+                              }(Famille : ${current.fam})`
+                            : ''}
                         </div>
                         <div style={{ fontSize: '13.5px', color: '#334155' }}>
                           <b>Où la voir chez nous :</b> {current.hab}

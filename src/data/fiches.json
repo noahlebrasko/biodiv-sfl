@@ -4936,7 +4936,7 @@
         "alt": "Escargot petit-gris — Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
-        "credit": "(c) Björn S..., CC BY-SA 2.0"
+        "credit": "(c) Björn S., CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/72_escargot_petit_gris_2.jpg",
@@ -5946,12 +5946,11 @@
     "hab": "Planté dans les jardins, parcs et haies brise-vent du bourg (indigène uniquement en altitude vosgienne)",
     "img": "assets/fiches/87_epicea_commun_1.jpg",
     "cnt": 1,
-    "prot": true,
+    "prot": false,
     "plate": false,
     "pills": [
       "Plantes • Fiche 87 / 100",
-      "Observée à Saint-François-Lacroix : 1 obs. (1 Qualité recherche)",
-      "Espèce protégée ou patrimoniale"
+      "Observée à Saint-François-Lacroix : 1 obs. (1 Qualité recherche)"
     ],
     "gallery": [
       {

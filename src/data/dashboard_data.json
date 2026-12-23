@@ -10,7 +10,7 @@
     "cov_pct": 50.9,
     "shannon": 6.736,
     "pielou": 0.964,
-    "patrimonial": 61,
+    "patrimonial": 51,
     "eee": 8,
     "singletons": 668,
     "doubletons": 213,
@@ -799,7 +799,7 @@
       "taxa": 188,
       "rg": 194,
       "nid": 99,
-      "pat": 8,
+      "pat": 5,
       "pct_rg": 64.7
     },
     {
@@ -808,7 +808,7 @@
       "taxa": 180,
       "rg": 183,
       "nid": 113,
-      "pat": 6,
+      "pat": 5,
       "pct_rg": 61.8
     },
     {
@@ -817,7 +817,7 @@
       "taxa": 82,
       "rg": 106,
       "nid": 85,
-      "pat": 1,
+      "pat": 0,
       "pct_rg": 55.2
     },
     {
@@ -835,7 +835,7 @@
       "taxa": 91,
       "rg": 42,
       "nid": 83,
-      "pat": 4,
+      "pat": 2,
       "pct_rg": 33.6
     },
     {
@@ -844,7 +844,7 @@
       "taxa": 79,
       "rg": 60,
       "nid": 59,
-      "pat": 1,
+      "pat": 0,
       "pct_rg": 50.4
     },
     {
@@ -854,7 +854,7 @@
       "rg": 39,
       "nid": 44,
       "pat": 1,
-      "pct_rg": 47.0
+      "pct_rg": 47
     },
     {
       "g": "Insectes — Hémiptères (Hemiptera)",
@@ -862,7 +862,7 @@
       "taxa": 38,
       "rg": 51,
       "nid": 10,
-      "pat": 1,
+      "pat": 0,
       "pct_rg": 83.6
     },
     {
@@ -907,7 +907,7 @@
       "taxa": 11,
       "rg": 25,
       "nid": 2,
-      "pat": 3,
+      "pat": 2,
       "pct_rg": 89.3
     },
     {
@@ -935,7 +935,7 @@
       "rg": 6,
       "nid": 0,
       "pat": 3,
-      "pct_rg": 100.0
+      "pct_rg": 100
     },
     {
       "g": "Reptiles (Reptilia)",
@@ -944,7 +944,7 @@
       "rg": 3,
       "nid": 0,
       "pat": 1,
-      "pct_rg": 100.0
+      "pct_rg": 100
     },
     {
       "g": "Poissons (Actinopterygii)",
@@ -953,7 +953,7 @@
       "rg": 0,
       "nid": 1,
       "pat": 0,
-      "pct_rg": 0.0
+      "pct_rg": 0
     }
   ],
   "needs_id": [

@@ -199,8 +199,10 @@ export default function ParticiperPage() {
                 >
                   {obs.photo && <img src={obs.photo} alt={obs.fr} loading="lazy" />}
                   <div className="live-obs-body">
-                    <strong>{obs.fr}</strong>
-                    <em>{obs.sci}</em>
+                    <strong>{obs.fr || obs.sci}</strong>
+                    {obs.fr && obs.fr.toLowerCase() !== String(obs.sci || '').toLowerCase() && (
+                      <em>{obs.sci}</em>
+                    )}
                     <div>
                       <span className="live-obs-tag">
                         {obs.quality_grade === 'research' ? 'Qualité recherche' : 'À confirmer'}

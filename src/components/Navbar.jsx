@@ -136,12 +136,13 @@ export default function Navbar() {
       if (hay.includes(q)) {
         taxHits++;
         const linkedSlug = ficheBySci.get(norm(t.sci));
+        const hasFr = t.fr && norm(t.fr) !== norm(t.sci);
         out.push({
           key: `tax:${t.sci}`,
           kind: linkedSlug ? 'fiche' : 'taxon',
           badge: linkedSlug ? 'Fiche' : 'Taxon SFL',
           label: t.fr || t.sci,
-          sub: `${t.sci} • ${t.cnt} obs.${t.prot ? ' • Protégée/Patrimoniale' : ''}`,
+          sub: `${hasFr ? `${t.sci} • ` : ''}${t.cnt} obs.${t.prot ? ' • Protégée/Patrimoniale' : ''}`,
           to: linkedSlug ? `/fiches/${linkedSlug}` : null,
           taxon: t,
         });
@@ -329,7 +330,9 @@ export default function Navbar() {
               Observation communale SFL • {selectedTaxon.grp || 'Biodiversité'}
             </span>
             <h2>{selectedTaxon.fr || selectedTaxon.sci}</h2>
-            <p className="taxon-modal-sci">{selectedTaxon.sci}</p>
+            {selectedTaxon.fr && norm(selectedTaxon.fr) !== norm(selectedTaxon.sci) && (
+              <p className="taxon-modal-sci">{selectedTaxon.sci}</p>
+            )}
             <div className="taxon-modal-stats">
               <div>
                 <strong>{selectedTaxon.cnt}</strong>

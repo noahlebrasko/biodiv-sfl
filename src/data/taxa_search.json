@@ -173,7 +173,7 @@
     "sci": "Tettigonia viridissima",
     "grp": "Insectes — Orthoptères (Orthoptera)",
     "cnt": 7,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "12707",
@@ -1221,7 +1221,7 @@
     "sci": "Pyrrhocoris apterus",
     "grp": "Insectes — Hémiptères (Hemiptera)",
     "cnt": 3,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "61318",
@@ -2301,7 +2301,7 @@
     "sci": "Irpex latemarginatus",
     "grp": "Champignons & Lichens (Fungi)",
     "cnt": 2,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "154601",
@@ -3181,7 +3181,7 @@
     "sci": "Tegenaria ferruginea",
     "grp": "Arachnides (Arachnida)",
     "cnt": 2,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "62456",
@@ -4517,7 +4517,7 @@
     "sci": "Infundibulicybe geotropa",
     "grp": "Champignons & Lichens (Fungi)",
     "cnt": 1,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "362800",
@@ -4965,7 +4965,7 @@
     "sci": "Leptinotarsa decemlineata",
     "grp": "Insectes — Coléoptères (Coleoptera)",
     "cnt": 1,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "132888",
@@ -5189,7 +5189,7 @@
     "sci": "Ficaria verna",
     "grp": "Plantes vasculaires & Bryophytes (Plantae)",
     "cnt": 1,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "1398382",
@@ -6501,7 +6501,7 @@
     "sci": "Nigella damascena",
     "grp": "Plantes vasculaires & Bryophytes (Plantae)",
     "cnt": 1,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "447691",
@@ -7733,7 +7733,7 @@
     "sci": "Scatopsidae",
     "grp": "Insectes — Diptères (Diptera)",
     "cnt": 1,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "1239449",
@@ -8605,7 +8605,7 @@
     "sci": "Picea abies",
     "grp": "Plantes vasculaires & Bryophytes (Plantae)",
     "cnt": 1,
-    "prot": true
+    "prot": false
   },
   {
     "tid": "84517",

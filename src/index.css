@@ -415,7 +415,7 @@ button, a, select, input, summary {
   padding: 20px 16px calc(20px + env(safe-area-inset-bottom, 0px));
   font-size: 12px;
   line-height: 1.6;
-  margin-top: 32px;
+  margin-top: 0;
 }
 
 .site-foot a {

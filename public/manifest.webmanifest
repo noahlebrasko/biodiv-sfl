@@ -1,7 +1,7 @@
 {
   "name": "Nature à Saint-François-Lacroix",
   "short_name": "Biodiv SFL",
-  "description": "Observatoire citoyen de la biodiversité de Saint-François-Lacroix (57320) — carte, 100 fiches espèces, quiz et mode terrain hors-ligne.",
+  "description": "Observatoire citoyen de la biodiversité de Saint-François-Lacroix (57320) — carte interactive, 100 fiches espèces, milieux naturels et quiz photo.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

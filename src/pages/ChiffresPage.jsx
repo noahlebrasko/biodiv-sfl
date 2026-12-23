@@ -244,9 +244,11 @@ export default function ChiffresPage() {
                   {obs.photo && <img src={obs.photo} alt={obs.fr || obs.sci} loading="lazy" />}
                   <div className="ch-live-txt">
                     <strong>{obs.fr || obs.sci}</strong>
-                    <small>
-                      <i>{obs.sci}</i>
-                    </small>
+                    {obs.fr && obs.fr.toLowerCase() !== String(obs.sci || '').toLowerCase() && (
+                      <small>
+                        <i>{obs.sci}</i>
+                      </small>
+                    )}
                     <small>
                       {obs.observed_on} •{' '}
                       {obs.quality_grade === 'research' ? 'Confirmée' : 'À identifier'}
@@ -352,7 +354,7 @@ export default function ChiffresPage() {
                 </button>
               </div>
             </div>
-            <div className="ch-bars">
+            <div className="ch-bars is-24h">
               {hoursArr.map((val, hr) => (
                 <div key={hr} className="ch-bar-col" title={`${hr}h : ${val} obs.`}>
                   {val > 0 && <span className="ch-bar-val">{val}</span>}
@@ -391,7 +393,7 @@ export default function ChiffresPage() {
                 ))}
               </div>
             </div>
-            <div className="ch-bars">
+            <div className="ch-bars is-24h">
               {monthsArr.map((val, idx) => (
                 <div key={MONTHS_SHORT[idx]} className="ch-bar-col" title={`${MONTHS_SHORT[idx]} : ${val} obs.`}>
                   {val > 0 && <span className="ch-bar-val">{val}</span>}
@@ -474,7 +476,7 @@ export default function ChiffresPage() {
             <div>
               <h2>Calendrier des grands groupes au fil de l&apos;année</h2>
               <p className="ch-card-sub">
-                Nombre d&apos;observations par mois pour les 9 grands ensembles taxonomiques.
+                Nombre d&apos;observations par mois pour les {Object.keys(dashData.heatmap || {}).length} grands ensembles faunistiques.
               </p>
             </div>
           </div>
@@ -514,7 +516,7 @@ export default function ChiffresPage() {
         <section className="ch-card">
           <div className="ch-card-head">
             <div>
-              <h2>Toutes les familles du vivant présentes chez nous (19 groupes)</h2>
+              <h2>Répartition par groupe taxonomique ({sortedGroups.length} groupes)</h2>
               <p className="ch-card-sub">Cliquez sur une colonne pour trier le tableau.</p>
             </div>
           </div>
@@ -606,7 +608,9 @@ export default function ChiffresPage() {
                 ) : null}
                 <div className="ch-nid-body">
                   <h4>{item.fr || item.s}</h4>
-                  <div className="ch-nid-sci">{item.s}</div>
+                  {item.fr && item.fr.toLowerCase() !== String(item.s || '').toLowerCase() && (
+                    <div className="ch-nid-sci">{item.s}</div>
+                  )}
                   <div className="ch-nid-meta">
                     {item.g} • {item.d}
                   </div>

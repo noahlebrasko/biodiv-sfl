@@ -145,6 +145,7 @@
   position: sticky;
   top: 0;
   float: right;
+  z-index: 5;
   background: #f1f5f9;
   border: 1px solid #cbd5e1;
   border-radius: 999px;

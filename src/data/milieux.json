@@ -34,7 +34,7 @@
         "sci": "Leucanthemum vulgare",
         "role": "Fleur emblématique très visitée par coléoptères et syrphes",
         "img": "assets/thumbs/56057.jpg",
-        "credit": "(c) Photo by and (c)2008 Derek Ramsey (Ram-Man). Co-attribution must, CC BY-SA 3.0",
+        "credit": "(c) Derek Ramsey, CC BY-SA 3.0",
         "badge": "Observée SFL • 1 obs.",
         "obs": true
       },
@@ -88,7 +88,7 @@
         "sci": "Microtus arvalis",
         "role": "Petit rongeur à galeries au cœur de la chaîne alimentaire",
         "img": "assets/thumbs/44280.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 1 obs.",
         "obs": true
       },
@@ -460,7 +460,7 @@
         "sci": "Turdus pilaris",
         "role": "Grive nordique hivernant en groupes dans nos prés humides",
         "img": "assets/thumbs/12707.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 7 obs.",
         "obs": true
       }
@@ -493,7 +493,7 @@
         "sci": "Valeriana officinalis",
         "role": "Grande vivace à ombelles rosées très mellifères",
         "img": "assets/thumbs/56160.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 1 obs.",
         "obs": true
       },
@@ -511,7 +511,7 @@
         "sci": "Juncus effusus",
         "role": "Touffes denses offrant abri permanent aux insectes et amphibiens",
         "img": "assets/habitats/juncus_effusus.jpg",
-        "credit": "(c) The original uploader was Meggar at English Wikipedia., CC BY-SA 3.0",
+        "credit": "(c) Meggar (Wikipedia), CC BY-SA 3.0",
         "badge": "Cortège typique du milieu",
         "obs": false
       },
@@ -520,7 +520,7 @@
         "sci": "Angelica sylvestris",
         "role": "Grande ombellifère attirant des dizaines d'espèces d'insectes",
         "img": "assets/thumbs/158380.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 2 obs.",
         "obs": true
       },
@@ -565,7 +565,7 @@
         "sci": "Araschnia levana",
         "role": "Papillon changeant de couleur entre printemps et été près des orties",
         "img": "assets/thumbs/55643.jpg",
-        "credit": "(c) This image is created by user B. Schoenmakers at Waarneming.nl, a, CC BY 3.0",
+        "credit": "(c) B. Schoenmakers (Waarneming.nl), CC BY 3.0",
         "badge": "Observée SFL • 2 obs.",
         "obs": true
       },
@@ -821,8 +821,8 @@
         "role": "Papillon blanc satiné dont la chenille consomme les feuilles de saule",
         "img": "assets/habitats/cabera_pusaria.jpg",
         "credit": "(c) Ben Sale from Stevenage, UK, CC BY 2.0",
-        "badge": "Cortège typique du milieu",
-        "obs": false
+        "badge": "Observée SFL • 1 obs.",
+        "obs": true
       },
       {
         "fr": "Chrysomèle du saule / peuplier",
@@ -915,7 +915,7 @@
         "obs": true
       }
     ],
-    "obs_cnt": 12
+    "obs_cnt": 13
   },
   {
     "id": "boisements",
@@ -1006,7 +1006,7 @@
         "sci": "Araschnia levana",
         "role": "Papillon des allées forestières humides bordées d'orties",
         "img": "assets/thumbs/55643.jpg",
-        "credit": "(c) This image is created by user B. Schoenmakers at Waarneming.nl, a, CC BY 3.0",
+        "credit": "(c) B. Schoenmakers (Waarneming.nl), CC BY 3.0",
         "badge": "Observée SFL • 2 obs.",
         "obs": true
       },
@@ -1033,7 +1033,7 @@
         "sci": "Fringilla coelebs",
         "role": "Passereau chanteur abondant sous la canopée feuillue",
         "img": "assets/thumbs/10070.jpg",
-        "credit": "(c) MichaelMaggs – Edited (sharpened, down-sampled, contrast correcte, CC BY-SA 2.5",
+        "credit": "(c) MichaelMaggs, CC BY-SA 2.5",
         "badge": "Observée SFL • 2 obs.",
         "obs": true
       },
@@ -1288,7 +1288,7 @@
         "sci": "Angelica sylvestris",
         "role": "Grande ombellifère des berges fraîches aimée des insectes",
         "img": "assets/thumbs/158380.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 2 obs.",
         "obs": true
       },
@@ -1543,7 +1543,7 @@
         "sci": "Porcellio scaber",
         "role": "Cloporte grignotant écorces décollées et bois humide",
         "img": "assets/thumbs/122238.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 6 obs.",
         "obs": true
       },
@@ -1615,7 +1615,7 @@
         "sci": "Cetonia aurata",
         "role": "Scarabée vert émeraude dont la larve enrichit le terreau de vieux troncs",
         "img": "assets/thumbs/52402.jpg",
-        "credit": "no rights reserved",
+        "credit": "Domaine public (CC0)",
         "badge": "Observée SFL • 4 obs.",
         "obs": true
       },
@@ -1898,8 +1898,8 @@
         "role": "Grande araignée rapide tissant sa nappe soyeuse en cave, garage ou recoin calme",
         "img": "assets/habitats/eratigena_atrica.jpg",
         "credit": "(c) Géry PARENT, CC BY-SA 3.0",
-        "badge": "Cortège typique du milieu",
-        "obs": false
+        "badge": "Observée SFL • 4 obs.",
+        "obs": true
       },
       {
         "fr": "Stéatode commune",
@@ -1920,6 +1920,6 @@
         "obs": false
       }
     ],
-    "obs_cnt": 5
+    "obs_cnt": 6
   }
 ]

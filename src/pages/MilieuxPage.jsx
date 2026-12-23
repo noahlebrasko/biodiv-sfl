@@ -86,7 +86,7 @@ export default function MilieuxPage() {
                 <div>
                   <div className="hab-top-tags">
                     <span className="hab-cat-tag">{h.cat}</span>
-                    <span className="hab-cnt-tag">{h.species.length} espèces ({h.obs_cnt} obs. SFL)</span>
+                    <span className="hab-cnt-tag">{h.species.length} espèces clés ({h.obs_cnt} observées à SFL)</span>
                   </div>
                   <h3 style={{ marginTop: '6px' }}>{h.icon} {h.name}</h3>
                   <p style={{ marginTop: '4px' }}>{h.teaser}</p>

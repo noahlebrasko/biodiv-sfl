@@ -461,7 +461,10 @@ export default function CartePage() {
         const thumb = o.taxon_id
           ? `<img src="assets/thumbs/${o.taxon_id}.jpg" alt="${esc(o.vernacular_fr || o.scientific_name)}" onerror="this.style.display='none'"/>`
           : '';
-        const titleHtml = o.vernacular_fr
+        const hasFr =
+          o.vernacular_fr &&
+          o.vernacular_fr.trim().toLowerCase() !== String(o.scientific_name || '').trim().toLowerCase();
+        const titleHtml = hasFr
           ? `<div class="carte-popup-title">${esc(o.vernacular_fr)}</div><div class="carte-popup-sci"><i>${esc(o.scientific_name)}</i></div>`
           : `<div class="carte-popup-title"><i>${esc(o.scientific_name)}</i></div>`;
 
@@ -535,10 +538,13 @@ export default function CartePage() {
         const wrap = document.createElement('div');
         wrap.className = 'carte-popup-card';
         const img = o.photo ? `<img src="${esc(o.photo)}" alt="${esc(o.fr || o.sci)}" onerror="this.style.display='none'"/>` : '';
+        const hasFr =
+          o.fr &&
+          o.fr.trim().toLowerCase() !== String(o.sci || '').trim().toLowerCase();
         wrap.innerHTML = `
           ${img}
-          <div class="carte-popup-title">${esc(o.fr || o.sci)}</div>
-          <div class="carte-popup-sci"><i>${esc(o.sci)}</i></div>
+          <div class="carte-popup-title">${esc(hasFr ? o.fr : o.sci)}</div>
+          ${hasFr ? `<div class="carte-popup-sci"><i>${esc(o.sci)}</i></div>` : ''}
           <div><span class="carte-popup-badge b-live">Synchro iNaturalist Live</span></div>
           <div class="carte-popup-meta">
             <b>Date :</b> ${esc(o.observed_on)}<br/>
@@ -636,7 +642,7 @@ export default function CartePage() {
         <div className="carte-sb-head">
           <div>
             <h1>Carte des Observations Nature</h1>
-            <p>733 ha autour de Saint-François-Lacroix (React + Leaflet)</p>
+            <p>733 ha autour de Saint-François-Lacroix • Atlas communal</p>
           </div>
           <button
             type="button"
@@ -662,7 +668,7 @@ export default function CartePage() {
           </div>
           <div className="carte-stat-box">
             <div className="carte-stat-val" style={{ color: '#92400e' }}>
-              {siteStats.patrimonial || 61}
+              {siteStats.patrimonial ?? 51}
             </div>
             <div className="carte-stat-lbl">Protégées (masquées)</div>
           </div>
@@ -670,7 +676,7 @@ export default function CartePage() {
 
         <div className="carte-sb-warn">
           <b>Protection de la faune &amp; des milieux sensibles :</b> la localisation GPS des{' '}
-          {siteStats.patrimonial || 61} espèces protégées ou menacées ainsi que celle des
+          {siteStats.patrimonial ?? 51} espèces protégées ou menacées ainsi que celle des
           mammifères et oiseaux chassables (blaireau, renard, chevreuil…) est volontairement masquée.
         </div>
 
