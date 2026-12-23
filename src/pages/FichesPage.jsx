@@ -58,14 +58,11 @@ export default function FichesPage() {
       <section className="fiches-hero">
         <div className="fiches-hero-in">
           <span className="fiches-hero-pill">
-            {totalCount} monographies naturalistes • Repères pour tous &amp; approche scientifique
+            {totalCount} fiches illustrées
           </span>
           <h1>Fiches Espèces de Saint-François-Lacroix</h1>
           <p className="lead">
-            Mammifères, oiseaux, reptiles, amphibiens, papillons, coléoptères, orthoptères, mantes,
-            punaises, abeilles, araignées, myriapodes, mollusques, plantes et champignons : chaque
-            fiche mêle repères simples pour tous, diagnostic scientifique rigoureux, critères de
-            confusion et gestes de préservation.
+            Oiseaux, insectes, mammifères, plantes et champignons du village : repères simples sur le terrain, critères de confusion et gestes de préservation.
           </p>
         </div>
       </section>

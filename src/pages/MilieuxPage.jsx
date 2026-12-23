@@ -40,10 +40,10 @@ export default function MilieuxPage() {
     <>
       <section className="page-hero">
         <div className="page-hero-in">
-          <span className="hero-pill">13 fiches habitats • Faune, flore &amp; préservation</span>
+          <span className="hero-pill">13 fiches habitats</span>
           <h1>Les milieux naturels de Saint-François-Lacroix</h1>
           <p className="lead">
-            Explorez les 13 habitats du village : prairies, mégaphorbiaies, haies bocagères, saulaies, boisements, mares, ruisseaux, bois mort, arbres isolés, vergers et bâtis. Cliquez sur un milieu pour ouvrir sa fiche complète (définition, enjeux, cortège illustré d&apos;espèces et comment le préserver).
+            Prairies, haies, vergers, mares, ruisseaux et boisements : cliquez sur un milieu pour découvrir ses espèces et comment le préserver.
           </p>
         </div>
       </section>

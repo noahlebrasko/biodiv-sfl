@@ -40,23 +40,17 @@ export default function AgirPage() {
     <>
       <section className="page-hero">
         <div className="page-hero-in">
-          <span className="hero-pill">12 gestes concrets • Recommandations LPO, SFEPM &amp; OFB</span>
+          <span className="hero-pill">12 gestes concrets</span>
           <h1>Actions en faveur de la biodiversité au jardin</h1>
           <p className="lead">
-            Chaque jardin, verger ou talus de Saint-François-Lacroix peut devenir un véritable relais de
-            vie sauvage. Découvrez 12 aménagements accessibles expliqués pas à pas : comment ils
-            fonctionnent, quelles espèces ils attirent et les erreurs à éviter.
+            12 aménagements simples pour offrir gîte et refuge aux oiseaux, insectes et hérissons autour du village.
           </p>
         </div>
       </section>
 
       <main className="agir-wrap">
         <div className="agir-intro-band">
-          <b>Pourquoi ça fonctionne ?</b> Pour s&apos;installer durablement, oiseaux, hérissons,
-          pollinisateurs ou amphibiens ont besoin de trois piliers sur un même secteur : le{' '}
-          <b>gîte</b> (abris, cavités, bois mort, murets), le <b>couvert</b> (eau, fleurs locales,
-          insectes proies) et la <b>continuité</b> (haies, herbes hautes pour se déplacer sans être
-          piégé). Même un petit aménagement fait la différence !
+          <b>La règle des 3 piliers :</b> le <b>gîte</b> (abris, bois mort, murets), le <b>couvert</b> (eau, fleurs locales) et la <b>continuité</b> (haies, herbes hautes). Cliquez sur une carte pour voir le guide complet.
         </div>
 
         <div className="agir-filters" role="group" aria-label="Filtrer les actions">

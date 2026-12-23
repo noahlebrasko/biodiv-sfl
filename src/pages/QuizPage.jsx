@@ -118,6 +118,7 @@ export default function QuizPage() {
   const [chosenTid, setChosenTid] = useState(null);
   const [showHint, setShowHint] = useState(false);
   const [flashOpen, setFlashOpen] = useState(false);
+  const [usingLocalFallback, setUsingLocalFallback] = useState(false);
 
   const [okCount, setOkCount] = useState(0);
   const [totCount, setTotCount] = useState(0);
@@ -189,6 +190,7 @@ export default function QuizPage() {
     setChosenTid(null);
     setShowHint(false);
     setFlashOpen(false);
+    setUsingLocalFallback(false);
     if (nextStepIndex !== undefined) {
       setDefiIdx(nextStepIndex);
     }
@@ -427,7 +429,16 @@ export default function QuizPage() {
               <div className="q-recap-grid">
                 {defiLog.map((e, i) => (
                   <div key={i} className={`q-recap-item ${e.ok ? 'ok' : 'ko'}`}>
-                    <img src={`assets/thumbs/${e.item.tid}.jpg`} alt={e.item.fr} />
+                    <img
+                      src={e.item.u || `assets/thumbs/${e.item.tid}.jpg`}
+                      alt={e.item.fr}
+                      onError={(ev) => {
+                        const fallback = `assets/thumbs/${e.item.tid}.jpg`;
+                        if (!ev.currentTarget.src.endsWith(fallback)) {
+                          ev.currentTarget.src = fallback;
+                        }
+                      }}
+                    />
                     <div className="rn">
                       {e.ok ? '✅' : '❌'} {e.item.fr}
                     </div>
@@ -460,17 +471,21 @@ export default function QuizPage() {
 
                 <div className="quiz-photo-box">
                   <img
-                    src={`assets/thumbs/${current.tid}.jpg`}
+                    src={current.u || `assets/thumbs/${current.tid}.jpg`}
                     alt="Espèce de Saint-François-Lacroix"
                     onError={(e) => {
-                      if (current.u && e.currentTarget.src !== current.u) {
-                        e.currentTarget.src = current.u;
+                      const fallback = `assets/thumbs/${current.tid}.jpg`;
+                      if (!e.currentTarget.src.endsWith(fallback)) {
+                        e.currentTarget.src = fallback;
+                        setUsingLocalFallback(true);
                       }
                     }}
                   />
                 </div>
                 <div className="quiz-attr">
-                  {cleanAttribution(current.at) ? `Photo : ${cleanAttribution(current.at)}` : ''}
+                  {!usingLocalFallback && current.u && cleanAttribution(current.at)
+                    ? `Photo : ${cleanAttribution(current.at)}`
+                    : ''}
                 </div>
 
                 <div className="quiz-clues">
@@ -688,7 +703,17 @@ export default function QuizPage() {
                   <div className="q-recap-grid">
                     {unlockedList.slice(0, 120).map((x) => (
                       <div key={x.tid} className="q-recap-item ok">
-                        <img src={`assets/thumbs/${x.tid}.jpg`} loading="lazy" alt={x.fr} />
+                        <img
+                          src={x.u || `assets/thumbs/${x.tid}.jpg`}
+                          loading="lazy"
+                          alt={x.fr}
+                          onError={(ev) => {
+                            const fallback = `assets/thumbs/${x.tid}.jpg`;
+                            if (!ev.currentTarget.src.endsWith(fallback)) {
+                              ev.currentTarget.src = fallback;
+                            }
+                          }}
+                        />
                         <div className="rn">{x.fr}</div>
                         <div className="rs">{x.s}</div>
                       </div>

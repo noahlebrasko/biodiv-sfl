@@ -1,4 +1,4 @@
-import { lazy, Suspense } from 'react';
+import { lazy, Suspense, useEffect } from 'react';
 import { HashRouter, Routes, Route, useLocation } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
@@ -12,9 +12,16 @@ const AllerPlusLoinPage = lazy(() => import('./pages/AllerPlusLoinPage'));
 const AgirPage = lazy(() => import('./pages/AgirPage'));
 const QuizPage = lazy(() => import('./pages/QuizPage'));
 const ChiffresPage = lazy(() => import('./pages/ChiffresPage'));
-const TerrainPage = lazy(() => import('./pages/TerrainPage'));
 const ParticiperPage = lazy(() => import('./pages/ParticiperPage'));
 const AProposPage = lazy(() => import('./pages/AProposPage'));
+
+function ScrollToTop() {
+  const { pathname } = useLocation();
+  useEffect(() => {
+    window.scrollTo({ top: 0, left: 0, behavior: 'auto' });
+  }, [pathname]);
+  return null;
+}
 
 function CarteRoute() {
   const location = useLocation();
@@ -32,6 +39,7 @@ function PageLoader() {
 export default function App() {
   return (
     <HashRouter>
+      <ScrollToTop />
       <Navbar />
       <Suspense fallback={<PageLoader />}>
         <Routes>
@@ -44,7 +52,6 @@ export default function App() {
           <Route path="/agir" element={<AgirPage />} />
           <Route path="/quiz" element={<QuizPage />} />
           <Route path="/chiffres" element={<ChiffresPage />} />
-          <Route path="/terrain" element={<TerrainPage />} />
           <Route path="/participer" element={<ParticiperPage />} />
           <Route path="/a-propos" element={<AProposPage />} />
         </Routes>

@@ -12,13 +12,7 @@ export default function AProposPage() {
           <div className="ap-kicker">À propos</div>
           <h1>Bonjour, je m&apos;appelle Noah Gomes</h1>
           <p className="ap-lead">
-            J&apos;ai <b>20 ans</b> et j&apos;habite à <b>Saint-François-Lacroix</b>. Attiré depuis toujours par la nature, ses milieux et sa biodiversité, j&apos;ai développé une véritable passion pour l&apos;observation naturaliste.
-          </p>
-          <p className="ap-text">
-            Sur mon temps libre, je parcours régulièrement les chemins, les haies et les prairies autour du village pour recenser la faune, la flore et les champignons — vous m&apos;avez d&apos;ailleurs peut-être déjà croisé jumelles ou appareil photo en main ! Je partage chacune de mes découvertes sur <b>iNaturalist</b> (compte <b>gms-no1</b>).
-          </p>
-          <p className="ap-text" style={{ marginBottom: 0 }}>
-            Si le printemps et l&apos;été sont les saisons les plus actives, insectes, oiseaux et vie sauvage animent notre commune tout au long de l&apos;année.
+            J&apos;ai <b>20 ans</b> et j&apos;habite à <b>Saint-François-Lacroix</b>. Passionné par la nature, je recense régulièrement la faune, la flore et les champignons autour du village sur <b>iNaturalist</b> (<b>gms-no1</b>).
           </p>
         </div>
       </section>

@@ -211,36 +211,15 @@ export default function AllerPlusLoinPage() {
     <>
       <section className="page-hero">
         <div className="page-hero-in">
-          <span className="hero-pill">Guide pratique d&apos;observation • Pour curieux, familles et naturalistes</span>
-          <h1>Aller plus loin : comment voir la nature cachée ?</h1>
+          <span className="hero-pill">6 méthodes d&apos;observation</span>
+          <h1>Aller plus loin : voir la nature cachée</h1>
           <p className="lead">
-            Cette rubrique est un petit <b>mode d&apos;emploi de terrain</b> : elle vous montre 6 façons simples de repérer les animaux et plantes discrets de Saint-François-Lacroix — dans votre jardin ou en promenade — sans matériel compliqué.
+            Six astuces simples et douces pour observer insectes, oiseaux et traces de vie sans matériel compliqué.
           </p>
         </div>
       </section>
 
       <main className="wrap">
-        <section className="apl-purpose-box" aria-label="À quoi sert cette rubrique">
-          <h2>À quoi sert cette page ?</h2>
-          <p>
-            Lorsqu&apos;on se promène normalement, on voit surtout les grands oiseaux et quelques fleurs. Pourtant, l&apos;essentiel de la vie sauvage du village se cache sous les feuilles, dans l&apos;herbe haute, sur les écorces ou ne sort qu&apos;à la nuit tombée. Choisissez une méthode ci-dessous selon votre sortie :
-          </p>
-          <div className="apl-steps-3">
-            <div className="apl-step-mini">
-              <strong>1. Choisissez votre envie</strong>
-              Balade, jardin, sortie avec des enfants ou promenade d&apos;hiver : filtrez les méthodes adaptées ci-dessous.
-            </div>
-            <div className="apl-step-mini">
-              <strong>2. Essayez avec les moyens du bord</strong>
-              Un simple parapluie clair, une loupe de poche ou juste vos oreilles suffisent largement pour commencer.
-            </div>
-            <div className="apl-step-mini">
-              <strong>3. Gardez une trace de vos découvertes</strong>
-              Prenez une photo nette pour <Link to="/participer" style={{ color: '#15803d', fontWeight: 700 }}>la partager sur iNaturalist</Link> ou retrouvez l&apos;espèce dans nos <Link to="/fiches" style={{ color: '#15803d', fontWeight: 700 }}>Fiches Espèces</Link>.
-            </div>
-          </div>
-        </section>
-
         <div className="apl-filter-bar" role="group" aria-label="Filtrer les méthodes selon votre sortie">
           <span className="apl-filter-label">Selon votre envie :</span>
           {SITUATIONS.map((s) => (

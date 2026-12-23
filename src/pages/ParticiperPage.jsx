@@ -30,22 +30,21 @@ export default function ParticiperPage() {
     <>
       <section className="page-hero">
         <div className="page-hero-in">
-          <span className="hero-pill">Sciences participatives • Application mondiale utilisée localement</span>
-          <h1>Observer et partager la nature avec iNaturalist</h1>
+          <span className="hero-pill">Sciences participatives • iNaturalist</span>
+          <h1>Participer avec iNaturalist</h1>
           <p className="lead">
-            Pas besoin d&apos;être biologiste pour contribuer ! <b>iNaturalist</b> est une application gratuite utilisée partout dans le monde pour identifier et recenser le vivant. Lors de vos balades sur le territoire de Saint-François-Lacroix comme ailleurs, chaque photo prise dans un jardin ou sur un chemin enrichit la connaissance naturaliste.
+            Partagez gratuitement vos photos du jardin ou des chemins : la communauté identifie les espèces et vos observations complètent l&apos;atlas du village.
           </p>
         </div>
       </section>
 
       <main className="wrap">
         <div className="alert-ok">
-          <b>Comment vos sorties nourrissent aussi l&apos;inventaire local :</b> si <b>{totalObs} observations et {totalTaxa} espèces</b> ont déjà été relevées sur Saint-François-Lacroix via iNaturalist, certains secteurs comme le côté de <b>Lacroix</b> manquent encore d&apos;observations ! Vos balades complètent directement cet atlas vivant.
+          <b>{totalObs} observations et {totalTaxa} espèces</b> déjà recensées — certains secteurs (notamment côté <b>Lacroix</b>) n&apos;attendent que vos balades !
         </div>
 
         <div className="sec-hdr">
-          <h2>Installer l&apos;application en 2 minutes (100 % gratuite, sans publicité)</h2>
-          <p>iNaturalist est une initiative scientifique mondiale à but non lucratif (Académie des sciences de Californie &amp; National Geographic), reconnue et exploitée en France par le Muséum national d&apos;Histoire naturelle (INPN).</p>
+          <h2>Télécharger l&apos;application (gratuite, sans publicité)</h2>
         </div>
 
         <div className="grid2">

@@ -153,13 +153,11 @@ export default function ChiffresPage() {
       <section className="ch-hero">
         <div className="ch-hero-in">
           <span className="ch-pill">
-            Tableau de bord analytique React • Données consolidées &amp; synchro iNaturalist
+            Tableau de bord communal • Données &amp; synchro iNaturalist
           </span>
-          <h1>La Vie Sauvage au Fil des Saisons — Chiffres clés</h1>
+          <h1>Chiffres clés &amp; saisons</h1>
           <p>
-            Analyse écologique de l&apos;inventaire communal de Saint-François-Lacroix : rythme des
-            découvertes, effort d&apos;observation horaire et mensuel, guildes écologiques et suivi
-            en direct via l&apos;API iNaturalist.
+            Évolution de l&apos;inventaire de Saint-François-Lacroix : rythme des découvertes, saisons et grands groupes.
           </p>
         </div>
       </section>

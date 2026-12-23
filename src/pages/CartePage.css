@@ -243,24 +243,6 @@
   flex-shrink: 0;
 }
 
-.carte-terrain-cta {
-  display: block;
-  margin-top: 12px;
-  padding: 9px 11px;
-  border-radius: 9px;
-  background: #f0fdf4;
-  border: 1px solid #bbf7d0;
-  color: #14532d;
-  font-size: 12px;
-  font-weight: 700;
-  text-decoration: none;
-  text-align: center;
-}
-
-.carte-terrain-cta:hover {
-  background: #dcfce7;
-}
-
 .carte-map-wrap {
   flex: 1;
   position: relative;

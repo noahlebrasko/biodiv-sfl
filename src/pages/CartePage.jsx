@@ -1,10 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import { Link, useNavigate, useSearchParams } from 'react-router-dom';
+import { useNavigate, useSearchParams } from 'react-router-dom';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import fichesData from '../data/fiches.json';
 import siteStats from '../data/site_stats.json';
-import { loadTerrainState, toggleCellExplored } from '../utils/terrainStorage';
 import './CartePage.css';
 
 const PALETTE = {
@@ -162,7 +161,6 @@ export default function CartePage() {
 
   const [mobileOpen, setMobileOpen] = useState(false);
   const [gpsStatus, setGpsStatus] = useState({ msg: '', err: false });
-  const [terrainVersion, setTerrainVersion] = useState(0);
 
   const ficheSlugBySci = useMemo(() => {
     const m = new Map();
@@ -216,13 +214,6 @@ export default function CartePage() {
     return () => {
       active = false;
     };
-  }, []);
-
-  // Sync terrain progress if changed in another tab/page
-  useEffect(() => {
-    const onUpdate = () => setTerrainVersion((v) => v + 1);
-    window.addEventListener('biodiv-terrain-updated', onUpdate);
-    return () => window.removeEventListener('biodiv-terrain-updated', onUpdate);
   }, []);
 
   // Initialize Leaflet map once
@@ -291,7 +282,7 @@ export default function CartePage() {
     };
   }, []);
 
-  // Build commune boundary + 250m grid layers when GeoJSON or terrain exploration state changes
+  // Build commune boundary + 250m grid layers
   useEffect(() => {
     const map = mapRef.current;
     if (!map || !communeGeo) return;
@@ -313,8 +304,6 @@ export default function CartePage() {
       (f) => f.properties?.feature_type === 'grid_250m'
     );
 
-    const terrainState = loadTerrainState();
-
     const communeLayer = L.geoJSON(
       { type: 'FeatureCollection', features: boundaryFeatures },
       {
@@ -333,16 +322,6 @@ export default function CartePage() {
       {
         style: (feat) => {
           const p = feat.properties || {};
-          const isTerrainDone = Boolean(terrainState.explored?.[p.cell_id]?.done);
-          if (isTerrainDone && p.zone_status === 'zone_blanche') {
-            return {
-              color: '#0284c7',
-              weight: 1.8,
-              fillColor: '#38bdf8',
-              fillOpacity: 0.28,
-              dashArray: '4,2',
-            };
-          }
           if (p.zone_status === 'zone_blanche') {
             return { color: '#dc2626', weight: 0.9, fillColor: '#ef4444', fillOpacity: 0.16 };
           }
@@ -364,15 +343,11 @@ export default function CartePage() {
             hotspot: 'Point chaud (>25 obs.)',
           };
           layer.bindPopup(() => {
-            const currentTerrain = loadTerrainState();
-            const isDone = Boolean(currentTerrain.explored?.[p.cell_id]?.done);
             const wrap = document.createElement('div');
             wrap.className = 'carte-popup-card';
             wrap.innerHTML = `
               <div class="carte-popup-title">Maille 250 m : ${esc(p.cell_id)}</div>
-              <div class="carte-popup-sci">${esc(labels[p.zone_status] || p.zone_status)}${
-                isDone ? ' • <b style="color:#0284c7">Explorée (terrain)</b>' : ''
-              }</div>
+              <div class="carte-popup-sci">${esc(labels[p.zone_status] || p.zone_status)}</div>
               <div class="carte-popup-meta">
                 <b>Observations :</b> ${p.obs_count}<br/>
                 <b>Espèces / groupes :</b> ${p.taxa_count}<br/>
@@ -382,17 +357,6 @@ export default function CartePage() {
                 <a class="carte-popup-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${p.centroid_lat},${p.centroid_lon}">Ouvrir dans Google Maps &rarr;</a>
               </div>
             `;
-            const btn = document.createElement('button');
-            btn.type = 'button';
-            btn.className = `carte-popup-btn${isDone ? ' is-done' : ''}`;
-            btn.textContent = isDone
-              ? '✓ Maille cochée explorée (retirer)'
-              : '☐ Marquer cette maille comme explorée';
-            btn.addEventListener('click', () => {
-              toggleCellExplored(p.cell_id);
-              layer.closePopup();
-            });
-            wrap.querySelector('.carte-popup-actions')?.appendChild(btn);
             return wrap;
           });
         },
@@ -409,10 +373,10 @@ export default function CartePage() {
       const targetLayer = gridLayerByIdRef.current.get(targetCell);
       map.fitBounds(targetLayer.getBounds(), { maxZoom: 16, padding: [40, 40] });
       targetLayer.openPopup();
-    } else if (terrainVersion === 0 && !initialQ) {
+    } else if (!initialQ) {
       map.fitBounds(communeLayer.getBounds(), { padding: [20, 20] });
     }
-  }, [communeGeo, terrainVersion, showCommune, showGrid, targetCell, initialQ]);
+  }, [communeGeo, showCommune, showGrid, targetCell, initialQ]);
 
   // Dropdown options computed from observations
   const groupCounts = useMemo(() => {
@@ -869,13 +833,6 @@ export default function CartePage() {
             <div className="carte-leg-item">
               <span
                 className="carte-swatch"
-                style={{ background: 'rgba(56,189,248,0.34)', borderColor: '#0284c7' }}
-              />
-              Zone blanche cochée explorée (local)
-            </div>
-            <div className="carte-leg-item">
-              <span
-                className="carte-swatch"
                 style={{ background: 'rgba(250,204,21,0.34)', borderColor: '#ca8a04' }}
               />
               Peu exploré (1–5 obs.) — {gridCounts.sous}
@@ -894,10 +851,6 @@ export default function CartePage() {
               />
               Secteur très riche (&gt;25 obs.) — {gridCounts.hot}
             </div>
-
-            <Link to="/terrain" className="carte-terrain-cta">
-              🥾 Ouvrir la checklist Mode Terrain (80 mailles) &rarr;
-            </Link>
           </div>
         </div>
       </aside>
