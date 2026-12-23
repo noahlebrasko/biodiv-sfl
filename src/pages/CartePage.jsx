@@ -245,12 +245,12 @@ export default function CartePage() {
     });
     const offlineBlank = L.layerGroup();
 
-    ignPlan.addTo(map);
+    ignOrtho.addTo(map);
     L.control
       .layers(
         {
-          'Plan IGN France (défaut)': ignPlan,
-          'Photo aérienne IGN (HD)': ignOrtho,
+          'Photo aérienne IGN (défaut)': ignOrtho,
+          'Plan IGN France': ignPlan,
           'Satellite (Esri)': sat,
           'Topo (Esri)': esriTopo,
           'Fond clair (Carto)': positron,

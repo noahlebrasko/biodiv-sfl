@@ -138,9 +138,9 @@ export default function HomePage() {
         <div className="hero-in">
           <div>
             <span className="hero-pill">Saint-François-Lacroix (57320) • Observatoire communal</span>
-            <h1>La nature vivante autour de notre village</h1>
+            <h1>À la découverte du vivant à Saint-François-Lacroix</h1>
             <p className="lead">
-              Plus de <b>{totalTaxa} espèces</b> ont déjà été recensées sur la commune. Carte interactive, fiches illustrées, quiz photo et gestes simples pour préserver la biodiversité au quotidien.
+              Des prairies aux lisières de forêt, déjà plus de <b>{totalTaxa} espèces</b> recensées autour du village. Explorez la carte interactive, découvrez nos fiches illustrées et apprenez à reconnaître la nature qui nous entoure.
             </p>
             <div className="cta-row">
               <Link className="cta-main" to="/carte">Explorer la carte →</Link>

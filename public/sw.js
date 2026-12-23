@@ -1,4 +1,4 @@
-const CACHE_NAME = 'biodiv-sfl-v2';
+const CACHE_NAME = 'biodiv-sfl-v3';
 
 const CORE_ASSETS = [
   './',
@@ -68,47 +68,5 @@ self.addEventListener('fetch', (event) => {
 
       return cached || networkFetch;
     })
-  );
-});
-
-self.addEventListener('message', (event) => {
-  const data = event.data;
-  if (!data || data.type !== 'PRECACHE_TERRAIN' || !Array.isArray(data.urls)) return;
-
-  const urls = data.urls;
-  const sender = event.source;
-
-  event.waitUntil(
-    (async () => {
-      const cache = await caches.open(CACHE_NAME);
-      let done = 0;
-      const total = urls.length;
-      const batchSize = 6;
-
-      for (let i = 0; i < total; i += batchSize) {
-        const slice = urls.slice(i, i + batchSize);
-        await Promise.all(
-          slice.map(async (u) => {
-            try {
-              const res = await fetch(u);
-              if (res && res.ok) {
-                await cache.put(u, res);
-              }
-            } catch {
-              // Ignore single asset failures
-            } finally {
-              done++;
-            }
-          })
-        );
-        if (sender) {
-          sender.postMessage({ type: 'PRECACHE_PROGRESS', done, total });
-        }
-      }
-
-      if (sender) {
-        sender.postMessage({ type: 'PRECACHE_DONE', done, total });
-      }
-    })()
   );
 });
