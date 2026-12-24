@@ -271,7 +271,122 @@
 .carte-popup-card {
   font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
   min-width: 220px;
-  max-width: 270px;
+  max-width: min(275px, 74vw);
+}
+
+.carte-stack-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  margin-bottom: 7px;
+  padding: 4px 6px;
+  background: #f1f5f9;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.carte-stack-nav button {
+  padding: 2px 8px;
+  border-radius: 5px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  color: #0f172a;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.carte-stack-nav button:hover {
+  background: #ecfdf5;
+  border-color: #15803d;
+}
+
+.carte-grp-legend {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.carte-grp-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  border-radius: 7px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 11.5px;
+  color: #334155;
+  text-align: left;
+}
+
+.carte-grp-item:hover {
+  background: #f1f5f9;
+}
+
+.carte-grp-item.is-active {
+  background: #ecfdf5;
+  border-color: #86efac;
+  color: #14532d;
+  font-weight: 700;
+}
+
+.carte-grp-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 1px solid #fff;
+  box-shadow: 0 0 0 1px rgba(15, 23, 42, 0.2);
+  flex-shrink: 0;
+}
+
+.carte-grp-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.carte-grp-cnt {
+  font-size: 10.5px;
+  color: #64748b;
+  font-weight: 700;
+}
+
+.carte-empty-ov {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 650;
+  width: min(440px, 90%);
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #cbd5e1;
+  border-left: 5px solid #d97706;
+  border-radius: 12px;
+  padding: 13px 16px;
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.16);
+  font-size: 12.5px;
+  color: #334155;
+}
+
+.carte-empty-ov strong {
+  display: block;
+  color: #0f172a;
+  font-size: 13.5px;
+  margin-bottom: 4px;
+}
+
+.carte-empty-ov p {
+  margin: 0 0 10px;
+  line-height: 1.45;
 }
 
 .carte-popup-card img {
@@ -406,6 +521,12 @@
   .carte-sidebar.is-open .carte-sb-body {
     display: block;
     max-height: 55vh;
+  }
+
+  .carte-ctrl-grp input,
+  .carte-ctrl-grp select {
+    font-size: 16px;
+    min-height: 40px;
   }
 
   .carte-map-wrap {

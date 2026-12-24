@@ -197,10 +197,15 @@ export default function CartePage() {
             lng: f.geometry.coordinates[0],
           }));
         setObsList(pts);
+        const existingIds = new Set(pts.map((p) => p.id));
         if (liveData && Array.isArray(liveData.recent_observations)) {
           setLiveObs(
             liveData.recent_observations.filter(
-              (o) => !o.coordinates_masked && typeof o.lat === 'number' && typeof o.lng === 'number'
+              (o) =>
+                !existingIds.has(o.id) &&
+                !o.coordinates_masked &&
+                typeof o.lat === 'number' &&
+                typeof o.lng === 'number'
             )
           );
         }
@@ -366,9 +371,6 @@ export default function CartePage() {
     layersRef.current.commune = communeLayer;
     layersRef.current.grid = gridLayer;
 
-    if (showCommune) communeLayer.addTo(map);
-    if (showGrid) gridLayer.addTo(map);
-
     if (targetCell && gridLayerByIdRef.current.has(targetCell)) {
       const targetLayer = gridLayerByIdRef.current.get(targetCell);
       map.fitBounds(targetLayer.getBounds(), { maxZoom: 16, padding: [40, 40] });
@@ -376,7 +378,24 @@ export default function CartePage() {
     } else if (!initialQ) {
       map.fitBounds(communeLayer.getBounds(), { padding: [20, 20] });
     }
-  }, [communeGeo, showCommune, showGrid, targetCell, initialQ]);
+  }, [communeGeo, targetCell, initialQ]);
+
+  // Toggle commune boundary and 250m grid visibility without resetting zoom
+  useEffect(() => {
+    const map = mapRef.current;
+    const communeLayer = layersRef.current.commune;
+    const gridLayer = layersRef.current.grid;
+    if (!map) return;
+
+    if (communeLayer) {
+      if (showCommune && !map.hasLayer(communeLayer)) communeLayer.addTo(map);
+      else if (!showCommune && map.hasLayer(communeLayer)) map.removeLayer(communeLayer);
+    }
+    if (gridLayer) {
+      if (showGrid && !map.hasLayer(gridLayer)) gridLayer.addTo(map);
+      else if (!showGrid && map.hasLayer(gridLayer)) map.removeLayer(gridLayer);
+    }
+  }, [communeGeo, showCommune, showGrid]);
 
   // Dropdown options computed from observations
   const groupCounts = useMemo(() => {
@@ -438,67 +457,116 @@ export default function CartePage() {
     }
 
     const heatPts = [];
+    const bySpot = new Map();
     for (const o of filteredObs) {
       heatPts.push([o.lat, o.lng]);
-      if (!showPoints) continue;
+      if (showPoints) {
+        const key = `${o.lat.toFixed(5)},${o.lng.toFixed(5)}`;
+        if (!bySpot.has(key)) bySpot.set(key, []);
+        bySpot.get(key).push(o);
+      }
+    }
 
-      const col = PALETTE[o.group_label] || '#475569';
-      const marker = L.circleMarker([o.lat, o.lng], {
-        radius: 5,
-        color: '#ffffff',
-        weight: 1,
-        fillColor: col,
-        fillOpacity: 0.88,
-      });
+    const buildObsHtml = (o) => {
+      const qBadge =
+        o.quality_grade === 'research'
+          ? '<span class="carte-popup-badge b-rg">Espèce confirmée</span>'
+          : o.quality_grade === 'needs_id'
+          ? '<span class="carte-popup-badge b-nid">En attente d\'ID</span>'
+          : '<span class="carte-popup-badge b-cas">Occasionnelle</span>';
+      const thumb = o.taxon_id
+        ? `<img src="assets/thumbs/${o.taxon_id}.jpg" alt="${esc(o.vernacular_fr || o.scientific_name)}" onerror="this.style.display='none'"/>`
+        : '';
+      const hasFr =
+        o.vernacular_fr &&
+        o.vernacular_fr.trim().toLowerCase() !== String(o.scientific_name || '').trim().toLowerCase();
+      const titleHtml = hasFr
+        ? `<div class="carte-popup-title">${esc(o.vernacular_fr)}</div><div class="carte-popup-sci"><i>${esc(o.scientific_name)}</i></div>`
+        : `<div class="carte-popup-title"><i>${esc(o.scientific_name)}</i></div>`;
+      return `
+        ${thumb}
+        ${titleHtml}
+        <div>${qBadge}</div>
+        <div class="carte-popup-meta">
+          <b>Groupe :</b> ${esc(o.group_label)}<br/>
+          <b>Date :</b> ${esc(o.observed_on)} ${esc(o.time_local || '')}<br/>
+          <b>Secteur :</b> ${esc(o.place_guess)}<br/>
+          ${o.eee_fr ? '<b>Alerte :</b> Espèce envahissante à surveiller<br/>' : ''}
+        </div>
+        <div class="carte-popup-actions">
+          <a class="carte-popup-link" target="_blank" rel="noopener noreferrer" href="${esc(o.url)}">Voir sur iNaturalist &rarr;</a>
+        </div>
+      `;
+    };
 
-      marker.bindPopup(() => {
-        const qBadge =
-          o.quality_grade === 'research'
-            ? '<span class="carte-popup-badge b-rg">Espèce confirmée</span>'
-            : o.quality_grade === 'needs_id'
-            ? '<span class="carte-popup-badge b-nid">En attente d\'ID</span>'
-            : '<span class="carte-popup-badge b-cas">Occasionnelle</span>';
-        const thumb = o.taxon_id
-          ? `<img src="assets/thumbs/${o.taxon_id}.jpg" alt="${esc(o.vernacular_fr || o.scientific_name)}" onerror="this.style.display='none'"/>`
-          : '';
-        const hasFr =
-          o.vernacular_fr &&
-          o.vernacular_fr.trim().toLowerCase() !== String(o.scientific_name || '').trim().toLowerCase();
-        const titleHtml = hasFr
-          ? `<div class="carte-popup-title">${esc(o.vernacular_fr)}</div><div class="carte-popup-sci"><i>${esc(o.scientific_name)}</i></div>`
-          : `<div class="carte-popup-title"><i>${esc(o.scientific_name)}</i></div>`;
-
-        const wrap = document.createElement('div');
-        wrap.className = 'carte-popup-card';
-        wrap.innerHTML = `
-          ${thumb}
-          ${titleHtml}
-          <div>${qBadge}</div>
-          <div class="carte-popup-meta">
-            <b>Groupe :</b> ${esc(o.group_label)}<br/>
-            <b>Date :</b> ${esc(o.observed_on)} ${esc(o.time_local || '')}<br/>
-            <b>Secteur :</b> ${esc(o.place_guess)}<br/>
-            ${o.eee_fr ? '<b>Alerte :</b> Espèce envahissante à surveiller<br/>' : ''}
-          </div>
-          <div class="carte-popup-actions">
-            <a class="carte-popup-link" target="_blank" rel="noopener noreferrer" href="${esc(o.url)}">Voir sur iNaturalist &rarr;</a>
-          </div>
-        `;
-
-        const slug = ficheSlugBySci.get(norm(o.scientific_name));
-        if (slug) {
-          const ficheBtn = document.createElement('button');
-          ficheBtn.type = 'button';
-          ficheBtn.className = 'carte-popup-btn';
-          ficheBtn.textContent = 'Ouvrir la fiche espèce';
-          ficheBtn.addEventListener('click', () => navigate(`/fiches/${slug}`));
-          wrap.querySelector('.carte-popup-actions')?.prepend(ficheBtn);
+    if (showPoints) {
+      for (const items of bySpot.values()) {
+        const first = items[0];
+        const col = PALETTE[first.group_label] || '#475569';
+        const isMulti = items.length > 1;
+        const marker = L.circleMarker([first.lat, first.lng], {
+          radius: isMulti ? 7 : 5,
+          color: isMulti ? '#0f172a' : '#ffffff',
+          weight: isMulti ? 2 : 1,
+          fillColor: col,
+          fillOpacity: 0.9,
+        });
+        if (isMulti) {
+          marker.bindTooltip(`${items.length} observations à ce point`, { direction: 'top', offset: [0, -6] });
         }
 
-        return wrap;
-      });
+        marker.bindPopup(() => {
+          const wrap = document.createElement('div');
+          wrap.className = 'carte-popup-card';
 
-      marker.addTo(pointsGroup);
+          const renderItem = (idx) => {
+            const o = items[idx];
+            wrap.innerHTML = '';
+            if (isMulti) {
+              const nav = document.createElement('div');
+              nav.className = 'carte-stack-nav';
+              const prevBtn = document.createElement('button');
+              prevBtn.type = 'button';
+              prevBtn.textContent = '←';
+              prevBtn.title = 'Observation précédente';
+              prevBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                renderItem((idx - 1 + items.length) % items.length);
+              });
+              const lbl = document.createElement('span');
+              lbl.textContent = `Observation ${idx + 1} / ${items.length} ici`;
+              const nextBtn = document.createElement('button');
+              nextBtn.type = 'button';
+              nextBtn.textContent = '→';
+              nextBtn.title = 'Observation suivante';
+              nextBtn.addEventListener('click', (e) => {
+                e.stopPropagation();
+                renderItem((idx + 1) % items.length);
+              });
+              nav.append(prevBtn, lbl, nextBtn);
+              wrap.appendChild(nav);
+            }
+
+            const body = document.createElement('div');
+            body.innerHTML = buildObsHtml(o);
+            const slug = ficheSlugBySci.get(norm(o.scientific_name));
+            if (slug) {
+              const ficheBtn = document.createElement('button');
+              ficheBtn.type = 'button';
+              ficheBtn.className = 'carte-popup-btn';
+              ficheBtn.textContent = 'Ouvrir la fiche espèce';
+              ficheBtn.addEventListener('click', () => navigate(`/fiches/${slug}`));
+              body.querySelector('.carte-popup-actions')?.prepend(ficheBtn);
+            }
+            wrap.appendChild(body);
+          };
+
+          renderItem(0);
+          return wrap;
+        });
+
+        marker.addTo(pointsGroup);
+      }
     }
 
     if (showHeat) {
@@ -807,7 +875,7 @@ export default function CartePage() {
                 checked={showLive}
                 onChange={(e) => setShowLive(e.target.checked)}
               />
-              Synchro iNaturalist Live ({liveObs.length} récentes)
+              Synchro iNaturalist Live ({liveObs.length > 0 ? `${liveObs.length} nouvelle(s)` : 'à jour'})
             </label>
             <label className="carte-chk">
               <input
@@ -858,11 +926,50 @@ export default function CartePage() {
               Secteur très riche (&gt;25 obs.) : {gridCounts.hot}
             </div>
           </div>
+
+          <div className="carte-legend">
+            <h3>Couleurs des groupes (clic = filtrer)</h3>
+            <div className="carte-grp-legend">
+              {groupCounts.map(([grp, cnt]) => {
+                const active = groupFilter === grp;
+                return (
+                  <button
+                    key={grp}
+                    type="button"
+                    className={`carte-grp-item${active ? ' is-active' : ''}`}
+                    onClick={() => setGroupFilter((cur) => (cur === grp ? 'ALL' : grp))}
+                  >
+                    <span
+                      className="carte-grp-dot"
+                      style={{ background: PALETTE[grp] || '#475569' }}
+                    />
+                    <span className="carte-grp-name">{grp.split(' (')[0]}</span>
+                    <span className="carte-grp-cnt">{cnt}</span>
+                  </button>
+                );
+              })}
+            </div>
+          </div>
         </div>
       </aside>
 
       <div className="carte-map-wrap">
         <div ref={mapContainerRef} className="carte-map-el" />
+        {!loading && !loadError && filteredObs.length === 0 && (
+          <div className="carte-empty-ov">
+            <div>
+              <strong>Aucune observation publique visible pour cette sélection</strong>
+              <p>
+                {searchQuery
+                  ? `« ${searchQuery} » correspond peut-être à une espèce protégée ou sensible dont les coordonnées GPS sont masquées sur la carte publique.`
+                  : 'Aucune observation ne correspond aux filtres sélectionnés.'}
+              </p>
+              <button type="button" className="carte-btn-gps" onClick={handleReset}>
+                Réafficher toutes les observations
+              </button>
+            </div>
+          </div>
+        )}
         {(loading || loadError) && (
           <div className="carte-loading">
             {loadError ? (

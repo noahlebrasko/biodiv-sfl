@@ -54,53 +54,61 @@ function cleanAttribution(at) {
     .trim();
 }
 
+const SUPER_TGRP = {
+  aves: 'vertebrate',
+  mammalia: 'vertebrate',
+  herpeto: 'vertebrate',
+  lepidoptera: 'insect',
+  coleoptera: 'insect',
+  hymenoptera: 'insect',
+  diptera: 'insect',
+  hemiptera: 'insect',
+  ortho_odon_mant: 'insect',
+  other_insects: 'insect',
+  arachnida: 'invertebrate',
+  myria_crust: 'invertebrate',
+  mollusca: 'invertebrate',
+  plantae: 'plantae',
+  fungi: 'fungi',
+  micro: 'fungi',
+};
+
 function pickDistractors(target, levelId, allItems) {
   const numLv = levelId === 'ALL' ? Number(target.level) || 3 : Number(levelId) || 5;
-  let candidates = [];
+  const tGrp = target.tgrp || target.cat;
+  const sGrp = SUPER_TGRP[tGrp] || tGrp;
+  const others = allItems.filter((x) => x.tid !== target.tid);
+  const sameTgrp = others.filter((x) => (x.tgrp || x.cat) === tGrp);
 
-  if (numLv === 1) {
-    // En Niveau 1 Débutant : mêmes niveaux faciles et familles différentes pour éviter les sosies !
-    const diffFamSameLv = allItems.filter(
-      (x) => x.tid !== target.tid && x.level === 1 && x.fam !== target.fam
-    );
-    const sameLv = allItems.filter((x) => x.tid !== target.tid && x.level === 1);
-    candidates = diffFamSameLv.length >= 3 ? diffFamSameLv : sameLv;
-  } else if (numLv === 2) {
-    const sameCatEasy = allItems.filter(
-      (x) => x.tid !== target.tid && x.level <= 2 && x.cat === target.cat && x.fam !== target.fam
-    );
-    const sameLvDiffFam = allItems.filter(
-      (x) => x.tid !== target.tid && x.level <= 2 && x.fam !== target.fam
-    );
-    candidates = sameCatEasy.length >= 3 ? sameCatEasy : sameLvDiffFam;
-  } else if (numLv >= 4) {
-    // Aux niveaux Difficile / Expert : privilégier la même famille ou même groupe
-    const sameFam = allItems.filter((x) => x.tid !== target.tid && x.fam && x.fam === target.fam);
-    const sameCat = allItems.filter(
-      (x) => x.tid !== target.tid && x.cat === target.cat && x.level >= 3
-    );
-    const pool = [...sameFam, ...sameCat.filter((c) => !sameFam.some((f) => f.tid === c.tid))];
-    candidates = pool.length >= 3 ? pool : allItems.filter((x) => x.tid !== target.tid && x.cat === target.cat);
+  const buckets = [];
+  if (numLv <= 2) {
+    buckets.push(sameTgrp.filter((x) => x.level <= 2 && x.fam !== target.fam));
+    buckets.push(sameTgrp.filter((x) => x.level <= 2));
+    buckets.push(sameTgrp.filter((x) => x.fam !== target.fam));
+    buckets.push(sameTgrp);
+  } else if (numLv === 3) {
+    buckets.push(sameTgrp.filter((x) => x.level >= 2 && x.level <= 4 && x.fam !== target.fam));
+    buckets.push(sameTgrp.filter((x) => x.level >= 2 && x.level <= 4));
+    buckets.push(sameTgrp);
   } else {
-    candidates = allItems.filter(
-      (x) => x.tid !== target.tid && x.cat === target.cat && x.level >= 2 && x.level <= 3
-    );
-    if (candidates.length < 3) {
-      candidates = allItems.filter((x) => x.tid !== target.tid && x.cat === target.cat);
-    }
+    buckets.push(sameTgrp.filter((x) => target.fam && x.fam === target.fam));
+    buckets.push(sameTgrp.filter((x) => x.level >= 3));
+    buckets.push(sameTgrp);
   }
 
-  if (candidates.length < 3) {
-    candidates = allItems.filter((x) => x.tid !== target.tid);
-  }
+  buckets.push(others.filter((x) => (SUPER_TGRP[x.tgrp || x.cat] || x.cat) === sGrp));
+  buckets.push(others.filter((x) => x.cat === target.cat));
+  buckets.push(others);
 
   const unique = [];
   const seen = new Set();
-  for (const c of shuffle(candidates)) {
-    if (!seen.has(c.tid) && c.tid !== target.tid) {
-      seen.add(c.tid);
-      unique.push(c);
-      if (unique.length === 3) break;
+  for (const bucket of buckets) {
+    for (const c of shuffle(bucket)) {
+      if (!seen.has(c.tid)) {
+        seen.add(c.tid);
+        unique.push(c);
+        if (unique.length === 3) return unique;
+      }
     }
   }
   return unique;
