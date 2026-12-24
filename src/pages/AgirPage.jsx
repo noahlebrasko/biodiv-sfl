@@ -85,7 +85,6 @@ export default function AgirPage() {
                 <img
                   src={a.img}
                   alt={a.title}
-                  className={a.id === 'mangeoire-abreuvoir-eau' ? 'is-contain' : ''}
                   loading="lazy"
                 />
                 <span className="agir-num">Action {a.num}</span>
@@ -126,7 +125,6 @@ export default function AgirPage() {
               <img
                 src={openAction.img}
                 alt={openAction.title}
-                className={openAction.id === 'mangeoire-abreuvoir-eau' ? 'is-contain' : ''}
               />
               {openAction.credit && <span className="agir-cred">{openAction.credit}</span>}
               <button

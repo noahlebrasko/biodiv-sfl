@@ -45,9 +45,8 @@ const TECHNIQUES = [
   {
     id: 'parapluie',
     img: 'assets/techniques/parapluie_japonais.jpg',
-    pos: 'center center',
-    contain: true,
-    cred: 'US Forest Service (Domaine public)',
+    pos: 'center 25%',
+    cred: 'Fritz Geller-Grimm, CC BY-SA 3.0',
     situations: ['BALADE', 'JARDIN', 'FAMILLE'],
     badge: 'Feuillages & branches',
     title: 'Le « parapluie japonais » (secouer une branche)',
