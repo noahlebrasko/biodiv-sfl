@@ -178,6 +178,7 @@
   height: 54px;
   border-radius: 8px;
   object-fit: cover;
+  object-position: center 22%;
   flex-shrink: 0;
   background: #e2e8f0;
 }
@@ -427,6 +428,7 @@
   height: 60px;
   border-radius: 8px;
   object-fit: cover;
+  object-position: center 22%;
   flex-shrink: 0;
   background: #f1f5f9;
 }

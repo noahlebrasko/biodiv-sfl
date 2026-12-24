@@ -82,7 +82,12 @@ export default function AgirPage() {
               }}
             >
               <div className="agir-photo">
-                <img src={a.img} alt={a.title} loading="lazy" />
+                <img
+                  src={a.img}
+                  alt={a.title}
+                  className={a.id === 'mangeoire-abreuvoir-eau' ? 'is-contain' : ''}
+                  loading="lazy"
+                />
                 <span className="agir-num">Action {a.num}</span>
                 {a.credit && <span className="agir-cred">{a.credit}</span>}
               </div>
@@ -118,7 +123,11 @@ export default function AgirPage() {
         >
           <div className="agir-modal" onClick={(e) => e.stopPropagation()}>
             <div className="agir-modal-hero">
-              <img src={openAction.img} alt={openAction.title} />
+              <img
+                src={openAction.img}
+                alt={openAction.title}
+                className={openAction.id === 'mangeoire-abreuvoir-eau' ? 'is-contain' : ''}
+              />
               {openAction.credit && <span className="agir-cred">{openAction.credit}</span>}
               <button
                 type="button"

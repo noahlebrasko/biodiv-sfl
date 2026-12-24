@@ -74,7 +74,7 @@
 .agir-photo {
   position: relative;
   height: 200px;
-  background: #e2e8f0;
+  background: #0f172a;
   overflow: hidden;
   border-bottom: 1px solid #e2e8f0;
 }
@@ -83,7 +83,14 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 25%;
   display: block;
+}
+
+.agir-photo img.is-contain,
+.agir-modal-hero img.is-contain {
+  object-fit: contain;
+  object-position: center center;
 }
 
 .agir-num {
@@ -216,6 +223,7 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center 25%;
   display: block;
 }
 

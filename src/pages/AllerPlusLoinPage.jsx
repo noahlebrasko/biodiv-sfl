@@ -45,7 +45,8 @@ const TECHNIQUES = [
   {
     id: 'parapluie',
     img: 'assets/techniques/parapluie_japonais.jpg',
-    pos: 'center 38%',
+    pos: 'center center',
+    contain: true,
     cred: 'US Forest Service (Domaine public)',
     situations: ['BALADE', 'JARDIN', 'FAMILLE'],
     badge: 'Feuillages & branches',
@@ -238,7 +239,15 @@ export default function AllerPlusLoinPage() {
           {visibleTechniques.map((t) => (
             <article className="tech-card" key={t.id}>
               <div className="tech-photo">
-                <img src={t.img} alt={t.title} style={{ objectPosition: t.pos }} loading="lazy" />
+                <img
+                  src={t.img}
+                  alt={t.title}
+                  style={{
+                    objectPosition: t.pos,
+                    objectFit: t.contain ? 'contain' : 'cover',
+                  }}
+                  loading="lazy"
+                />
                 {t.cred && <span className="tech-cred">{t.cred}</span>}
               </div>
               <div className="tech-body">
