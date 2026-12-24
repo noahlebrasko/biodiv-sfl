@@ -122,11 +122,24 @@ function createHeatCanvasLayer(points) {
   return layer;
 }
 
+const ICONIC_TO_GROUP = {
+  Aves: 'Oiseaux (Aves)',
+  Mammalia: 'Mammifères (Mammalia)',
+  Amphibia: 'Amphibiens (Amphibia)',
+  Reptilia: 'Reptiles (Reptilia)',
+  Actinopterygii: 'Poissons (Actinopterygii)',
+  Arachnida: 'Arachnides (Arachnida)',
+  Mollusca: 'Mollusques (Mollusca)',
+  Plantae: 'Plantes vasculaires & Bryophytes (Plantae)',
+  Fungi: 'Champignons & Lichens (Fungi)',
+  Insecta: 'Insectes — Trichoptères & Autres Ordres',
+  Animalia: 'Crustacés, Myriapodes & Autres Invertébrés',
+};
+
 export default function CartePage() {
   const navigate = useNavigate();
   const [searchParams] = useSearchParams();
   const initialQ = searchParams.get('q') || '';
-  const targetCell = searchParams.get('cell') || '';
 
   const mapContainerRef = useRef(null);
   const mapRef = useRef(null);
@@ -134,17 +147,14 @@ export default function CartePage() {
     commune: null,
     grid: null,
     points: null,
-    live: null,
     heat: null,
     gps: null,
   });
-  const gridLayerByIdRef = useRef(new Map());
 
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
   const [communeGeo, setCommuneGeo] = useState(null);
   const [obsList, setObsList] = useState([]);
-  const [liveObs, setLiveObs] = useState([]);
 
   const [searchQuery, setSearchQuery] = useState(initialQ);
   const [groupFilter, setGroupFilter] = useState('ALL');
@@ -157,7 +167,6 @@ export default function CartePage() {
   const [showPoints, setShowPoints] = useState(true);
   const [showGrid, setShowGrid] = useState(true);
   const [showHeat, setShowHeat] = useState(false);
-  const [showLive, setShowLive] = useState(true);
 
   const [mobileOpen, setMobileOpen] = useState(false);
   const [gpsStatus, setGpsStatus] = useState({ msg: '', err: false });
@@ -196,19 +205,39 @@ export default function CartePage() {
             lat: f.geometry.coordinates[1],
             lng: f.geometry.coordinates[0],
           }));
-        setObsList(pts);
         const existingIds = new Set(pts.map((p) => p.id));
         if (liveData && Array.isArray(liveData.recent_observations)) {
-          setLiveObs(
-            liveData.recent_observations.filter(
-              (o) =>
-                !existingIds.has(o.id) &&
-                !o.coordinates_masked &&
-                typeof o.lat === 'number' &&
-                typeof o.lng === 'number'
-            )
-          );
+          for (const o of liveData.recent_observations) {
+            if (
+              !existingIds.has(o.id) &&
+              !o.coordinates_masked &&
+              typeof o.lat === 'number' &&
+              typeof o.lng === 'number'
+            ) {
+              const dt = String(o.observed_on || '');
+              const yr = dt ? Number(dt.slice(0, 4)) : null;
+              const mo = dt && dt.length >= 7 ? Number(dt.slice(5, 7)) : null;
+              pts.push({
+                id: o.id,
+                observed_on: o.observed_on,
+                year: Number.isFinite(yr) ? yr : null,
+                month: Number.isFinite(mo) ? mo : null,
+                time_local: '',
+                taxon_id: o.taxon_id,
+                scientific_name: o.sci,
+                vernacular_fr: o.fr,
+                group_label: ICONIC_TO_GROUP[o.iconic_taxon] || 'Bactéries, Virus & Indéterminés',
+                quality_grade: o.quality_grade,
+                place_guess: 'Saint-François-Lacroix, Grand Est, FR',
+                url: o.url,
+                photo: o.photo,
+                lat: o.lat,
+                lng: o.lng,
+              });
+            }
+          }
         }
+        setObsList(pts);
         setLoading(false);
       })
       .catch((err) => {
@@ -267,7 +296,6 @@ export default function CartePage() {
       .addTo(map);
 
     layersRef.current.points = L.layerGroup().addTo(map);
-    layersRef.current.live = L.layerGroup().addTo(map);
     layersRef.current.gps = L.layerGroup().addTo(map);
 
     const t1 = window.setTimeout(() => map.invalidateSize(), 150);
@@ -300,7 +328,6 @@ export default function CartePage() {
       map.removeLayer(layersRef.current.grid);
       layersRef.current.grid = null;
     }
-    gridLayerByIdRef.current.clear();
 
     const boundaryFeatures = communeGeo.features.filter(
       (f) => f.properties?.feature_type === 'commune_boundary'
@@ -312,6 +339,7 @@ export default function CartePage() {
     const communeLayer = L.geoJSON(
       { type: 'FeatureCollection', features: boundaryFeatures },
       {
+        interactive: false,
         style: {
           color: '#14532d',
           weight: 3,
@@ -325,6 +353,7 @@ export default function CartePage() {
     const gridLayer = L.geoJSON(
       { type: 'FeatureCollection', features: gridFeatures },
       {
+        interactive: false,
         style: (feat) => {
           const p = feat.properties || {};
           if (p.zone_status === 'zone_blanche') {
@@ -338,47 +367,16 @@ export default function CartePage() {
           }
           return { color: '#14532d', weight: 1.5, fillColor: '#15803d', fillOpacity: 0.42 };
         },
-        onEachFeature: (feat, layer) => {
-          const p = feat.properties || {};
-          gridLayerByIdRef.current.set(p.cell_id, layer);
-          const labels = {
-            zone_blanche: 'Zone blanche (0 obs.)',
-            sous_prospectee: 'Sous-prospectée (1–5 obs.)',
-            prospectee: 'Prospectée (6–25 obs.)',
-            hotspot: 'Point chaud (>25 obs.)',
-          };
-          layer.bindPopup(() => {
-            const wrap = document.createElement('div');
-            wrap.className = 'carte-popup-card';
-            wrap.innerHTML = `
-              <div class="carte-popup-title">Maille 250 m : ${esc(p.cell_id)}</div>
-              <div class="carte-popup-sci">${esc(labels[p.zone_status] || p.zone_status)}</div>
-              <div class="carte-popup-meta">
-                <b>Observations :</b> ${p.obs_count}<br/>
-                <b>Espèces / groupes :</b> ${p.taxa_count}<br/>
-                <b>Confirmées :</b> ${p.rg_count}
-              </div>
-              <div class="carte-popup-actions">
-                <a class="carte-popup-link" target="_blank" rel="noopener noreferrer" href="https://www.google.com/maps/search/?api=1&query=${p.centroid_lat},${p.centroid_lon}">Ouvrir dans Google Maps &rarr;</a>
-              </div>
-            `;
-            return wrap;
-          });
-        },
       }
     );
 
     layersRef.current.commune = communeLayer;
     layersRef.current.grid = gridLayer;
 
-    if (targetCell && gridLayerByIdRef.current.has(targetCell)) {
-      const targetLayer = gridLayerByIdRef.current.get(targetCell);
-      map.fitBounds(targetLayer.getBounds(), { maxZoom: 16, padding: [40, 40] });
-      targetLayer.openPopup();
-    } else if (!initialQ) {
+    if (!initialQ) {
       map.fitBounds(communeLayer.getBounds(), { padding: [20, 20] });
     }
-  }, [communeGeo, targetCell, initialQ]);
+  }, [communeGeo, initialQ]);
 
   // Toggle commune boundary and 250m grid visibility without resetting zoom
   useEffect(() => {
@@ -474,8 +472,9 @@ export default function CartePage() {
           : o.quality_grade === 'needs_id'
           ? '<span class="carte-popup-badge b-nid">En attente d\'ID</span>'
           : '<span class="carte-popup-badge b-cas">Occasionnelle</span>';
-      const thumb = o.taxon_id
-        ? `<img src="assets/thumbs/${o.taxon_id}.jpg" alt="${esc(o.vernacular_fr || o.scientific_name)}" onerror="this.style.display='none'"/>`
+      const thumbSrc = o.photo || (o.taxon_id ? `assets/thumbs/${o.taxon_id}.jpg` : '');
+      const thumb = thumbSrc
+        ? `<img src="${esc(thumbSrc)}" alt="${esc(o.vernacular_fr || o.scientific_name)}" onerror="this.style.display='none'"/>`
         : '';
       const hasFr =
         o.vernacular_fr &&
@@ -581,53 +580,6 @@ export default function CartePage() {
     }
   }, [filteredObs, showPoints, showHeat, ficheSlugBySci, navigate]);
 
-  // Render live iNaturalist recent observations
-  useEffect(() => {
-    const map = mapRef.current;
-    const liveGroup = layersRef.current.live;
-    if (!map || !liveGroup) return;
-
-    liveGroup.clearLayers();
-    if (!showLive) {
-      if (map.hasLayer(liveGroup)) map.removeLayer(liveGroup);
-      return;
-    }
-    if (!map.hasLayer(liveGroup)) liveGroup.addTo(map);
-
-    for (const o of liveObs) {
-      const marker = L.circleMarker([o.lat, o.lng], {
-        radius: 6,
-        color: '#1d4ed8',
-        weight: 2,
-        fillColor: '#60a5fa',
-        fillOpacity: 0.9,
-      });
-      marker.bindPopup(() => {
-        const wrap = document.createElement('div');
-        wrap.className = 'carte-popup-card';
-        const img = o.photo ? `<img src="${esc(o.photo)}" alt="${esc(o.fr || o.sci)}" onerror="this.style.display='none'"/>` : '';
-        const hasFr =
-          o.fr &&
-          o.fr.trim().toLowerCase() !== String(o.sci || '').trim().toLowerCase();
-        wrap.innerHTML = `
-          ${img}
-          <div class="carte-popup-title">${esc(hasFr ? o.fr : o.sci)}</div>
-          ${hasFr ? `<div class="carte-popup-sci"><i>${esc(o.sci)}</i></div>` : ''}
-          <div><span class="carte-popup-badge b-live">Synchro iNaturalist Live</span></div>
-          <div class="carte-popup-meta">
-            <b>Date :</b> ${esc(o.observed_on)}<br/>
-            <b>Statut :</b> ${o.quality_grade === 'research' ? 'Confirmée' : 'En attente d\'ID'}
-          </div>
-          <div class="carte-popup-actions">
-            <a class="carte-popup-link" target="_blank" rel="noopener noreferrer" href="${esc(o.url)}">Voir sur iNaturalist &rarr;</a>
-          </div>
-        `;
-        return wrap;
-      });
-      marker.addTo(liveGroup);
-    }
-  }, [liveObs, showLive]);
-
   // If ?q= was passed in URL, zoom to matching observations once loaded
   useEffect(() => {
     const map = mapRef.current;
@@ -669,7 +621,7 @@ export default function CartePage() {
             fillColor: '#2563eb',
             fillOpacity: 1,
           })
-            .bindPopup('<b>Vous êtes ici</b><br/>Idéal pour vérifier votre maille 250 m !')
+            .bindPopup('<b>Vous êtes ici</b>')
             .addTo(gpsGroup)
             .openPopup();
           map.setView([latitude, longitude], 16);
@@ -872,14 +824,6 @@ export default function CartePage() {
             <label className="carte-chk">
               <input
                 type="checkbox"
-                checked={showLive}
-                onChange={(e) => setShowLive(e.target.checked)}
-              />
-              Synchro iNaturalist Live ({liveObs.length > 0 ? `${liveObs.length} nouvelle(s)` : 'à jour'})
-            </label>
-            <label className="carte-chk">
-              <input
-                type="checkbox"
                 checked={showHeat}
                 onChange={(e) => setShowHeat(e.target.checked)}
               />
@@ -891,7 +835,7 @@ export default function CartePage() {
                 checked={showGrid}
                 onChange={(e) => setShowGrid(e.target.checked)}
               />
-              Carrés de balade 250 m (clic = détail)
+              Grille de prospection 250 m
             </label>
           </div>
 
