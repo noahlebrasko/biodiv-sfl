@@ -60,10 +60,10 @@ export default function FicheDetailPage() {
           </Link>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '8px' }}>
             <button type="button" className="btn-rand-sp" onClick={handleRandomFiche}>
-              🎲 Fiche aléatoire
+              Fiche aléatoire
             </button>
             <button type="button" className="btn-prt" onClick={() => window.print()}>
-              🖨️ Imprimer / PDF
+              Imprimer / PDF
             </button>
           </div>
         </div>
@@ -126,7 +126,7 @@ export default function FicheDetailPage() {
             </ul>
             {fiche.confusion && (
               <div className="conf-box">
-                <b>⚠️ Confusions possibles :</b> {fiche.confusion}
+                <b>Confusions possibles :</b> {fiche.confusion}
               </div>
             )}
           </article>
@@ -148,7 +148,7 @@ export default function FicheDetailPage() {
 
         {fiche.care && (
           <section className="care-band">
-            <h3>🌿 Comment préserver cette espèce à Saint-François-Lacroix ?</h3>
+            <h3>Préservation à Saint-François-Lacroix</h3>
             <p>{fiche.care}</p>
           </section>
         )}

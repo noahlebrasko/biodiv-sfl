@@ -40,17 +40,17 @@ export default function AgirPage() {
     <>
       <section className="page-hero">
         <div className="page-hero-in">
-          <span className="hero-pill">12 gestes concrets</span>
-          <h1>Actions en faveur de la biodiversité au jardin</h1>
+          <span className="hero-pill">12 fiches pratiques</span>
+          <h1>Aménagements en faveur de la biodiversité au jardin</h1>
           <p className="lead">
-            12 aménagements simples pour offrir gîte et refuge aux oiseaux, insectes et hérissons autour du village.
+            Douze actions concrètes pour diversifier les abris et ressources alimentaires pour la faune sauvage autour du village.
           </p>
         </div>
       </section>
 
       <main className="agir-wrap">
         <div className="agir-intro-band">
-          <b>La règle des 3 piliers :</b> le <b>gîte</b> (abris, bois mort, murets), le <b>couvert</b> (eau, fleurs locales) et la <b>continuité</b> (haies, herbes hautes). Cliquez sur une carte pour voir le guide complet.
+          <b>Trois leviers complémentaires :</b> le <b>gîte</b> (abris, bois mort, murets), les <b>ressources</b> (eau, flore locale) et la <b>continuité écologique</b> (haies, herbes hautes). Sélectionnez une fiche pour accéder au guide détaillé.
         </div>
 
         <div className="agir-filters" role="group" aria-label="Filtrer les actions">
@@ -143,12 +143,12 @@ export default function AgirPage() {
               </p>
 
               <div className="agir-blk eco">
-                <h4>🔬 Comment ça marche ? (Rôle écologique)</h4>
+                <h4>Intérêt écologique</h4>
                 <p>{openAction.howItWorks}</p>
               </div>
 
               <div className="agir-blk">
-                <h4>🛠️ Comment mettre en place cette action ?</h4>
+                <h4>Mise en place pratique</h4>
                 <ul>
                   {(openAction.steps || []).map((st, idx) => (
                     <li key={idx}>{st}</li>
@@ -158,13 +158,13 @@ export default function AgirPage() {
 
               {openAction.pitfalls && (
                 <div className="agir-blk warn">
-                  <h4>⚠️ Les erreurs à éviter</h4>
+                  <h4>Points de vigilance</h4>
                   <p>{openAction.pitfalls}</p>
                 </div>
               )}
 
               <div className="agir-blk">
-                <h4>🦉 Espèces accueillies à Saint-François-Lacroix</h4>
+                <h4>Espèces favorisées à Saint-François-Lacroix</h4>
                 <div className="agir-links-row">
                   {(openAction.species || []).map((sp) =>
                     sp.slug ? (

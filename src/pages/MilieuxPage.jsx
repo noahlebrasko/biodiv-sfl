@@ -88,7 +88,7 @@ export default function MilieuxPage() {
                     <span className="hab-cat-tag">{h.cat}</span>
                     <span className="hab-cnt-tag">{h.species.length} espèces clés ({h.obs_cnt} observées à SFL)</span>
                   </div>
-                  <h3 style={{ marginTop: '6px' }}>{h.icon} {h.name}</h3>
+                  <h3 style={{ marginTop: '6px' }}>{h.name}</h3>
                   <p style={{ marginTop: '4px' }}>{h.teaser}</p>
                 </div>
                 <span className="hab-open-link">Ouvrir la fiche du milieu &rarr;</span>
@@ -114,7 +114,7 @@ export default function MilieuxPage() {
               <span className="hab-cnt-tag">{openHab.tag}</span>
             </div>
             <h2 style={{ margin: '0 0 6px', fontSize: '24px', color: '#14532d' }}>
-              {openHab.icon} {openHab.name}
+              {openHab.name}
             </h2>
             <p style={{ margin: '0 0 14px', fontSize: '14px', color: '#475569' }}>{openHab.teaser}</p>
 

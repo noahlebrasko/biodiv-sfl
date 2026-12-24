@@ -8,17 +8,17 @@ const LEVELS = [
   {
     id: '1',
     title: '1. Débutant',
-    desc: 'Stars familières du village (zéro piège)',
+    desc: 'Espèces communes du village',
   },
   {
     id: '2',
     title: '2. Facile',
-    desc: 'Faune & flore bien typées des jardins',
+    desc: 'Faune et flore caractéristiques des jardins',
   },
   {
     id: '3',
     title: '3. Intermédiaire',
-    desc: 'Espèces courantes des haies & prairies',
+    desc: 'Espèces fréquentes des haies et prairies',
   },
   {
     id: '4',
@@ -28,7 +28,7 @@ const LEVELS = [
   {
     id: '5',
     title: '5. Expert',
-    desc: 'Raretés, lichens & micro-faune',
+    desc: 'Espèces rares, lichens et microfaune',
   },
   {
     id: 'ALL',
@@ -273,12 +273,12 @@ export default function QuizPage() {
 
   const medal =
     defiOk >= 9
-      ? '🏆 Gardien de la Biodiversité'
+      ? 'Maîtrise naturaliste'
       : defiOk >= 7
-      ? '🌿 Naturaliste de Saint-François'
+      ? 'Bon niveau naturaliste'
       : defiOk >= 5
-      ? '🥾 Promeneur Attentif'
-      : '🔍 Explorateur Curieux';
+      ? 'Promeneur attentif'
+      : 'Premiers repères';
 
   return (
     <>
@@ -287,8 +287,7 @@ export default function QuizPage() {
           <div>
             <h1>Quiz Biodiversité de Saint-François-Lacroix</h1>
             <p>
-              Progressez à votre rythme sur <b>5 niveaux gradués</b> — des animaux et plantes les
-              plus familiers du village jusqu&apos;aux trésors naturalistes confirmés ({quizItems.length.toLocaleString('fr-FR')} espèces).
+              Testez votre reconnaissance des espèces observées sur la commune, réparties en <b>5 niveaux de difficulté</b> ({quizItems.length.toLocaleString('fr-FR')} espèces confirmées).
             </p>
           </div>
           <div className="quiz-mode-tabs">
@@ -371,7 +370,7 @@ export default function QuizPage() {
                 setCatFilter('ALL');
               }}
             >
-              ⭐ Trésors protégés ({levelCounts.PAT})
+              Espèces protégées ({levelCounts.PAT})
             </button>
           </div>
 
@@ -397,10 +396,9 @@ export default function QuizPage() {
         <div className="quiz-card">
           {defiDone ? (
             <div className="q-summary-box">
-              <div style={{ fontSize: '42px', marginBottom: '4px' }}>{medal.split(' ')[0]}</div>
               <h2 style={{ margin: '4px 0', color: '#14532d' }}>{medal}</h2>
               <p style={{ fontSize: '15px', color: '#334155' }}>
-                Votre score sur ce palier : <b>{defiOk} / {defiTarget}</b> espèces reconnues !
+                Résultat sur ce palier : <b>{defiOk} / {defiTarget}</b> espèces reconnues.
               </p>
               <div
                 style={{
@@ -440,7 +438,7 @@ export default function QuizPage() {
                       }}
                     />
                     <div className="rn">
-                      {e.ok ? '✅' : '❌'} {e.item.fr}
+                      {e.ok ? '✓' : '✗'} {e.item.fr}
                     </div>
                     <div className="rs">{e.item.s}</div>
                   </div>
@@ -502,7 +500,7 @@ export default function QuizPage() {
                       className="q-hint-btn"
                       onClick={() => setShowHint((h) => !h)}
                     >
-                      💡 {showHint ? 'Masquer l’indice' : 'Besoin d’un indice ?'}
+                      {showHint ? 'Masquer l’indice' : 'Afficher un indice'}
                     </button>
                   )}
                 </div>
@@ -546,7 +544,7 @@ export default function QuizPage() {
                           <>
                             {linkedSlug ? (
                               <Link className="q-btn-sec" to={`/fiches/${linkedSlug}`}>
-                                📖 Lire sa Fiche Espèce &rarr;
+                                Lire la fiche espèce &rarr;
                               </Link>
                             ) : (
                               <a
@@ -620,13 +618,13 @@ export default function QuizPage() {
                             if (next) markMastered(current.tid);
                           }}
                         >
-                          {flashOpen ? 'Masquer la réponse' : "Voir le nom & l'histoire"}
+                          {flashOpen ? 'Masquer la réponse' : 'Afficher la réponse'}
                         </button>
                         {flashOpen && (
                           <>
                             {linkedSlug ? (
                               <Link className="q-btn-sec" to={`/fiches/${linkedSlug}`}>
-                                📖 Lire sa Fiche Espèce &rarr;
+                                Lire la fiche espèce &rarr;
                               </Link>
                             ) : (
                               <a
@@ -665,7 +663,7 @@ export default function QuizPage() {
                             : ''}
                         </div>
                         <div style={{ fontSize: '13.5px', color: '#334155' }}>
-                          <b>Où la voir chez nous :</b> {current.hab}
+                          <b>Milieu :</b> {current.hab}
                           <br />
                           {current.stat && (
                             <>
@@ -699,7 +697,7 @@ export default function QuizPage() {
             onClick={(e) => e.stopPropagation()}
           >
             <div className="quiz-album-head">
-              <b>Mon Carnet des Espèces Apprises — Saint-François-Lacroix</b>
+              <b>Carnet des espèces apprises : Saint-François-Lacroix</b>
               <button type="button" className="q-btn-sec" onClick={() => setAlbumOpen(false)}>
                 Fermer
               </button>

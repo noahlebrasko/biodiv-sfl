@@ -490,7 +490,7 @@ export default function CartePage() {
           const ficheBtn = document.createElement('button');
           ficheBtn.type = 'button';
           ficheBtn.className = 'carte-popup-btn';
-          ficheBtn.textContent = '📖 Ouvrir la Fiche Espèce';
+          ficheBtn.textContent = 'Ouvrir la fiche espèce';
           ficheBtn.addEventListener('click', () => navigate(`/fiches/${slug}`));
           wrap.querySelector('.carte-popup-actions')?.prepend(ficheBtn);
         }
@@ -773,7 +773,7 @@ export default function CartePage() {
               Tout réafficher
             </button>
             <button type="button" className="carte-btn-gps" onClick={handleLocateMe}>
-              📍 Ma position GPS
+              Ma position GPS
             </button>
           </div>
 
@@ -834,28 +834,28 @@ export default function CartePage() {
                 className="carte-swatch"
                 style={{ background: 'rgba(239,68,68,0.28)', borderColor: '#dc2626' }}
               />
-              Zone blanche (0 obs.) — {gridCounts.blanche}
+              Zone blanche (0 obs.) : {gridCounts.blanche}
             </div>
             <div className="carte-leg-item">
               <span
                 className="carte-swatch"
                 style={{ background: 'rgba(250,204,21,0.34)', borderColor: '#ca8a04' }}
               />
-              Peu exploré (1–5 obs.) — {gridCounts.sous}
+              Peu exploré (1–5 obs.) : {gridCounts.sous}
             </div>
             <div className="carte-leg-item">
               <span
                 className="carte-swatch"
                 style={{ background: 'rgba(74,222,128,0.34)', borderColor: '#16a34a' }}
               />
-              Bien exploré (6–25 obs.) — {gridCounts.prosp}
+              Bien exploré (6–25 obs.) : {gridCounts.prosp}
             </div>
             <div className="carte-leg-item">
               <span
                 className="carte-swatch"
                 style={{ background: 'rgba(21,128,61,0.50)', borderColor: '#14532d' }}
               />
-              Secteur très riche (&gt;25 obs.) — {gridCounts.hot}
+              Secteur très riche (&gt;25 obs.) : {gridCounts.hot}
             </div>
           </div>
         </div>

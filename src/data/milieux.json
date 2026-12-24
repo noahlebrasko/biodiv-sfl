@@ -7,8 +7,8 @@
     "tag": "Milieu herbacé équilibré",
     "teaser": "Prairies fleuries ni trop sèches ni trop humides, fauchées pour le foin ou pâturées de façon extensive.",
     "def": "Les prairies mésophiles se développent sur des sols ni gorgés d'eau ni trop secs, bien pourvus en éléments nutritifs. Autour de Saint-François-Lacroix, elles s'étendent entre le village, les vergers et les lisières bocagères. Entretenues par une fauche pour le foin ou un pâturage léger, elles forment un tapis végétal dense et stratifié où cohabitent graminées souples (Dactyle aggloméré, Vulpin des prés, Fétuque) et nombreuses plantes à fleurs (Marguerite commune, Plantain lancéolé, Lotier corniculé, Oseille des prés).",
-    "enjeu": "Sur le plateau lorrain comme partout en France, les prairies naturelles permanentes régressent rapidement face au retournement pour la mise en culture, à l'apport excessif d'engrais (qui uniformise la flore au profit de quelques graminées) ou, à l'inverse, à l'abandon et l'embroussaillement. Elles restent pourtant irremplaçables pour stocker du carbone dans le sol, limiter le ruissellement vers les ruisseaux et conserver les insectes pollinisateurs des campagnes.",
-    "role": "Véritables garde-manger à ciel ouvert du printemps à l'automne : les fleurs nourrissent abeilles solitaires, bourdons, syrphes et papillons (Myrtil, Cuivré commun), la strate herbacée abrite criquets, grande sauterelle verte et argiopes frelons, tandis que campagnols et vers de terre attirent Hérisson d'Europe, Pie bavarde, Faucon crécerelle et Buse variable.",
+    "enjeu": "Sur le plateau lorrain comme partout en France, les prairies naturelles permanentes régressent rapidement face au retournement pour la mise en culture, à l'apport excessif d'engrais (qui uniformise la flore au profit de quelques graminées) ou, à l'inverse, à l'abandon et l'embroussaillement. Elles restent pourtant essentielles pour stocker du carbone dans le sol, limiter le ruissellement vers les ruisseaux et conserver les insectes pollinisateurs des campagnes.",
+    "role": "Ces milieux soutiennent une chaîne alimentaire dense du printemps à l'automne : les fleurs nourrissent abeilles solitaires, bourdons, syrphes et papillons (Myrtil, Cuivré commun), la strate herbacée abrite criquets, grande sauterelle verte et argiopes frelons, tandis que campagnols et vers de terre attirent Hérisson d'Europe, Pie bavarde, Faucon crécerelle et Buse variable.",
     "care": "Pratiquer une fauche tardive (à partir de fin juin ou juillet, après floraison et grenaison), faucher de façon centrifuge (du centre vers les bords) pour laisser le temps à la faune de fuir vers les haies, laisser 10 % de bandes refuges non fauchées en rotation d'une année sur l'autre et proscrire engrais chimiques et herbicides.",
     "species": [
       {
@@ -32,7 +32,7 @@
       {
         "fr": "Marguerite commune",
         "sci": "Leucanthemum vulgare",
-        "role": "Fleur emblématique très visitée par coléoptères et syrphes",
+        "role": "Astéracée caractéristique des prés, très visitée par coléoptères et syrphes",
         "img": "assets/thumbs/56057.jpg",
         "credit": "(c) Derek Ramsey, CC BY-SA 3.0",
         "badge": "Observée SFL • 1 obs.",
@@ -164,7 +164,7 @@
       {
         "fr": "Alouette des champs",
         "sci": "Alauda arvensis",
-        "role": "Oiseau chanteur emblématique nichant au sol dans les plaines ouvertes",
+        "role": "Passereau nicheur au sol dans les plaines ouvertes",
         "img": "assets/habitats/alauda_arvensis.jpg",
         "credit": "(c) El Golli Mohamed, CC BY-SA 4.0",
         "badge": "Cortège typique du milieu",
@@ -323,10 +323,10 @@
     "cat": "Eaux & zones humides",
     "icon": "💧",
     "tag": "Zone humide remarquable",
-    "teaser": "Prés gorgés d'eau une partie de l'année en fond de vallon, véritables refuges à orchidées et espèces rares.",
+    "teaser": "Prés gorgés d'eau une partie de l'année en fond de vallon, accueillant orchidées et espèces paludicoles.",
     "def": "Les prairies humides occupent les bas-fonds, suintements et bordures de ruisseaux du plateau lorrain où la nappe reste proche de la surface en hiver et au printemps. Leur sol lourd et frais sélectionne une flore spécialisée spectaculaire : grandes laîches, joncs, Orchis de mai, Lychnide fleur-de-coucou, Cirse des marais et grands rumex aquatiques.",
     "enjeu": "C'est l'un des milieux à plus fort enjeu de conservation à Saint-François-Lacroix. Historiquement réduites par le drainage agricole ou le comblement, les prairies humides restantes du secteur abritent directement plusieurs des espèces les plus patrimoniales de la commune (protégées en Europe et déterminantes ZNIEFF Lorraine).",
-    "role": "Elles jouent un rôle physique et écologique majeur : véritables éponges qui freinent les inondations hivernales, filtrent les nitrates et restituent de l'humidité lors des étés secs. C'est le biotope strict du Cuivré des marais (qui pond sur les grands rumex humides), du Criquet ensanglanté, de la Courtilière commune et de la Bécassine des marais.",
+    "role": "Elles assurent une régulation hydrologique majeure : ces zones tampons freinent les crues hivernales, filtrent les nitrates et restituent de l'humidité lors des étés secs. C'est le biotope strict du Cuivré des marais (qui pond sur les grands rumex humides), du Criquet ensanglanté, de la Courtilière commune et de la Bécassine des marais.",
     "care": "Interdire tout drainage, fossé d'assèchement ou remblaiement ; privilégier un pâturage très extensif ou une fauche unique tardive (à partir de fin juillet / août) avec matériel léger ne créant pas d'ornières profondes, tout en conservant des secteurs enherbés non fauchés près des fossés.",
     "species": [
       {
@@ -476,7 +476,7 @@
     "teaser": "Friches luxuriantes de grandes plantes vivaces fleuries (1 à 2 m) en bordure de ruisseaux et fossés.",
     "def": "La mégaphorbiaie (littéralement « formation à grandes herbes ») est un ourlet dense et exubérant atteignant 1 à 2 mètres de haut sur sols humides riches. Elle mêle Reine-des-prés parfumée, Angélique sylvestre, Valériane officinale, Épilobe hérissé, Eupatoire chanvrine, Pétasite hybride et grandes laîches le long des ruisseaux, fossés et lisières de bois humides.",
     "enjeu": "Parce qu'elle prend l'aspect d'une végétation haute peu « rangée », la mégaphorbiaie est souvent broyée à tort comme une mauvaise friche. Il s'agit pourtant d'un habitat reconnu d'intérêt communautaire européen, très efficace pour stabiliser les berges et épurer l'eau avant qu'elle n'atteigne le ruisseau.",
-    "role": "Véritable explosion estivale de pollen et de nectar pour des dizaines d'espèces d'abeilles, bourdons, mouches syrphes, papillons (Vert-Doré, Écaille martre, Cuivré des marais, Carte géographique) et longicornes (Agapanthie dont la larve creuse les tiges). L'hiver, les tiges sèches abritent insectes hibernants et petits oiseaux.",
+    "role": "Forte production estivale de pollen et de nectar pour des dizaines d'espèces d'abeilles, bourdons, mouches syrphes, papillons (Vert-Doré, Écaille martre, Cuivré des marais, Carte géographique) et longicornes (Agapanthie dont la larve creuse les tiges). L'hiver, les tiges sèches abritent insectes hibernants et petits oiseaux.",
     "care": "Éviter absolument le broyage annuel : si un entretien s'impose pour contenir les saules, opérer une fauche très tardive et rotative tous les 2 à 3 ans par bandes alternées, en laissant toujours au moins la moitié du milieu sur pied pour passer l'hiver.",
     "species": [
       {
@@ -624,7 +624,7 @@
     "icon": "🌳",
     "tag": "Corridor écologique clé",
     "teaser": "Haies vives multistrates d'aubépine, prunellier, sureau, cornouiller, noisetier et ronces.",
-    "def": "Les haies vives composent une véritable forêt miniature linéaire entre Saint-François et Lacroix. Une haie bocagère complète superpose trois étages : un ourlet herbeux en pied (orties, gaillets, violettes), un dense manteau d'arbustes épineux et fruitiers (Aubépine monogyne, Prunellier, Cornouiller sanguin, Noisetier, Sureau noir) et parfois des arbres de haut jet (Chêne, Frêne, Merisier).",
+    "def": "Les haies vives forment un réseau forestier linéaire entre Saint-François et Lacroix. Une haie bocagère complète superpose trois étages : un ourlet herbeux en pied (orties, gaillets, violettes), un dense manteau d'arbustes épineux et fruitiers (Aubépine monogyne, Prunellier, Cornouiller sanguin, Noisetier, Sureau noir) et parfois des arbres de haut jet (Chêne, Frêne, Merisier).",
     "enjeu": "Des centaines de milliers de kilomètres de haies ont disparu en France au XXe siècle. Leur maintien et leur replantation sont essentiels dans un village rural comme Saint-François-Lacroix pour freiner le vent, retenir l'eau de pluie sur les pentes, lutter contre l'érosion et enrayer l'effondrement des oiseaux bocagers (Pie-grièche écorcheur, Linotte mélodieuse).",
     "role": "C'est l'autoroute écologique du village (la Trame Verte) : le hérisson, le blaireau et le discret Muscardin s'y déplacent à l'abri ; les épines protègent les nids de merles, fauvettes et pies-grièches ; les fleurs nourrissent abeilles et syrphes dès avril avant que les baies (prunelles, cenelles, sureaux) ne nourrissent les oiseaux tout l'automne.",
     "care": "Ne jamais arracher de haie champêtre ; préférer la taille douce en fin d'automne ou en hiver (interdite par bon sens écologique du 15 mars au 31 août pendant les nichées) en évitant la taille géométrique au carré trop rase, et maintenir une bande enherbée non travaillée d'au moins 1 à 2 m au pied.",
@@ -632,7 +632,7 @@
       {
         "fr": "Pie-grièche écorcheur",
         "sci": "Lanius collurio",
-        "role": "Oiseau emblématique des haies épineuses, espèce à fort enjeu",
+        "role": "Passereau caractéristique des haies épineuses, espèce à fort enjeu",
         "img": "assets/habitats/lanius_collurio.jpg",
         "credit": "(c) Marie-Lan Taÿ Pamart, CC BY 4.0",
         "badge": "Cortège typique du milieu",
@@ -1075,8 +1075,8 @@
     "tag": "Arbres remarquables & isolés",
     "teaser": "Vieux chênes champêtres, noyers, frênes, peupliers et tout l'écosystème vivant sur leur écorce.",
     "def": "Qu'il s'agisse d'un Chêne pédonculé solitaire trônant au milieu d'une prairie, d'un vieux Noyer royal en bord de chemin ou d'un alignement de Frênes et de Peupliers noirs, chaque grand arbre isolé forme un micro-monde à part entière : tronc fissuré baigné de soleil, houppier exposé aux vents, cavités, racines profondes et cortège d'épiphytes.",
-    "enjeu": "Un chêne centenaire abrite souvent à lui seul plusieurs centaines d'espèces d'insectes, de lichens, de mousses et de champignons qu'une jeune plantation mettra plus d'un siècle à reconstituer. Chaque abattage inutile ou tassement de sol autour des racines rompt une continuité écologique irremplaçable.",
-    "role": "Poste de guet des rapaces au-dessus des champs, garde-manger via les glands (balanins, geais), noix et baies du Gui blanc en hiver, mais aussi support d'un écosystème corticole complet : lichens sensibles à la pollution (Parmélie striée, Mousse de chêne), mousses (Orthotriche diaphane), insectes du bois et gîtes pour Chouette hulotte, Grimpereau des jardins et Frelon européen.",
+    "enjeu": "Un chêne centenaire abrite souvent à lui seul plusieurs centaines d'espèces d'insectes, de lichens, de mousses et de champignons qu'une jeune plantation mettra plus d'un siècle à reconstituer. Chaque abattage inutile ou tassement de sol autour des racines rompt une continuité écologique difficilement remplaçable.",
+    "role": "Poste de guet des rapaces au-dessus des champs et ressource alimentaire hivernale via les glands (balanins, geais), noix et baies du Gui blanc en hiver, mais aussi support d'un écosystème corticole complet : lichens sensibles à la pollution (Parmélie striée, Mousse de chêne), mousses (Orthotriche diaphane), insectes du bois et gîtes pour Chouette hulotte, Grimpereau des jardins et Frelon européen.",
     "care": "Respecter une zone tampon non labourée et non tassée à l'aplomb du houppier pour préserver les racines nourricières, ne pas couper d'arbres creux sauf danger avéré (une taille de mise en sécurité suffit souvent), et ne jamais gratter mousses ni lichens sur les écorces : ils sont totalement inoffensifs pour l'arbre.",
     "species": [
       {
@@ -1676,7 +1676,7 @@
     "teaser": "Vieux prés-vergers haute tige de mirabelliers, pommiers, poiriers et cerisiers en ceinture du village.",
     "def": "Les vergers de plein vent traditionnels associent des arbres fruitiers haute tige d'âges variés (mirabelliers, pommiers, poiriers, quetschiers, cerisiers) à une prairie naturelle pâturée ou fauchée en dessous. Formant une couronne verte caractéristique autour de Saint-François et de Lacroix, ils marient savoir-faire paysan et biodiversité sauvage.",
     "enjeu": "Fragilisés par le vieillissement sans replantation, l'arrachage au profit de terrains constructibles ou le remplacement par des vergers intensifs traités, nos prés-vergers lorrains constituent pourtant l'un des paysages les plus riches pour la pollinisation et les oiseaux cavicoles (Chevêche, pics, mésanges).",
-    "role": "Un véritable hôtel à deux étages : dès fin mars, la floraison spectaculaire nourrit Osmie cornue, Osmie rousse et andrènes indispensables à la formation des futurs fruits ; les troncs creux abritent les loges du Pic épeiche et des mésanges, tandis que la prairie sous les arbres régale Grande Tortue, papillons nocturnes précoces et auxiliaires.",
+    "role": "Milieu stratifié complémentaire : dès fin mars, la floraison précoce nourrit Osmie cornue, Osmie rousse et andrènes indispensables à la formation des futurs fruits ; les troncs creux abritent les loges du Pic épeiche et des mésanges, tandis que la prairie sous-jacente nourrit Grande Tortue, papillons nocturnes précoces et auxiliaires.",
     "care": "Ne jamais traiter les arbres pendant la floraison ; replanter régulièrement de jeunes variétés rustiques lorraines haute tige entre les vieux arbres ; conserver les arbres âges porteurs de cavités qui ne menacent rien, et pratiquer une fauche tardive ou un pâturage doux sous les houppiers.",
     "species": [
       {
@@ -1824,7 +1824,7 @@
     "icon": "🏡",
     "tag": "Architecture & faune du village",
     "teaser": "Granges, clochers, combles, volets, façades en pierre et encadrements de fenêtres habités au cœur du bourg.",
-    "def": "Au cœur de Saint-François et de Lacroix, les fermes anciennes, granges, chapelles, greniers, poutres, avancées de toits et volets forment de véritables falaises et grottes artificielles tempérées. Cette architecture rurale offre chaleur solaire en façade le jour et gîtes calmes à l'abri du gel et de la pluie.",
+    "def": "Au cœur de Saint-François et de Lacroix, les fermes anciennes, granges, chapelles, greniers, poutres, avancées de toits et volets offrent des parois et cavités proches des falaises et grottes naturelles. Cette architecture rurale offre chaleur solaire en façade le jour et gîtes calmes à l'abri du gel et de la pluie.",
     "enjeu": "Lors des isolations par l'extérieur ou de rénovations fermant hermétiquement avancées de toits, combles et ouvertures de granges, les gîtes historiques du Moineau domestique, de la Chouette effraie, des chauves-souris ou du Loir gris disparaissent brutalement, contribuant à leur raréfaction jusque dans nos villages.",
     "role": "Cohabitation discrète mais précieuse : greniers et vieux clochers abritent le gîte et les nichées de la Chouette effraie (grande régulatrice des rongeurs) ainsi que des chauves-souris insectivores comme la Pipistrelle commune ; volets, poutres et angles de fenêtres accueillent araignées (Épeire des fenêtres, Épeire des fissures, Stéatode commune, Tégénaire), tandis que toitures et jardins vibrent des chants du Moineau domestique et de la Tourterelle turque.",
     "care": "Conserver ou aménager de petites ouvertures d'accès vers les combles de granges pour les chauves-souris et la Chouette effraie, installer quelques nichoirs à moineaux sous les avant-toits lors de rénovations, et tolérer ces discrets voisins qui régulent naturellement moustiques, mouches et rongeurs autour des maisons.",

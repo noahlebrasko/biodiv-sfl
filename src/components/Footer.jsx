@@ -6,7 +6,7 @@ export default function Footer() {
   const taxa = Number(siteStats.total_taxa || 1084).toLocaleString('fr-FR');
   return (
     <footer className="site-foot">
-      <b>Observatoire Citoyen de la Biodiversité — Saint-François-Lacroix (57320)</b>
+      <b>Observatoire Citoyen de la Biodiversité • Saint-François-Lacroix (57320)</b>
       <br />
       Données naturalistes communales issues d&apos;iNaturalist ({obs} observations / {taxa} taxons),
       croisées avec INPN/TAXREF, Listes Rouges UICN &amp; ZNIEFF Lorraine.

@@ -13,67 +13,67 @@ export default function HomePage() {
 
   const SECTIONS = [
     {
-      ico: '🗺️',
+      kicker: '01 · Cartographie',
       title: 'Carte interactive',
-      desc: `Visualisez ${publicPoints} observations sur fond IGN et repérez les zones à explorer.`,
+      desc: `Visualisez ${publicPoints} observations sur fond IGN et repérez les mailles peu prospectées.`,
       to: '/carte',
       cta: 'Ouvrir la carte →',
     },
     {
-      ico: '🌿',
+      kicker: '02 · Habitats',
       title: 'Milieux naturels',
-      desc: 'Découvrez les 13 habitats du village (prairies, haies, mares, vergers, boisements).',
+      desc: 'Les 13 grands habitats de la commune : prairies, haies, mares, vergers et boisements.',
       to: '/milieux',
       cta: 'Voir les milieux →',
     },
     {
-      ico: '📚',
+      kicker: '03 · Inventaire',
       title: 'Fiches Espèces',
-      desc: `Parcourez ${fichesCount} fiches illustrées avec repères simples et conseils pratiques.`,
+      desc: `${fichesCount} fiches détaillées avec critères d’identification, confusions et écologie.`,
       to: '/fiches',
       cta: 'Consulter les fiches →',
     },
     {
-      ico: '🏡',
+      kicker: '04 · Jardin',
       title: 'Actions jardin',
-      desc: '12 aménagements accessibles pour accueillir oiseaux, insectes et hérissons chez vous.',
+      desc: '12 aménagements pratiques pour favoriser l’accueil de la faune sauvage chez soi.',
       to: '/agir',
       cta: 'Voir les 12 actions →',
     },
     {
-      ico: '🎯',
+      kicker: '05 · Entraînement',
       title: 'Quiz photo',
-      desc: `Testez vos connaissances sur ${quizCount} espèces validées autour de la commune.`,
+      desc: `Testez votre identification sur ${quizCount} espèces validées autour du village.`,
       to: '/quiz',
-      cta: 'Jouer au quiz →',
+      cta: 'Lancer le quiz →',
     },
     {
-      ico: '📊',
+      kicker: '06 · Suivi',
       title: 'Chiffres & saisons',
-      desc: 'Suivez l’évolution des observations mois par mois et par grand groupe biologique.',
+      desc: 'Évolution des observations mois par mois, groupes biologiques et courbe de découverte.',
       to: '/chiffres',
       cta: 'Voir les chiffres →',
     },
     {
-      ico: '🔦',
+      kicker: '07 · Méthodes',
       title: 'Aller plus loin',
-      desc: '6 méthodes simples et respectueuses pour observer la petite faune discrète.',
+      desc: '6 méthodes d’observation respectueuses pour étudier la petite faune discrète.',
       to: '/aller-plus-loin',
       cta: 'Découvrir les méthodes →',
     },
     {
-      ico: '📱',
+      kicker: '08 · Sciences participatives',
       title: 'Participer',
-      desc: 'Partagez vos photos avec iNaturalist pour enrichir l’inventaire communal.',
+      desc: 'Publiez vos observations sur iNaturalist pour compléter l’inventaire communal.',
       to: '/participer',
       cta: 'Comment participer →',
     },
     {
-      ico: '👤',
+      kicker: '09 · Démarche',
       title: 'À propos',
-      desc: 'Origine du projet citoyen et démarche naturaliste à Saint-François-Lacroix.',
+      desc: 'Présentation du projet naturaliste mené à Saint-François-Lacroix et mentions légales.',
       to: '/a-propos',
-      cta: 'Découvrir la démarche →',
+      cta: 'En savoir plus →',
     },
   ];
 
@@ -138,9 +138,9 @@ export default function HomePage() {
         <div className="hero-in">
           <div>
             <span className="hero-pill">Saint-François-Lacroix (57320) • Observatoire communal</span>
-            <h1>À la découverte du vivant à Saint-François-Lacroix</h1>
+            <h1>Biodiversité de Saint-François-Lacroix</h1>
             <p className="lead">
-              Des prairies aux lisières de forêt, déjà plus de <b>{totalTaxa} espèces</b> recensées autour du village. Explorez la carte interactive, découvrez nos fiches illustrées et apprenez à reconnaître la nature qui nous entoure.
+              Plus de <b>{totalTaxa} espèces</b> animales, végétales et fongiques recensées sur la commune à partir de {totalObs} observations. Consultez la carte des inventaires, les fiches espèces et les suivis saisonniers.
             </p>
             <div className="cta-row">
               <Link className="cta-main" to="/carte">Explorer la carte →</Link>
@@ -179,14 +179,14 @@ export default function HomePage() {
         </div>
 
         <div className="sec-hdr">
-          <h2>Explorer le site</h2>
-          <p>Un accès direct à chaque rubrique de l&apos;observatoire communal.</p>
+          <h2>Sommaire de l&apos;observatoire</h2>
+          <p>Accès direct aux outils de consultation, fiches et données communales.</p>
         </div>
         <div className="grid3">
           {SECTIONS.map((sec) => (
             <Link key={sec.to} className="card card-link" to={sec.to}>
               <div>
-                <div className="ico">{sec.ico}</div>
+                <div className="sec-kicker">{sec.kicker}</div>
                 <h3>{sec.title}</h3>
                 <p>{sec.desc}</p>
               </div>
@@ -196,8 +196,8 @@ export default function HomePage() {
         </div>
 
         <div className="sec-hdr">
-          <h2>Espèces patrimoniales phares</h2>
-          <p>Six espèces protégées ou remarquables observées à Saint-François-Lacroix.</p>
+          <h2>Espèces remarquables recensées</h2>
+          <p>Six espèces protégées ou patrimoniales observées à Saint-François-Lacroix.</p>
         </div>
         <div className="grid3">
           {TREASURES.map((sp) => (
@@ -218,8 +218,8 @@ export default function HomePage() {
         </div>
 
         <div className="sec-hdr">
-          <h2>Documents &amp; données</h2>
-          <p>Ressources téléchargeables pour les balades, les écoles et la gestion communale.</p>
+          <h2>Documents et jeux de données</h2>
+          <p>Ressources publiques téléchargeables pour les sorties, l&apos;étude et la gestion locale.</p>
         </div>
         <div className="docs-grid">
           <div className="doc-box">

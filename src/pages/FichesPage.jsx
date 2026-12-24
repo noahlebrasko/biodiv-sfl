@@ -71,7 +71,7 @@ export default function FichesPage() {
         <div className="fiches-top-tools">
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', alignItems: 'center' }}>
             <button type="button" className="btn-rand-sp" onClick={handleRandomFiche}>
-              🎲 Lire une fiche espèce aléatoire
+              Fiche espèce aléatoire
             </button>
             <span style={{ fontSize: '13px', color: '#475569' }}>
               <b>{filteredFiches.length}</b> fiche(s) affichée(s) sur {totalCount}

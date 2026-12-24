@@ -40,7 +40,7 @@ export default function ParticiperPage() {
 
       <main className="wrap">
         <div className="alert-ok">
-          <b>{totalObs} observations et {totalTaxa} espèces</b> déjà recensées — certains secteurs (notamment côté <b>Lacroix</b>) n&apos;attendent que vos balades !
+          <b>{totalObs} observations et {totalTaxa} espèces</b> recensées sur la commune ; certains secteurs (notamment côté <b>Lacroix</b>) restent encore peu prospectés.
         </div>
 
         <div className="sec-hdr">
@@ -50,10 +50,10 @@ export default function ParticiperPage() {
         <div className="grid2">
           <div className="app-box">
             <div>
-              <span style={{ display: 'inline-block', background: '#dcfce7', color: '#166534', fontSize: '11px', fontWeight: 700, padding: '3px 9px', borderRadius: '12px', marginBottom: '8px' }}>L&apos;APPLICATION DE RÉFÉRENCE</span>
-              <h3 style={{ margin: '0 0 6px', fontSize: '19px', color: '#14532d' }}>iNaturalist (pour ados &amp; adultes)</h3>
+              <span style={{ display: 'inline-block', background: '#dcfce7', color: '#166534', fontSize: '11px', fontWeight: 700, padding: '3px 9px', borderRadius: '12px', marginBottom: '8px' }}>Application principale</span>
+              <h3 style={{ margin: '0 0 6px', fontSize: '19px', color: '#14532d' }}>iNaturalist (ados et adultes)</h3>
               <p style={{ margin: 0, fontSize: '13.5px', color: '#334155' }}>
-                Enregistre vos photos avec la date et le lieu partout dans le monde, propose une reconnaissance visuelle immédiate et permet à la communauté naturaliste de valider vos trouvailles — alimentant aussi bien votre carnet personnel que l&apos;inventaire de Saint-François-Lacroix.
+                Enregistre vos photos avec la date et la localisation, propose une aide à l&apos;identification et permet à la communauté naturaliste de valider vos données, alimentant à la fois votre carnet personnel et l&apos;inventaire communal.
               </p>
             </div>
             <div className="store-row">
@@ -65,7 +65,7 @@ export default function ParticiperPage() {
 
           <div className="app-box" style={{ borderColor: '#0369a1' }}>
             <div>
-              <span style={{ display: 'inline-block', background: '#e0f2fe', color: '#0369a1', fontSize: '11px', fontWeight: 700, padding: '3px 9px', borderRadius: '12px', marginBottom: '8px' }}>IDÉAL EN FAMILLE &amp; POUR LES ENFANTS</span>
+              <span style={{ display: 'inline-block', background: '#e0f2fe', color: '#0369a1', fontSize: '11px', fontWeight: 700, padding: '3px 9px', borderRadius: '12px', marginBottom: '8px' }}>Découverte en famille</span>
               <h3 style={{ margin: '0 0 6px', fontSize: '19px', color: '#0c4a6e' }}>Seek par iNaturalist</h3>
               <p style={{ margin: 0, fontSize: '13.5px', color: '#334155' }}>
                 Une application ludique qui reconnaît plantes, papillons et insectes en direct dès que vous pointez la caméra, avec des badges à collectionner. Fonctionne même sans compte (avec possibilité d&apos;envoyer ses photos vers iNaturalist si les parents le souhaitent).
@@ -116,23 +116,23 @@ export default function ParticiperPage() {
           }}
         >
           <h2 style={{ margin: '0 0 8px', fontSize: '19px', color: '#14532d' }}>
-            Que deviennent vos observations une fois envoyées ?
+            Devenir des observations publiées
           </h2>
           <p style={{ margin: '0 0 12px', fontSize: '14px', color: '#334155', lineHeight: 1.55 }}>
-            Votre photo ne reste pas perdue dans votre téléphone : elle sert concrètement à deux échelles, tout en restant 100 % gratuite et anonyme sur la carte du village.
+            Chaque donnée partagée reste anonyme sur la carte publique du village et alimente directement deux niveaux d&apos;inventaire.
           </p>
           <div className="grid2">
             <div style={{ background: '#fff', border: '1px solid #dcfce7', borderRadius: '10px', padding: '14px' }}>
               <strong style={{ display: 'block', color: '#15803d', marginBottom: '4px', fontSize: '14.5px' }}>
-                🏡 1. Ici, pour l&apos;atlas communal de Saint-François-Lacroix
+                1. Contribution à l&apos;atlas communal
               </strong>
               <p style={{ margin: 0, fontSize: '13.5px', color: '#334155', lineHeight: 1.5 }}>
-                Chaque observation prise sur la commune remonte directement dans cet observatoire que je mets à jour : cela permet de recenser les espèces qui vivent autour de chez nous, de repérer les secteurs encore peu explorés (notamment côté Lacroix) et de mieux protéger nos haies, mares et vergers.
+                Les observations prises sur Saint-François-Lacroix rejoignent l&apos;inventaire communal lors des mises à jour : elles permettent de suivre la répartition des espèces, de repérer les mailles peu prospectées (notamment côté Lacroix) et de documenter la richesse des haies, mares et vergers.
               </p>
             </div>
             <div style={{ background: '#fff', border: '1px solid #dcfce7', borderRadius: '10px', padding: '14px' }}>
               <strong style={{ display: 'block', color: '#15803d', marginBottom: '4px', fontSize: '14.5px' }}>
-                🌍 2. Pour les scientifiques et les cartes de répartition mondiales
+                2. Apport aux bases scientifiques (INPN et GBIF)
               </strong>
               <p style={{ margin: 0, fontSize: '13.5px', color: '#334155', lineHeight: 1.5 }}>
                 Dès qu&apos;une observation est confirmée (« Qualité recherche »), elle rejoint les grandes bases scientifiques ouvertes : l&apos;<b>INPN</b> en France (Muséum national d&apos;Histoire naturelle) et le <b>GBIF</b> à l&apos;international. Les chercheurs du monde entier s&apos;en servent pour tracer les cartes de répartition des espèces et suivre leur évolution face au climat.
@@ -142,8 +142,8 @@ export default function ParticiperPage() {
         </section>
 
         <div className="sec-hdr">
-          <h2>Observer sans nuire : charte de respect &amp; protection des lieux sensibles</h2>
-          <p>Prendre soin de la faune et de la flore reste toujours la priorité absolue.</p>
+          <h2>Bonnes pratiques d&apos;observation et confidentialité</h2>
+          <p>Respecter les espèces, les habitats et la tranquillité des milieux.</p>
         </div>
         <div className="do-dont">
           <div className="rule-box" style={{ borderTop: '4px solid #15803d' }}>

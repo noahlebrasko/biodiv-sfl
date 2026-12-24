@@ -336,7 +336,7 @@
     "stat": "",
     "hab": "Haies, vieux vergers et prairies autour du village",
     "mos": "Fév, Avr, Déc",
-    "eco": "Auxiliaire indigène emblématique contre les pucerons des milieux ouverts.",
+    "eco": "Auxiliaire indigène actif contre les pucerons dans les milieux ouverts.",
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/BIEDRONA.JPG/960px-BIEDRONA.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "at": "Wikimedia Commons (CC BY-SA 3.0)",
     "level": 1
@@ -552,7 +552,7 @@
     "stat": "",
     "hab": "Haies, vieux vergers et prairies autour du village",
     "mos": "Avr, Déc",
-    "eco": "Astéracée majeure produisant un nectar et un pollen printaniers irremplaçables pour abeilles et syrphes.",
+    "eco": "Astéracée majeure produisant un nectar et un pollen printaniers essentiels pour abeilles et syrphes.",
     "u": "https://inaturalist-open-data.s3.amazonaws.com/photos/40586286/medium.jpeg",
     "at": "(c) Syd Cannings, some rights reserved (CC BY)",
     "level": 1
@@ -2118,7 +2118,7 @@
     "stat": "",
     "hab": "Haies, vieux vergers et prairies autour du village",
     "mos": "Avr, Mai",
-    "eco": "Grande ombellifère incontournable comme plateforme trophique des insectes estivaux (syrphes, guêpes, coléoptères).",
+    "eco": "Grande ombellifère très fréquentée par les insectes floricoles estivaux (syrphes, guêpes, coléoptères).",
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Heracleum_sphondylium_%285172164091%29.jpg/960px-Heracleum_sphondylium_%285172164091%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "at": "(c) Matt Lavin from Bozeman, Montana, USA, CC BY-SA 2.0",
     "level": 3
@@ -2568,7 +2568,7 @@
     "stat": "Protégée en France • Espèce sensible / à surveiller",
     "hab": "Haies, vieux vergers et prairies autour du village",
     "mos": "Fév, Avr, Oct",
-    "eco": "Passereau emblématique du bocage en déclin (VU France, NT Grand Est).",
+    "eco": "Passereau caractéristique du bocage en déclin (VU France, NT Grand Est).",
     "u": "https://inaturalist-open-data.s3.amazonaws.com/photos/500177041/medium.jpg",
     "at": "(c) Diego González Dopico, some rights reserved (CC BY), uploaded by Diego González Dopico",
     "level": 3
@@ -2712,7 +2712,7 @@
     "stat": "Espèce protégée ou patrimoniale",
     "hab": "Mares, ruisseaux et prairies humides (secteur Sud)",
     "mos": "Juin, Déc",
-    "eco": "Essence forestière et ripicole clé, menacée par la chalarose (Hymenoscyphus fraxineus) — NT UICN mondiale.",
+    "eco": "Essence forestière et ripicole clé, menacée par la chalarose (Hymenoscyphus fraxineus), NT UICN mondiale.",
     "u": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Knoppen_van_een_es_%28Fraxinus_excelsior%29._03-03-2026._%28actm.%29_01.jpg/960px-Knoppen_van_een_es_%28Fraxinus_excelsior%29._03-03-2026._%28actm.%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
     "at": "(c) Agnes Monkelbaan, CC BY-SA 4.0",
     "level": 3
@@ -3180,7 +3180,7 @@
     "stat": "",
     "hab": "Haies, vieux vergers et prairies autour du village",
     "mos": "Juin",
-    "eco": "Rhopalocère emblématique des prairies naturelles à graminées non surpâturées.",
+    "eco": "Rhopalocère caractéristique des prairies naturelles peu intensives.",
     "u": "https://inaturalist-open-data.s3.amazonaws.com/photos/520808/medium.jpg",
     "at": "(c) Jon Mortin, some rights reserved (CC BY), uploaded by Jon Mortin",
     "level": 3
@@ -4728,7 +4728,7 @@
     "stat": "Protégée en France • Protégée en Europe • Espèce repère de Lorraine • Espèce sensible / à surveiller",
     "hab": "Mares, ruisseaux et prairies humides (secteur Sud)",
     "mos": "Fév",
-    "eco": "Espèce emblématique de la voie de migration lorraine (DO Annexe I, ZNIEFF Lorraine).",
+    "eco": "Espèce caractéristique de la voie de migration lorraine (DO Annexe I, ZNIEFF Lorraine).",
     "u": "https://inaturalist-open-data.s3.amazonaws.com/photos/123649648/medium.jpeg",
     "at": "(c) Andreas Trepte, CC BY-SA 2.5",
     "level": 3
@@ -5016,7 +5016,7 @@
     "stat": "",
     "hab": "Mares, ruisseaux et prairies humides (secteur Sud)",
     "mos": "Mai",
-    "eco": "Fleur emblématique des prairies humides traditionnelles de fauche en déclin.",
+    "eco": "Plante caractéristique des prairies humides de fauche en déclin.",
     "u": "https://inaturalist-open-data.s3.amazonaws.com/photos/197080233/medium.jpeg",
     "at": "(c) Thomas Koffel, some rights reserved (CC BY), uploaded by Thomas Koffel",
     "level": 3

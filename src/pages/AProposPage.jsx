@@ -42,9 +42,9 @@ export default function AProposPage() {
         <h2>Mentions légales</h2>
         <div className="ap-card">
           <p>
-            <b>Nature du site :</b> Initiative citoyenne et naturaliste indépendante — ce site n&apos;est pas le site officiel de la mairie de Saint-François-Lacroix.<br />
-            <b>Éditeur :</b> Site gratuit et non commercial édité à titre personnel par <b>Noah Gomes</b> — Contact : <a href="mailto:gomesnoah57@gmail.com" style={{ color: '#14532d', fontWeight: 700 }}>gomesnoah57@gmail.com</a>.<br />
-            <b>Hébergement :</b> GitHub Pages — <b>GitHub, Inc.</b>, 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis (github.com).<br />
+            <b>Nature du site :</b> Initiative citoyenne et naturaliste indépendante (ce site n&apos;est pas le site officiel de la mairie de Saint-François-Lacroix).<br />
+            <b>Éditeur :</b> Site gratuit et non commercial édité à titre personnel par <b>Noah Gomes</b>. Contact : <a href="mailto:gomesnoah57@gmail.com" style={{ color: '#14532d', fontWeight: 700 }}>gomesnoah57@gmail.com</a>.<br />
+            <b>Hébergement :</b> GitHub Pages (<b>GitHub, Inc.</b>, 88 Colin P Kelly Jr St, San Francisco, CA 94107, États-Unis, github.com).<br />
             <b>Crédits &amp; cartographie :</b> Les mentions d&apos;auteurs et licences figurent directement sous chaque photographie ; fonds cartographiques <b>IGN Géoplateforme</b> (BD ORTHO® / Plan IGN, Licence Ouverte 2.0).
           </p>
         </div>

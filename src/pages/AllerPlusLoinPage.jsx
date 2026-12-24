@@ -4,10 +4,10 @@ import './InnerPages.css';
 
 const SITUATIONS = [
   { id: 'ALL', label: 'Toutes les méthodes (6)' },
-  { id: 'BALADE', label: '🌿 En balade' },
-  { id: 'JARDIN', label: '🏡 Dans mon jardin' },
-  { id: 'FAMILLE', label: '👨‍👩‍👧‍👦 Avec des enfants' },
-  { id: 'HIVER', label: '❄️ En automne & hiver' },
+  { id: 'BALADE', label: 'En balade' },
+  { id: 'JARDIN', label: 'Au jardin' },
+  { id: 'FAMILLE', label: 'En famille' },
+  { id: 'HIVER', label: 'Automne et hiver' },
 ];
 
 const TECHNIQUES = [
@@ -15,25 +15,25 @@ const TECHNIQUES = [
     id: 'vue',
     img: 'assets/techniques/vue.jpg',
     pos: 'center center',
-    cred: 'CC0 — Domaine public',
+    cred: 'CC0 (Domaine public)',
     situations: ['BALADE', 'JARDIN', 'FAMILLE', 'HIVER'],
     badge: "Toute l'année",
-    title: 'La recherche à vue & aux jumelles',
-    sub: 'Ralentir le pas pour voir ce qui se fond dans le décor',
-    why: "La plupart des animaux du village passent inaperçus simplement parce qu'on marche trop vite. En prenant quelques secondes pour observer calmement, on voit tout un monde apparaître.",
-    material: 'Vos yeux, et une paire de jumelles si vous en avez pour les oiseaux et rapaces.',
+    title: 'Recherche à vue et aux jumelles',
+    sub: 'Ralentir le pas pour repérer les espèces discrètes',
+    why: "La plupart des animaux passent inaperçus lorsqu'on marche vite. En prenant quelques secondes d'observation calme, on repère bien plus d'individus posés ou camouflés.",
+    material: 'Observation à l’œil nu, complétée par une paire de jumelles pour les oiseaux et rapaces.',
     bullets: [
       {
-        bold: '1. Regardez sous les feuilles et sur les fleurs :',
-        text: 'les ombelles de carotte sauvage, les ronces et les orties cachent souvent chenilles, punaises et syrphes immobiles.',
+        bold: '1. Examinez le revers des feuilles et les ombelles :',
+        text: 'les ombelles de carotte sauvage, les ronces et les orties abritent fréquemment chenilles, punaises et syrphes immobiles.',
       },
       {
-        bold: '2. Soulevez — puis reposez : ',
-        text: "sous une pierre plate ou une vieille branche au sol vivent carabes, cloportes et orvets. Pensez simplement à reposer l'abri tel qu'il était.",
+        bold: '2. Soulevez puis remettez en place :',
+        text: "sous une pierre plate ou une branche au sol vivent carabes, cloportes et orvets. Pensez à reposer l'abri exactement comme il était.",
       },
       {
-        bold: '3. Gardez vos distances aux jumelles :',
-        text: 'vous observez ainsi le Milan royal, la Buse variable ou un chevreuil à la lisière sans jamais les déranger.',
+        bold: '3. Observez à distance aux jumelles :',
+        text: 'vous suivez ainsi le Milan royal, la Buse variable ou un chevreuil à la lisière sans les déranger.',
       },
     ],
     speciesLinks: [
@@ -46,7 +46,7 @@ const TECHNIQUES = [
     id: 'parapluie',
     img: 'assets/techniques/parapluie_japonais.jpg',
     pos: 'center 38%',
-    cred: 'US Forest Service — Domaine public',
+    cred: 'US Forest Service (Domaine public)',
     situations: ['BALADE', 'JARDIN', 'FAMILLE'],
     badge: 'Feuillages & branches',
     title: 'Le « parapluie japonais » (secouer une branche)',
@@ -142,9 +142,9 @@ const TECHNIQUES = [
     cred: null,
     situations: ['JARDIN'],
     badge: 'Observation nocturne',
-    title: 'Le piège lumineux (observer les papillons de nuit)',
-    sub: 'Découvrir dans son jardin un monde nocturne coloré et méconnu',
-    why: "Il existe environ dix fois plus d'espèces de papillons de nuit que de papillons de jour ! Beaucoup portent des couleurs étonnantes et vivent juste derrière nos maisons.",
+    title: 'Le piège lumineux (papillons de nuit)',
+    sub: 'Recenser la faune nocturne du jardin sans capture',
+    why: "On compte environ dix fois plus d'espèces de papillons de nuit que de papillons de jour. La majorité passe totalement inaperçue en journée dans les jardins et vergers.",
     material: 'Un drap blanc propre et une lampe riche en lumière bleue/UV (ou un projecteur LED blanc froid).',
     bullets: [
       {
@@ -172,23 +172,23 @@ const TECHNIQUES = [
     pos: 'center center',
     cred: 'DidierFy, CC BY-SA 4.0',
     situations: ['BALADE', 'FAMILLE', 'HIVER'],
-    badge: 'Sol & berges',
-    title: 'Empreintes, chants & indices de présence',
-    sub: 'Deviner qui est passé la nuit sans même avoir à le croiser',
-    why: 'Renards, blaireaux, chevreuils et chouettes sortent surtout la nuit. Lire leurs traces dans la boue ou sous les noisetiers raconte leur vie discrète toute l’année.',
-    material: 'Aucun matériel ! Juste vos oreilles et un regard attentif sur les chemins humides.',
+    badge: 'Sol et berges',
+    title: 'Empreintes, chants et indices de présence',
+    sub: 'Identifier la faune nocturne sans observation directe',
+    why: 'Renards, blaireaux, chevreuils et rapaces nocturnes sortent surtout la nuit. Leurs traces dans la boue ou sous les noisetiers attestent de leur présence toute l’année.',
+    material: 'Aucun matériel indispensable, sinon de la patience sur les chemins humides.',
     bullets: [
       {
         bold: '1. Lisez les chemins après la pluie :',
-        text: 'dans la boue des ornières ou au bord des ruisseaux, les sabots pointus du Chevreuil, les 5 griffes du Blaireau ou la trace en ligne droite du Renard racontent leur passage.',
+        text: 'dans la boue des ornières ou au bord des ruisseaux, les sabots du Chevreuil, les 5 griffes du Blaireau ou la trace alignée du Renard permettent d’identifier l’espèce.',
       },
       {
-        bold: '2. Observez les restes de repas :',
-        text: 'une noisette percée d’un petit trou bien rond trahit le Mulot ou le Muscardin ; sous une grange, une pelote noire vernissée signale la Chouette effraie.',
+        bold: '2. Repérez les restes de repas :',
+        text: 'une noisette percée d’un trou net indique le passage du Mulot ou du Muscardin ; sous une grange, une pelote noire signale la Chouette effraie.',
       },
       {
-        bold: '3. Écoutez quelques chants faciles :',
-        text: 'reconnaître le Pic vert qui « rit », le Merle noir ou le Criquet ensanglanté en été double le plaisir de chaque balade.',
+        bold: '3. Écoutez quelques chants repères :',
+        text: 'identifier le Pic vert, le Merle noir ou la stridulation du Criquet ensanglanté complète utilement l’observation visuelle.',
       },
     ],
     speciesLinks: [
@@ -212,9 +212,9 @@ export default function AllerPlusLoinPage() {
       <section className="page-hero">
         <div className="page-hero-in">
           <span className="hero-pill">6 méthodes d&apos;observation</span>
-          <h1>Aller plus loin : voir la nature cachée</h1>
+          <h1>Méthodes d&apos;observation naturaliste</h1>
           <p className="lead">
-            Six astuces simples et douces pour observer insectes, oiseaux et traces de vie sans matériel compliqué.
+            Six techniques simples pour observer insectes, oiseaux et indices de présence sans perturber les milieux.
           </p>
         </div>
       </section>
@@ -279,10 +279,10 @@ export default function AllerPlusLoinPage() {
 
         <section className="kit-box">
           <h2 style={{ margin: '0 0 6px', color: '#14532d', fontSize: '21px' }}>
-            La petite trousse du promeneur curieux
+            Équipement de base pour les sorties
           </h2>
           <p style={{ margin: 0, fontSize: '14px', color: '#475569' }}>
-            Pas besoin d&apos;équipement coûteux pour débuter autour de Saint-François-Lacroix : quatre petits objets suffisent pour presque toutes les sorties.
+            Quatre outils simples suffisent pour couvrir la plupart des observations autour de Saint-François-Lacroix.
           </p>
           <div className="kit-grid">
             <div className="kit-item">

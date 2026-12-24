@@ -18,14 +18,14 @@
     "gallery": [
       {
         "img": "assets/fiches/01_herisson_commun_1.jpg",
-        "alt": "Hérisson commun — Photographie principale",
+        "alt": "Hérisson commun : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Michael Gäbler, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/01_herisson_commun_2.jpg",
-        "alt": "Hérisson commun — Détail / Autre vue ou stade",
+        "alt": "Hérisson commun : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Archie, CC BY 4.0"
@@ -88,14 +88,14 @@
     "gallery": [
       {
         "img": "assets/fiches/02_crossope_aquatique_1.jpg",
-        "alt": "Crossope aquatique — Photographie principale",
+        "alt": "Crossope aquatique : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Accipiter (R. Altenkamp, Berlin), CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/02_crossope_aquatique_plate.jpg",
-        "alt": "Crossope aquatique — Planche naturaliste historique",
+        "alt": "Crossope aquatique : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Wikimedia Commons, Public domain"
@@ -157,14 +157,14 @@
     "gallery": [
       {
         "img": "assets/fiches/03_blaireau_europeen_1.jpg",
-        "alt": "Blaireau européen — Photographie principale",
+        "alt": "Blaireau européen : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Peter Trimming, CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/03_blaireau_europeen_2.jpg",
-        "alt": "Blaireau européen — Détail / Autre vue ou stade",
+        "alt": "Blaireau européen : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) BadgerHero, CC BY-SA 3.0"
@@ -226,7 +226,7 @@
     "gallery": [
       {
         "img": "assets/fiches/04_renard_roux_1.jpg",
-        "alt": "Renard roux — Photographie principale",
+        "alt": "Renard roux : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Alexis Lours, CC BY 4.0"
@@ -288,7 +288,7 @@
     "gallery": [
       {
         "img": "assets/fiches/05_belette_europe_1.jpg",
-        "alt": "Belette d'Europe — Photographie principale",
+        "alt": "Belette d'Europe : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Keven Law, CC BY-SA 2.0"
@@ -351,21 +351,21 @@
     "gallery": [
       {
         "img": "assets/fiches/06_busard_saint_martin_1.jpg",
-        "alt": "Busard Saint-Martin — Photographie principale",
+        "alt": "Busard Saint-Martin : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Katy Prairie Conservancy, Public domain"
       },
       {
         "img": "assets/fiches/06_busard_saint_martin_2.jpg",
-        "alt": "Busard Saint-Martin — Détail / Autre vue ou stade",
+        "alt": "Busard Saint-Martin : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Isle of Man Government, CC BY 2.0"
       },
       {
         "img": "assets/fiches/06_busard_saint_martin_plate.jpg",
-        "alt": "Busard Saint-Martin — Planche naturaliste historique",
+        "alt": "Busard Saint-Martin : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Curtis, Charles M.; Day & Haghe; Franklin, John; Graf & S, Public domain"
@@ -427,14 +427,14 @@
     "gallery": [
       {
         "img": "assets/fiches/07_pie_bavarde_1.jpg",
-        "alt": "Pie bavarde — Photographie principale",
+        "alt": "Pie bavarde : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) User:diginatur, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/07_pie_bavarde_2.jpg",
-        "alt": "Pie bavarde — Détail / Autre vue ou stade",
+        "alt": "Pie bavarde : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Stauss, CC BY-SA 3.0"
@@ -459,7 +459,7 @@
       }
     ],
     "amateur": [
-      "Incontournable par son plumage pie (noir et blanc tranché) et sa très longue queue étagée.",
+      "Très reconnaissable à son plumage noir et blanc tranché et sa très longue queue étagée.",
       "De près au soleil, le plumage noir révèle de superbes reflets bleu-vert et pourpres métallisés.",
       "Jacassement sec caractéristique (« tchak-tchak-tchak ») et gros nid couvert de branchettes haut dans les arbres."
     ],
@@ -497,14 +497,14 @@
     "gallery": [
       {
         "img": "assets/fiches/08_mesange_bleue_1.jpg",
-        "alt": "Mésange bleue — Photographie principale",
+        "alt": "Mésange bleue : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Giles Laurent, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/08_mesange_bleue_2.jpg",
-        "alt": "Mésange bleue — Détail / Autre vue ou stade",
+        "alt": "Mésange bleue : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Kora27, CC BY-SA 4.0"
@@ -567,14 +567,14 @@
     "gallery": [
       {
         "img": "assets/fiches/09_pic_vert_1.jpg",
-        "alt": "Pic vert — Photographie principale",
+        "alt": "Pic vert : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ryzhkov Sergey, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/09_pic_vert_2.jpg",
-        "alt": "Pic vert — Détail / Autre vue ou stade",
+        "alt": "Pic vert : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Alexis Lours, CC BY 4.0"
@@ -637,14 +637,14 @@
     "gallery": [
       {
         "img": "assets/fiches/10_faucon_crecerelle_1.jpg",
-        "alt": "Faucon crécerelle — Photographie principale",
+        "alt": "Faucon crécerelle : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Giles Laurent, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/10_faucon_crecerelle_2.jpg",
-        "alt": "Faucon crécerelle — Détail / Autre vue ou stade",
+        "alt": "Faucon crécerelle : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Dibyendu Ash, CC BY-SA 3.0"
@@ -707,14 +707,14 @@
     "gallery": [
       {
         "img": "assets/fiches/11_chouette_effraie_1.jpg",
-        "alt": "Chouette effraie (Effraie des clochers) — Photographie principale",
+        "alt": "Chouette effraie (Effraie des clochers) : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Rolf Tuinstra, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/11_chouette_effraie_2.jpg",
-        "alt": "Chouette effraie (Effraie des clochers) — Détail / Autre vue ou stade",
+        "alt": "Chouette effraie (Effraie des clochers) : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Steven Ward, CC BY 2.0"
@@ -776,14 +776,14 @@
     "gallery": [
       {
         "img": "assets/fiches/12_grive_musicienne_1.jpg",
-        "alt": "Grive musicienne — Photographie principale",
+        "alt": "Grive musicienne : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Andreas Trepte, CC BY-SA 2.5"
       },
       {
         "img": "assets/fiches/12_grive_musicienne_2.jpg",
-        "alt": "Grive musicienne — Détail / Autre vue ou stade",
+        "alt": "Grive musicienne : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Charles J. Sharp, CC BY-SA 4.0"
@@ -846,14 +846,14 @@
     "gallery": [
       {
         "img": "assets/fiches/13_sonneur_ventre_jaune_1.jpg",
-        "alt": "Sonneur à ventre jaune — Photographie principale",
+        "alt": "Sonneur à ventre jaune : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Christian Fischer, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/13_sonneur_ventre_jaune_2.jpg",
-        "alt": "Sonneur à ventre jaune — Détail / Autre vue ou stade",
+        "alt": "Sonneur à ventre jaune : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Waugsberg, CC BY-SA 3.0"
@@ -915,14 +915,14 @@
     "gallery": [
       {
         "img": "assets/fiches/14_paon_du_jour_1.jpg",
-        "alt": "Paon-du-jour — Photographie principale",
+        "alt": "Paon-du-jour : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Uoaei1, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/14_paon_du_jour_2.jpg",
-        "alt": "Paon-du-jour — Détail / Autre vue ou stade",
+        "alt": "Paon-du-jour : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Oleg Kosterin, CC BY 4.0"
@@ -947,7 +947,7 @@
       }
     ],
     "amateur": [
-      "Incontournable avec ses 4 grands « yeux » (ocelles) colorés sur fond rouge brique destinés à effrayer les oiseaux.",
+      "Facile à identifier avec ses 4 grands ocelles colorés sur fond rouge brique destinés à effrayer les oiseaux.",
       "En fermant ses ailes, le revers noirâtre imite à merveille une feuille sèche ou une écorce sombre.",
       "Ses chenilles noires épineuses ponctuées de blanc vivent en groupes serrés dans des toiles sur les orties."
     ],
@@ -984,14 +984,14 @@
     "gallery": [
       {
         "img": "assets/fiches/15_sphinx_du_pin_1.jpg",
-        "alt": "Sphinx du pin — Photographie principale",
+        "alt": "Sphinx du pin : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Pampuco, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/15_sphinx_du_pin_plate.jpg",
-        "alt": "Sphinx du pin — Planche naturaliste historique",
+        "alt": "Sphinx du pin : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Humphreys, Henry Noel; Humphreys, Henry Noel; Westwood, J. O., Public domain"
@@ -1054,21 +1054,21 @@
     "gallery": [
       {
         "img": "assets/fiches/16_grand_mars_changeant_1.jpg",
-        "alt": "Grand Mars changeant — Photographie principale",
+        "alt": "Grand Mars changeant : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) George Chernilevsky, Public domain"
       },
       {
         "img": "assets/fiches/16_grand_mars_changeant_2.jpg",
-        "alt": "Grand Mars changeant — Détail / Autre vue ou stade",
+        "alt": "Grand Mars changeant : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Kristian Peters – Fabelfroh, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/16_grand_mars_changeant_plate.jpg",
-        "alt": "Grand Mars changeant — Planche naturaliste historique",
+        "alt": "Grand Mars changeant : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) John Curtis, Public domain"
@@ -1130,21 +1130,21 @@
     "gallery": [
       {
         "img": "assets/fiches/17_ecaille_martre_1.jpg",
-        "alt": "Écaille martre — Photographie principale",
+        "alt": "Écaille martre : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ben Sale, CC BY 2.0"
       },
       {
         "img": "assets/fiches/17_ecaille_martre_2.jpg",
-        "alt": "Écaille martre — Détail / Autre vue ou stade",
+        "alt": "Écaille martre : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Jerzy Strzelecki, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/17_ecaille_martre_plate.jpg",
-        "alt": "Écaille martre — Planche naturaliste historique",
+        "alt": "Écaille martre : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) William Buckler, Public domain"
@@ -1206,14 +1206,14 @@
     "gallery": [
       {
         "img": "assets/fiches/18_grande_queue_fourchue_1.jpg",
-        "alt": "Grande Queue-Fourchue — Photographie principale",
+        "alt": "Grande Queue-Fourchue : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Mark Fosh, CC BY 2.0"
       },
       {
         "img": "assets/fiches/18_grande_queue_fourchue_2.jpg",
-        "alt": "Grande Queue-Fourchue — Détail / Autre vue ou stade",
+        "alt": "Grande Queue-Fourchue : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Lina Kostaki, CC BY-SA 4.0"
@@ -1275,21 +1275,21 @@
     "gallery": [
       {
         "img": "assets/fiches/19_petit_sphinx_vigne_1.jpg",
-        "alt": "Petit Sphinx de la Vigne — Photographie principale",
+        "alt": "Petit Sphinx de la Vigne : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ben Sale from UK, CC BY 2.0"
       },
       {
         "img": "assets/fiches/19_petit_sphinx_vigne_2.jpg",
-        "alt": "Petit Sphinx de la Vigne — Détail / Autre vue ou stade",
+        "alt": "Petit Sphinx de la Vigne : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) David Sandler, CC BY 4.0"
       },
       {
         "img": "assets/fiches/19_petit_sphinx_vigne_plate.jpg",
-        "alt": "Petit Sphinx de la Vigne — Planche naturaliste historique",
+        "alt": "Petit Sphinx de la Vigne : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) William Buckler, Public domain"
@@ -1352,21 +1352,21 @@
     "gallery": [
       {
         "img": "assets/fiches/20_sphinx_epilobe_1.jpg",
-        "alt": "Sphinx de l'épilobe — Photographie principale",
+        "alt": "Sphinx de l'épilobe : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Lucarelli, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/20_sphinx_epilobe_2.jpg",
-        "alt": "Sphinx de l'épilobe — Détail / Autre vue ou stade",
+        "alt": "Sphinx de l'épilobe : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Holger Krisp, CC BY 3.0"
       },
       {
         "img": "assets/fiches/20_sphinx_epilobe_plate.jpg",
-        "alt": "Sphinx de l'épilobe — Planche naturaliste historique",
+        "alt": "Sphinx de l'épilobe : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Deuchert, H.; Kappel, August Wilhelm.; Kirby, William Egmont.; Sl, Public domain"
@@ -1428,21 +1428,21 @@
     "gallery": [
       {
         "img": "assets/fiches/21_orthosie_variable_1.jpg",
-        "alt": "Orthosie variable — Photographie principale",
+        "alt": "Orthosie variable : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ben Sale from UK, CC BY 2.0"
       },
       {
         "img": "assets/fiches/21_orthosie_variable_2.jpg",
-        "alt": "Orthosie variable — Détail / Autre vue ou stade",
+        "alt": "Orthosie variable : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Ben Sale from Stevenage, UK, CC BY 2.0"
       },
       {
         "img": "assets/fiches/21_orthosie_variable_plate.jpg",
-        "alt": "Orthosie variable — Planche naturaliste historique",
+        "alt": "Orthosie variable : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) William Buckler, Public domain"
@@ -1504,14 +1504,14 @@
     "gallery": [
       {
         "img": "assets/fiches/22_bombyx_ronce_1.jpg",
-        "alt": "Bombyx de la Ronce — Photographie principale",
+        "alt": "Bombyx de la Ronce : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ben Sale, CC BY 2.0"
       },
       {
         "img": "assets/fiches/22_bombyx_ronce_2.jpg",
-        "alt": "Bombyx de la Ronce — Détail / Autre vue ou stade",
+        "alt": "Bombyx de la Ronce : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) böhringer friedrich, CC BY-SA 2.5"
@@ -1573,14 +1573,14 @@
     "gallery": [
       {
         "img": "assets/fiches/23_carabe_dore_1.jpg",
-        "alt": "Carabe doré — Photographie principale",
+        "alt": "Carabe doré : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Distantnoise, CC BY 4.0"
       },
       {
         "img": "assets/fiches/23_carabe_dore_plate.jpg",
-        "alt": "Carabe doré — Planche naturaliste historique",
+        "alt": "Carabe doré : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Didier Descouens, CC BY-SA 3.0"
@@ -1642,14 +1642,14 @@
     "gallery": [
       {
         "img": "assets/fiches/24_petit_capricorne_1.jpg",
-        "alt": "Petit Capricorne — Photographie principale",
+        "alt": "Petit Capricorne : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Wikimedia Commons, CC BY-SA 2.0 de"
       },
       {
         "img": "assets/fiches/24_petit_capricorne_2.jpg",
-        "alt": "Petit Capricorne — Détail / Autre vue ou stade",
+        "alt": "Petit Capricorne : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) xulescu_g, CC BY-SA 2.0"
@@ -1712,14 +1712,14 @@
     "gallery": [
       {
         "img": "assets/fiches/25_lamie_tisserand_1.jpg",
-        "alt": "Lamie tisserand — Photographie principale",
+        "alt": "Lamie tisserand : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Paweł Wałasiewicz, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/25_lamie_tisserand_2.jpg",
-        "alt": "Lamie tisserand — Détail / Autre vue ou stade",
+        "alt": "Lamie tisserand : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Aneta p, CC BY 4.0"
@@ -1782,21 +1782,21 @@
     "gallery": [
       {
         "img": "assets/fiches/26_aromie_musquee_1.jpg",
-        "alt": "Aromie musquée — Photographie principale",
+        "alt": "Aromie musquée : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Andreas Eichler, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/26_aromie_musquee_2.jpg",
-        "alt": "Aromie musquée — Détail / Autre vue ou stade",
+        "alt": "Aromie musquée : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Flocci Nivis, CC BY 4.0"
       },
       {
         "img": "assets/fiches/26_aromie_musquee_plate.jpg",
-        "alt": "Aromie musquée — Planche naturaliste historique",
+        "alt": "Aromie musquée : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Janson, Edward Wesley., Public domain"
@@ -1858,14 +1858,14 @@
     "gallery": [
       {
         "img": "assets/fiches/27_balanin_des_glands_1.jpg",
-        "alt": "Balanin du chêne (Balanin des glands) — Photographie principale",
+        "alt": "Balanin du chêne (Balanin des glands) : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Bernard DUPONT from FRANCE, CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/27_balanin_des_glands_2.jpg",
-        "alt": "Balanin du chêne (Balanin des glands) — Détail / Autre vue ou stade",
+        "alt": "Balanin du chêne (Balanin des glands) : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Mick Talbot, CC BY 2.0"
@@ -1927,14 +1927,14 @@
     "gallery": [
       {
         "img": "assets/fiches/28_agapanthie_verdatre_1.jpg",
-        "alt": "Agapanthie à pilosité verdâtre — Photographie principale",
+        "alt": "Agapanthie à pilosité verdâtre : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Andreas Eichler, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/28_agapanthie_verdatre_2.jpg",
-        "alt": "Agapanthie à pilosité verdâtre — Détail / Autre vue ou stade",
+        "alt": "Agapanthie à pilosité verdâtre : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Michel Langeveld, CC BY-SA 4.0"
@@ -1996,14 +1996,14 @@
     "gallery": [
       {
         "img": "assets/fiches/29_leiopus_femoratus_1.jpg",
-        "alt": "Longicorne Leiopus — Photographie principale",
+        "alt": "Longicorne Leiopus : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Gilles San Martin from Namur, Belgium, CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/29_leiopus_femoratus_2.jpg",
-        "alt": "Longicorne Leiopus — Détail / Autre vue ou stade",
+        "alt": "Longicorne Leiopus : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Adrien Nouailhane, CC BY 4.0"
@@ -2065,14 +2065,14 @@
     "gallery": [
       {
         "img": "assets/fiches/30_rhynchite_dore_1.jpg",
-        "alt": "Rhynchite doré — Photographie principale",
+        "alt": "Rhynchite doré : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Slimguy, CC BY 4.0"
       },
       {
         "img": "assets/fiches/30_rhynchite_dore_plate.jpg",
-        "alt": "Rhynchite doré — Planche naturaliste historique",
+        "alt": "Rhynchite doré : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Edmund Reitter, Public domain"
@@ -2113,7 +2113,7 @@
         "text": "En juin, la femelle fore un jeune fruit vert de prunellier, prunier ou cerisier jusqu'au noyau encore tendre, dépose un œuf puis rebouche l'orifice. La larve dévore l'amande interne durant quelques semaines avant de se laisser tomber au sol pour s'y nymphoser."
       }
     ],
-    "care": "Préserver nos haies naturelles de prunelliers en marge des vergers, véritable réservoir d'origine de la biodiversité associée aux fruitiers.",
+    "care": "Préserver nos haies naturelles de prunelliers en marge des vergers, réservoir local de la faune associée aux fruitiers.",
     "sources": "INPN / MNHN (Rhynchites auratus) • INRAE (HYPPZ) • Wikipédia. • Atlas communal iNaturalist Saint-François-Lacroix."
   },
   {
@@ -2134,14 +2134,14 @@
     "gallery": [
       {
         "img": "assets/fiches/31_syrphe_ceinture_1.jpg",
-        "alt": "Syrphe ceinturé — Photographie principale",
+        "alt": "Syrphe ceinturé : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Hans Hillewaert, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/31_syrphe_ceinture_2.jpg",
-        "alt": "Syrphe ceinturé — Détail / Autre vue ou stade",
+        "alt": "Syrphe ceinturé : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) André Karwath aka Aka, CC BY-SA 2.5"
@@ -2203,14 +2203,14 @@
     "gallery": [
       {
         "img": "assets/fiches/32_eristale_gluant_1.jpg",
-        "alt": "Éristale gluant — Photographie principale",
+        "alt": "Éristale gluant : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Alvesgaspar, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/32_eristale_gluant_2.jpg",
-        "alt": "Éristale gluant — Détail / Autre vue ou stade",
+        "alt": "Éristale gluant : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Martin Cooper from Ipswich, UK, CC BY 2.0"
@@ -2272,14 +2272,14 @@
     "gallery": [
       {
         "img": "assets/fiches/33_tipule_geante_1.jpg",
-        "alt": "Tipule géante — Photographie principale",
+        "alt": "Tipule géante : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Charles J. Sharp, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/33_tipule_geante_2.jpg",
-        "alt": "Tipule géante — Détail / Autre vue ou stade",
+        "alt": "Tipule géante : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Charles J. Sharp, CC BY-SA 4.0"
@@ -2341,14 +2341,14 @@
     "gallery": [
       {
         "img": "assets/fiches/34_bourdon_grise_1.jpg",
-        "alt": "Bourdon grisé — Photographie principale",
+        "alt": "Bourdon grisé : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Vera Buhl, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/34_bourdon_grise_2.jpg",
-        "alt": "Bourdon grisé — Détail / Autre vue ou stade",
+        "alt": "Bourdon grisé : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Flocci Nivis, CC BY 4.0"
@@ -2410,7 +2410,7 @@
     "gallery": [
       {
         "img": "assets/fiches/35_andrene_pattes_or_1.jpg",
-        "alt": "Andrène pattes-d'or — Photographie principale",
+        "alt": "Andrène pattes-d'or : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) gailhampshire from Cradley, Malvern, U.K, CC BY 2.0"
@@ -2472,7 +2472,7 @@
     "gallery": [
       {
         "img": "assets/fiches/36_osmie_cornue_1.jpg",
-        "alt": "Osmie cornue — Photographie principale",
+        "alt": "Osmie cornue : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Lisa Nicvert, CC BY-SA 4.0"
@@ -2534,14 +2534,14 @@
     "gallery": [
       {
         "img": "assets/fiches/37_carpocore_pourpre_1.jpg",
-        "alt": "Carpocore pourpré — Photographie principale",
+        "alt": "Carpocore pourpré : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ivar Leidus, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/37_carpocore_pourpre_2.jpg",
-        "alt": "Carpocore pourpré — Détail / Autre vue ou stade",
+        "alt": "Carpocore pourpré : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Darius Baužys, CC BY-SA 3.0"
@@ -2604,21 +2604,21 @@
     "gallery": [
       {
         "img": "assets/fiches/38_courtiliere_commune_1.jpg",
-        "alt": "Courtilière commune — Photographie principale",
+        "alt": "Courtilière commune : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Museo Nacional de Historia Natural de Uruguay, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/38_courtiliere_commune_2.jpg",
-        "alt": "Courtilière commune — Détail / Autre vue ou stade",
+        "alt": "Courtilière commune : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Syrio, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/38_courtiliere_commune_plate.jpg",
-        "alt": "Courtilière commune — Planche naturaliste historique",
+        "alt": "Courtilière commune : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Curtis, Public domain"
@@ -2681,14 +2681,14 @@
     "gallery": [
       {
         "img": "assets/fiches/39_criquet_ensanglante_1.jpg",
-        "alt": "Criquet ensanglanté — Photographie principale",
+        "alt": "Criquet ensanglanté : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Andreas Eichler, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/39_criquet_ensanglante_2.jpg",
-        "alt": "Criquet ensanglanté — Détail / Autre vue ou stade",
+        "alt": "Criquet ensanglanté : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Thomas Bresson, CC BY 2.0"
@@ -2750,14 +2750,14 @@
     "gallery": [
       {
         "img": "assets/fiches/40_anyphene_chevrons_1.jpg",
-        "alt": "Anyphène à chevrons — Photographie principale",
+        "alt": "Anyphène à chevrons : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Andreas Eichler, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/40_anyphene_chevrons_2.jpg",
-        "alt": "Anyphène à chevrons — Détail / Autre vue ou stade",
+        "alt": "Anyphène à chevrons : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Mathe94, CC BY-SA 3.0"
@@ -2819,7 +2819,7 @@
     "gallery": [
       {
         "img": "assets/fiches/41_eratigena_atrica_1.jpg",
-        "alt": "Tégénaire noire — Photographie principale",
+        "alt": "Tégénaire noire : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Adrian Tync, CC BY-SA 4.0"
@@ -2881,14 +2881,14 @@
     "gallery": [
       {
         "img": "assets/fiches/42_epeire_fissures_1.jpg",
-        "alt": "Épeire des fissures — Photographie principale",
+        "alt": "Épeire des fissures : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Fritz Geller-Grimm, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/42_epeire_fissures_2.jpg",
-        "alt": "Épeire des fissures — Détail / Autre vue ou stade",
+        "alt": "Épeire des fissures : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Syrio, CC BY-SA 4.0"
@@ -2950,14 +2950,14 @@
     "gallery": [
       {
         "img": "assets/fiches/43_pholque_phalangiste_1.jpg",
-        "alt": "Pholque phalangiste — Photographie principale",
+        "alt": "Pholque phalangiste : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Luis Fernández García, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/43_pholque_phalangiste_2.jpg",
-        "alt": "Pholque phalangiste — Détail / Autre vue ou stade",
+        "alt": "Pholque phalangiste : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Olei, CC BY-SA 3.0"
@@ -3019,14 +3019,14 @@
     "gallery": [
       {
         "img": "assets/fiches/44_synema_globosum_1.jpg",
-        "alt": "Araignée Napoléon (Thomise globuleuse) — Photographie principale",
+        "alt": "Araignée Napoléon (Thomise globuleuse) : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Hectonichus, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/44_synema_globosum_2.jpg",
-        "alt": "Araignée Napoléon (Thomise globuleuse) — Détail / Autre vue ou stade",
+        "alt": "Araignée Napoléon (Thomise globuleuse) : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Tranceliner, CC BY-SA 4.0"
@@ -3088,14 +3088,14 @@
     "gallery": [
       {
         "img": "assets/fiches/45_dysdera_crocata_1.jpg",
-        "alt": "Dysdère rouge — Photographie principale",
+        "alt": "Dysdère rouge : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Hans Hillewaert, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/45_dysdera_crocata_2.jpg",
-        "alt": "Dysdère rouge — Détail / Autre vue ou stade",
+        "alt": "Dysdère rouge : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Franz van Duns, CC BY-SA 4.0"
@@ -3157,21 +3157,21 @@
     "gallery": [
       {
         "img": "assets/fiches/46_gouet_tachete_1.jpg",
-        "alt": "Gouet tacheté — Photographie principale",
+        "alt": "Gouet tacheté : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Wikimedia Commons, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/46_gouet_tachete_2.jpg",
-        "alt": "Gouet tacheté — Détail / Autre vue ou stade",
+        "alt": "Gouet tacheté : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Daniel Cahen, CC BY 4.0"
       },
       {
         "img": "assets/fiches/46_gouet_tachete_plate.jpg",
-        "alt": "Gouet tacheté — Planche naturaliste historique",
+        "alt": "Gouet tacheté : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Johann Georg Sturm (Painter: Jacob Sturm), Public domain"
@@ -3209,7 +3209,7 @@
       },
       {
         "title": "Biologie, cycle & écologie",
-        "text": "Stratégie fascinante de duperie sapromyophile : le spadice chauffe par thermogenèse jusqu'à ~10–15 °C au-dessus de l'air ambiant et diffuse une odeur d'excrément attirant des mouches Psychoda. Piégées 24 h pendant la phase femelle (protogynie), elles sont saupoudrées de pollen mâle le lendemain puis libérées quand les poils se fanent !"
+        "text": "Stratégie de pollinisation par duperie sapromyophile : le spadice chauffe par thermogenèse jusqu'à ~10–15 °C au-dessus de l'air ambiant et diffuse une odeur d'excrément attirant des mouches Psychoda. Piégées 24 h pendant la phase femelle (protogynie), elles sont saupoudrées de pollen mâle le lendemain puis libérées quand les poils se fanent !"
       }
     ],
     "care": "Ne pas cueillir et avertir les enfants de ne JAMAIS toucher ni avaler ses baies rouges toxiques ; préserver la fraîcheur ombragée des sous-bois et pieds de haies.",
@@ -3233,21 +3233,21 @@
     "gallery": [
       {
         "img": "assets/fiches/47_grande_ortie_1.jpg",
-        "alt": "Grande Ortie — Photographie principale",
+        "alt": "Grande Ortie : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Glenn, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/47_grande_ortie_2.jpg",
-        "alt": "Grande Ortie — Détail / Autre vue ou stade",
+        "alt": "Grande Ortie : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Dominicus Johannes Bergsma, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/47_grande_ortie_plate.jpg",
-        "alt": "Grande Ortie — Planche naturaliste historique",
+        "alt": "Grande Ortie : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Wikimedia Commons, Public domain"
@@ -3274,7 +3274,7 @@
     "amateur": [
       "Tout le monde connaît ses feuilles dentées opposées garnies de fins poils urticants cassants.",
       "Longues grappes verdâtres pendantes de petites fleurs sans pétales (mâles et femelles généralement sur pieds séparés : « dioïque »).",
-      "Mal-aimée injustement, elle est le garde-manger de dizaines d'espèces de papillons, pucerons spécifiques, coccinelles et oiseaux !"
+      "Souvent mal perçue, elle nourrit pourtant des dizaines d'espèces de papillons, pucerons spécifiques, coccinelles et oiseaux !"
     ],
     "confusion": "Ne pas confondre avec le Lamier blanc (« ortie blanche », Lamium album), qui a des tiges carrées, des grandes fleurs blanches en gueule visitées par les bourdons et ne pique pas du tout !",
     "taxo": "Classification : Plantae › Tracheophyta › Magnoliopsida › Rosales › Urticaceae › Urtica",
@@ -3309,21 +3309,21 @@
     "gallery": [
       {
         "img": "assets/fiches/48_laiche_marais_1.jpg",
-        "alt": "Laîche des marais — Photographie principale",
+        "alt": "Laîche des marais : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) AnRo0002, CC0"
       },
       {
         "img": "assets/fiches/48_laiche_marais_2.jpg",
-        "alt": "Laîche des marais — Détail / Autre vue ou stade",
+        "alt": "Laîche des marais : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Artem Topchiy"
       },
       {
         "img": "assets/fiches/48_laiche_marais_plate.jpg",
-        "alt": "Laîche des marais — Planche naturaliste historique",
+        "alt": "Laîche des marais : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Britton, N.L., and A. Brown. 1913. An illustrated flora of the no, Public domain"
@@ -3385,21 +3385,21 @@
     "gallery": [
       {
         "img": "assets/fiches/49_eupatoire_chanvrine_1.jpg",
-        "alt": "Eupatoire chanvrine — Photographie principale",
+        "alt": "Eupatoire chanvrine : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Burkhard Mücke, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/49_eupatoire_chanvrine_2.jpg",
-        "alt": "Eupatoire chanvrine — Détail / Autre vue ou stade",
+        "alt": "Eupatoire chanvrine : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) bemma, CC BY 4.0"
       },
       {
         "img": "assets/fiches/49_eupatoire_chanvrine_plate.jpg",
-        "alt": "Eupatoire chanvrine — Planche naturaliste historique",
+        "alt": "Eupatoire chanvrine : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) John Curtis, Public domain"
@@ -3461,21 +3461,21 @@
     "gallery": [
       {
         "img": "assets/fiches/50_reine_des_pres_1.jpg",
-        "alt": "Reine-des-prés — Photographie principale",
+        "alt": "Reine-des-prés : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) W. Bulach, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/50_reine_des_pres_2.jpg",
-        "alt": "Reine-des-prés — Détail / Autre vue ou stade",
+        "alt": "Reine-des-prés : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) AnRo0002, CC0"
       },
       {
         "img": "assets/fiches/50_reine_des_pres_plate.jpg",
-        "alt": "Reine-des-prés — Planche naturaliste historique",
+        "alt": "Reine-des-prés : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) Wikimedia Commons, Public domain"
@@ -3537,7 +3537,7 @@
     "gallery": [
       {
         "img": "assets/fiches/51_oseille_des_pres_1.jpg",
-        "alt": "Oseille des prés — Photographie principale",
+        "alt": "Oseille des prés : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Flocci Nivis, CC BY-SA 4.0"
@@ -3599,14 +3599,14 @@
     "gallery": [
       {
         "img": "assets/fiches/52_saule_marsault_1.jpg",
-        "alt": "Saule marsault — Photographie principale",
+        "alt": "Saule marsault : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Nefronus, CC0"
       },
       {
         "img": "assets/fiches/52_saule_marsault_2.jpg",
-        "alt": "Saule marsault — Détail / Autre vue ou stade",
+        "alt": "Saule marsault : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Dmitry Makeev, CC BY-SA 4.0"
@@ -3623,7 +3623,7 @@
       },
       {
         "label": "Rôle écologique",
-        "value": "Garde-manger n°1 de sortie d'hiver pour abeilles + hôte du Grand Mars changeant"
+        "value": "Ressource majeure de fin d'hiver pour les abeilles + hôte du Grand Mars changeant"
       },
       {
         "label": "Statut & Protection",
@@ -3668,14 +3668,14 @@
     "gallery": [
       {
         "img": "assets/fiches/53_coprin_chevelu_1.jpg",
-        "alt": "Coprin chevelu — Photographie principale",
+        "alt": "Coprin chevelu : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Flocci Nivis, CC BY 4.0"
       },
       {
         "img": "assets/fiches/53_coprin_chevelu_2.jpg",
-        "alt": "Coprin chevelu — Détail / Autre vue ou stade",
+        "alt": "Coprin chevelu : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Jörg Hempel, CC BY-SA 2.0 de"
@@ -3737,21 +3737,21 @@
     "gallery": [
       {
         "img": "assets/fiches/54_tramete_versicolore_1.jpg",
-        "alt": "Tramète versicolore — Photographie principale",
+        "alt": "Tramète versicolore : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Nurchasanah.94, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/54_tramete_versicolore_2.jpg",
-        "alt": "Tramète versicolore — Détail / Autre vue ou stade",
+        "alt": "Tramète versicolore : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Lord Protector Otto, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/54_tramete_versicolore_plate.jpg",
-        "alt": "Tramète versicolore — Planche naturaliste historique",
+        "alt": "Tramète versicolore : Planche naturaliste historique",
         "isPlate": true,
         "tag": "Planche naturaliste historique",
         "credit": "(c) John Curtis, Public domain"
@@ -3772,7 +3772,7 @@
       },
       {
         "label": "Statut & Protection",
-        "value": "Non protégé • Très commun et emblématique du bois mort"
+        "value": "Non protégé • Très commun sur le bois mort"
       }
     ],
     "amateur": [
@@ -3813,14 +3813,14 @@
     "gallery": [
       {
         "img": "assets/fiches/55_vesse_de_loup_1.jpg",
-        "alt": "Vesse-de-loup perlée — Photographie principale",
+        "alt": "Vesse-de-loup perlée : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) jonesor, CC BY 4.0"
       },
       {
         "img": "assets/fiches/55_vesse_de_loup_2.jpg",
-        "alt": "Vesse-de-loup perlée — Détail / Autre vue ou stade",
+        "alt": "Vesse-de-loup perlée : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Ermell, CC BY-SA 4.0"
@@ -3882,14 +3882,14 @@
     "gallery": [
       {
         "img": "assets/fiches/56_amadouvier_1.jpg",
-        "alt": "Amadouvier — Photographie principale",
+        "alt": "Amadouvier : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Dominicus Johannes Bergsma, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/56_amadouvier_2.jpg",
-        "alt": "Amadouvier — Détail / Autre vue ou stade",
+        "alt": "Amadouvier : Détail / Autre vue ou stade",
         "isPlate": false,
         "tag": "Détail / Autre vue ou stade",
         "credit": "(c) Dr. Hans-Günter Wagner, CC BY-SA 2.0"
@@ -3910,7 +3910,7 @@
       },
       {
         "label": "Statut & Protection",
-        "value": "Non protégé • Champignon emblématique des vieilles forêts"
+        "value": "Non protégé • Champignon caractéristique des vieilles forêts"
       }
     ],
     "amateur": [
@@ -3952,7 +3952,7 @@
     "gallery": [
       {
         "img": "assets/fiches/57_pie_grieche_ecorcheur_1.jpg",
-        "alt": "Pie-grièche écorcheur — Photographie principale",
+        "alt": "Pie-grièche écorcheur : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Marie-Lan Taÿ Pamart, CC BY 4.0"
@@ -3982,7 +3982,7 @@
       "Se poste bien en évidence au sommet d'un buisson épineux (aubépine, prunellier) ou d'un piquet pour guetter ses proies au sol."
     ],
     "confusion": "La femelle et le juvénile peuvent rappeler une fauvette ou une autre pie-grièche, mais le bec fort légèrement crochu, la silhouette élancée et les écailles ventrales restent diagnostiques ; le mâle adulte est inconfondable en Lorraine.",
-    "taxo": "Classe : Aves › Ordre : Passeriformes › Famille : Laniidae — Lanius collurio Linnaeus, 1758",
+    "taxo": "Classe : Aves › Ordre : Passeriformes › Famille : Laniidae : Lanius collurio Linnaeus, 1758",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -3990,7 +3990,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Inféodée aux paysages semi-ouverts de bocage, prairies pâturées extensivement et lisières à buissons épineux. Empale parfois ses proies sur les épines (aubépine, prunellier, fil barbelé) en guise de garde-manger. Niche entre 1 et 2,5 m dans un buisson dense (4 à 6 œufs en mai-juin). Concernée par le PNA Pies-grièches 2025-2034 ; non encore recensée dans l'export iNaturalist communal mais hautement recherchée dans nos haies bocagères."
+        "text": "Inféodée aux paysages semi-ouverts de bocage, prairies pâturées extensivement et lisières à buissons épineux. Empale parfois ses proies sur les épines (aubépine, prunellier, fil barbelé) en guise de lardoir. Niche entre 1 et 2,5 m dans un buisson dense (4 à 6 œufs en mai-juin). Concernée par le PNA Pies-grièches 2025-2034 ; non encore recensée dans l'export iNaturalist communal mais hautement recherchée dans nos haies bocagères."
       }
     ],
     "care": "Préserver les haies vives épineuses (aubépine, prunellier, églantier) sans taille mécanique entre mars et août, maintenir des prairies naturelles sans insecticides et conserver quelques perchoirs de chasse en bordure de pâture.",
@@ -4014,14 +4014,14 @@
     "gallery": [
       {
         "img": "assets/fiches/58_geai_des_chenes_1.jpg",
-        "alt": "Geai des chênes — Photographie principale (en vol)",
+        "alt": "Geai des chênes : Photographie principale (en vol)",
         "isPlate": false,
         "tag": "Photographie principale (en vol)",
         "credit": "(c) Giles Laurent, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/58_geai_des_chenes_2.jpg",
-        "alt": "Geai des chênes — Vue de profil",
+        "alt": "Geai des chênes : Vue de profil",
         "isPlate": false,
         "tag": "Vue de profil",
         "credit": "(c) Zeynel Cebeci, CC BY-SA 4.0"
@@ -4048,10 +4048,10 @@
     "amateur": [
       "Plumage rose-brun vineux très élégant avec un miroir bleu électrique finement barré de noir bien visible sur chaque aile.",
       "Croupion blanc pur éclatant en vol, tranchant nettement avec la queue et les rémiges noires.",
-      "Cri d'alarme rauque et puissant (« krrrèèh ») servant de véritable sentinelle sonore dans les bois."
+      "Cri d'alarme rauque et puissant (« krrrèèh ») qui donne l’alerte dans les boisements."
     ],
     "confusion": "Inconfondable dans le paysage lorrain grâce à son miroir alaire bleu vif et son croupion blanc ; le Casse-noix moucheté (absent des plaines de Moselle) est brun sombre tacheté de blanc.",
-    "taxo": "Classe : Aves › Ordre : Passeriformes › Famille : Corvidae — Garrulus glandarius (Linnaeus, 1758)",
+    "taxo": "Classe : Aves › Ordre : Passeriformes › Famille : Corvidae : Garrulus glandarius (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4084,7 +4084,7 @@
     "gallery": [
       {
         "img": "assets/fiches/59_torcol_fourmilier_1.jpg",
-        "alt": "Torcol fourmilier — Photographie principale",
+        "alt": "Torcol fourmilier : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Tisha Mukherjee, CC BY-SA 4.0"
@@ -4114,7 +4114,7 @@
       "S'il est dérangé au nid, tord spectaculairement le cou à presque 180° en sifflant comme un serpent pour intimider l'intrus."
     ],
     "confusion": "Son camouflage d'écorce peut évoquer de loin un engoulevent (strictement nocturne et bien plus grand) ou un passereau très strié ; sa posture dressée, son bec fin conique et sa bande dorsale noire lèvent toute ambiguïté.",
-    "taxo": "Classe : Aves › Ordre : Piciformes › Famille : Picidae — Jynx torquilla Linnaeus, 1758",
+    "taxo": "Classe : Aves › Ordre : Piciformes › Famille : Picidae : Jynx torquilla Linnaeus, 1758",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4147,14 +4147,14 @@
     "gallery": [
       {
         "img": "assets/fiches/60_orvet_fragile_1.jpg",
-        "alt": "Orvet fragile — Photographie principale (corps entier)",
+        "alt": "Orvet fragile : Photographie principale (corps entier)",
         "isPlate": false,
         "tag": "Photographie principale (corps entier)",
         "credit": "(c) Holger Krisp, CC BY 3.0"
       },
       {
         "img": "assets/fiches/60_orvet_fragile_2.jpg",
-        "alt": "Orvet fragile — Gros plan de la tête",
+        "alt": "Orvet fragile : Gros plan de la tête",
         "isPlate": false,
         "tag": "Gros plan de la tête",
         "credit": "(c) Holger Krisp, CC BY 4.0"
@@ -4175,7 +4175,7 @@
       },
       {
         "label": "Statut & Protection",
-        "value": "Protection nationale (Arrêté 08/01/2021, Art. 3 — FRAR3) • ZNIEFF Lorraine • LR France & GE : LC"
+        "value": "Protection nationale (Arrêté 08/01/2021, Art. 3 (FRAR3)) • ZNIEFF Lorraine • LR France & GE : LC"
       }
     ],
     "amateur": [
@@ -4184,7 +4184,7 @@
       "Se réfugie souvent sous une pierre plate, une bûche, une tôle ou dans un tas d'herbe fraîchement coupée au jardin."
     ],
     "confusion": "Parfois confondu à tort avec un serpent (vipère ou jeune couleuvre) : les serpents ont des yeux sans paupières (regard fixe), une tête distincte du cou et de larges écailles ventrales transversales absentes chez l'orvet.",
-    "taxo": "Classe : Reptilia › Ordre : Squamata › Famille : Anguidae — Anguis fragilis Linnaeus, 1758",
+    "taxo": "Classe : Reptilia › Ordre : Squamata › Famille : Anguidae : Anguis fragilis Linnaeus, 1758",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4216,7 +4216,7 @@
     "gallery": [
       {
         "img": "assets/fiches/61_vulcain_1.jpg",
-        "alt": "Vulcain — Photographie principale",
+        "alt": "Vulcain : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Romzig, CC0"
@@ -4246,7 +4246,7 @@
       "Le revers des ailes inférieures imite une écorce brun-gris finement marbrée, permettant un excellent camouflage ailes fermées."
     ],
     "confusion": "Inconfondable sur le territoire communal dès qu'il ouvre les ailes ; seule la Belle-Dame (Vanessa cardui) a une silhouette proche, mais sans noir uni ni bande rouge.",
-    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Nymphalidae — Vanessa atalanta (Linnaeus, 1758)",
+    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Nymphalidae : Vanessa atalanta (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4278,14 +4278,14 @@
     "gallery": [
       {
         "img": "assets/fiches/62_sphinx_du_tilleul_1.jpg",
-        "alt": "Sphinx du tilleul — Photographie principale (forme chamois-vert)",
+        "alt": "Sphinx du tilleul : Photographie principale (forme chamois-vert)",
         "isPlate": false,
         "tag": "Photographie principale (forme chamois-vert)",
         "credit": "(c) Emanresu, Public domain"
       },
       {
         "img": "assets/fiches/62_sphinx_du_tilleul_2.jpg",
-        "alt": "Sphinx du tilleul — Variante verte",
+        "alt": "Sphinx du tilleul : Variante verte",
         "isPlate": false,
         "tag": "Variante verte",
         "credit": "(c) Jean-Pierre Hamon, CC BY-SA 3.0"
@@ -4315,7 +4315,7 @@
       "Grosse chenille verte rayée obliquement de jaune bordé de rouge sur les flancs, portant une corne caudale bleu-vert."
     ],
     "confusion": "Les ailes échancrées rappellent le Sphinx du peuplier (Laothoe populi) ou le Sphinx demi-paon (Smerinthus ocellata), mais ces deux espèces ne présentent pas de vert olive ni la bande centrale découpée typique du Sphinx du tilleul.",
-    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Sphingidae — Mimas tiliae (Linnaeus, 1758)",
+    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Sphingidae : Mimas tiliae (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4347,7 +4347,7 @@
     "gallery": [
       {
         "img": "assets/fiches/63_botys_du_sureau_1.jpg",
-        "alt": "Botys du sureau — Photographie principale",
+        "alt": "Botys du sureau : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Ben Sale, CC BY 2.0"
@@ -4377,7 +4377,7 @@
       "S'envole fréquemment pour quelques mètres lorsqu'on frôle les branches basses de sureau en lisière ou au bord des chemins."
     ],
     "confusion": "Très proche du Botys des épiaires (Anania stachydalis), légèrement plus petit et sans la petite tache ronde supplémentaire sous la tache discale ; Anania lancealis a les ailes nettement plus allongées (30-34 mm).",
-    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Crambidae — Anania coronata (Hufnagel, 1767)",
+    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Crambidae : Anania coronata (Hufnagel, 1767)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4409,14 +4409,14 @@
     "gallery": [
       {
         "img": "assets/fiches/64_bordure_ensanglantee_1.jpg",
-        "alt": "Bordure ensanglantée — Photographie principale (mâle in natura)",
+        "alt": "Bordure ensanglantée : Photographie principale (mâle in natura)",
         "isPlate": false,
         "tag": "Photographie principale (mâle in natura)",
         "credit": "(c) Svdmolen, CC BY 2.5"
       },
       {
         "img": "assets/fiches/64_bordure_ensanglantee_2.jpg",
-        "alt": "Bordure ensanglantée — Vue comparée dessus/dessous (MHNT)",
+        "alt": "Bordure ensanglantée : Vue comparée dessus/dessous (MHNT)",
         "isPlate": false,
         "tag": "Vue comparée dessus/dessous (MHNT)",
         "credit": "(c) Didier Descouens, CC BY-SA 4.0"
@@ -4446,7 +4446,7 @@
       "La femelle, plus petite et discrète, est entièrement fauve-orangé terne avec les ailes postérieures très enfumées de gris."
     ],
     "confusion": "Le mâle jaune soufre bordé de rose rougeâtre est inconfondable en Lorraine ; la femelle plus discrète se reconnaît néanmoins aux nervures rousses soulignant sa frange rosée.",
-    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Erebidae — Diacrisia sannio (Linnaeus, 1758)",
+    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Erebidae : Diacrisia sannio (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4478,14 +4478,14 @@
     "gallery": [
       {
         "img": "assets/fiches/65_bombyx_du_chene_1.jpg",
-        "alt": "Bombyx du chêne — Photographie principale (mâle adulte)",
+        "alt": "Bombyx du chêne : Photographie principale (mâle adulte)",
         "isPlate": false,
         "tag": "Photographie principale (mâle adulte)",
         "credit": "(c) Erebusso., CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/65_bombyx_du_chene_2.jpg",
-        "alt": "Bombyx du chêne — Chenille à anneaux noirs et taches blanches",
+        "alt": "Bombyx du chêne : Chenille à anneaux noirs et taches blanches",
         "isPlate": false,
         "tag": "Chenille à anneaux noirs et taches blanches",
         "credit": "(c) Ivar Leidus, CC BY-SA 4.0"
@@ -4515,7 +4515,7 @@
       "Grosse chenille (jusqu'à 7-8 cm) gris-brun laineuse marquée d'anneaux intersegmentaires noir velouté et de taches blanches latérales."
     ],
     "confusion": "Peut rappeler le Bombyx du trèfle (Lasiocampa trifolii), plus petit, plus roussâtre terne et à bande claire étroite ; sa chenille est bien connue des promeneurs sur les chemins de haies dès le printemps.",
-    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Lasiocampidae — Lasiocampa quercus (Linnaeus, 1758)",
+    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Lasiocampidae : Lasiocampa quercus (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4547,14 +4547,14 @@
     "gallery": [
       {
         "img": "assets/fiches/66_belle_dame_1.jpg",
-        "alt": "Belle-Dame (Vanesse des chardons) — Photographie principale (dessus)",
+        "alt": "Belle-Dame (Vanesse des chardons) : Photographie principale (dessus)",
         "isPlate": false,
         "tag": "Photographie principale (dessus)",
         "credit": "(c) Korall, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/66_belle_dame_2.jpg",
-        "alt": "Belle-Dame (Vanesse des chardons) — Revers marbré des ailes",
+        "alt": "Belle-Dame (Vanesse des chardons) : Revers marbré des ailes",
         "isPlate": false,
         "tag": "Revers marbré des ailes",
         "credit": "(c) Korall, CC BY-SA 3.0"
@@ -4584,7 +4584,7 @@
       "Vol vif et soutenu souvent en ligne droite au-dessus des champs fleuris et talus ensoleillés."
     ],
     "confusion": "Se distingue de la Petite Tortue et des nacrés (Argynnis / Issoria) par l'apex noir à taches blanches des ailes antérieures et l'absence de taches nacrées argentées sous les ailes postérieures.",
-    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Nymphalidae — Vanessa cardui (Linnaeus, 1758)",
+    "taxo": "Classe : Insecta › Ordre : Lepidoptera › Famille : Nymphalidae : Vanessa cardui (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4616,7 +4616,7 @@
     "gallery": [
       {
         "img": "assets/fiches/67_grand_abax_1.jpg",
-        "alt": "Grand Abax (Féronie noire) — Photographie principale (vue dorsale)",
+        "alt": "Grand Abax (Féronie noire) : Photographie principale (vue dorsale)",
         "isPlate": false,
         "tag": "Photographie principale (vue dorsale)",
         "credit": "(c) Francisco Welter-Schultes, CC0"
@@ -4646,7 +4646,7 @@
       "Le corselet (pronotum) est large et presque carré avec deux fentes nettes allongées de chaque côté vers l'arrière."
     ],
     "confusion": "Se distingue d'autres grands carabes noirs forestiers (Abax parallelus, plus petit 14-17 mm, Abax ovalis, plus court et arrondi, ou Pterostichus niger, au pronotum rétréci vers la base) par son pronotum large et carré et sa carène humérale saillante.",
-    "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Carabidae — Abax parallelepipedus (Piller & Mitterpacher, 1783)",
+    "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Carabidae : Abax parallelepipedus (Piller & Mitterpacher, 1783)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4678,7 +4678,7 @@
     "gallery": [
       {
         "img": "assets/fiches/68_badister_deux_taches_1.jpg",
-        "alt": "Badister à deux taches — Photographie principale (vue dorsale)",
+        "alt": "Badister à deux taches : Photographie principale (vue dorsale)",
         "isPlate": false,
         "tag": "Photographie principale (vue dorsale)",
         "credit": "(c) Francisco Welter-Schultes, CC0"
@@ -4708,7 +4708,7 @@
       "Le tout premier article des antennes (scape) est entièrement orange clair, sans pointe noircie."
     ],
     "confusion": "Quasi sosie de Badister lacertosus (un peu plus grand, 6,2-7,2 mm, à 1er article antennaire assombri au bout) et B. meridionalis ; beaucoup plus petit et glabre que Panagaeus cruxmajor (8 mm, velu, orné d'une croix noire complète).",
-    "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Carabidae — Badister bullatus (Schrank, 1798)",
+    "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Carabidae : Badister bullatus (Schrank, 1798)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4740,7 +4740,7 @@
     "gallery": [
       {
         "img": "assets/fiches/69_charancon_carotte_1.jpg",
-        "alt": "Charançon de la carotte (Charançon couronné) — Photographie principale (vue dorsale)",
+        "alt": "Charançon de la carotte (Charançon couronné) : Photographie principale (vue dorsale)",
         "isPlate": false,
         "tag": "Photographie principale (vue dorsale)",
         "credit": "(c) Francisco Welter-Schultes, CC0"
@@ -4770,7 +4770,7 @@
       "Se promène lentement sur les chemins de terre ou au pied des pieds de carottes sauvages et cerfeuils au printemps."
     ],
     "confusion": "Se distingue des gros charançons voisins Liparus germanus (montagnard, élytres constellés de mouchetures jaunes et bande thoracique interrompue) et L. glabrirostris (encore plus gros, 14-19 mm, sur pétasites, sans collier continu jaune).",
-    "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Curculionidae — Liparus coronatus (Goeze, 1777)",
+    "taxo": "Classe : Insecta › Ordre : Coleoptera › Famille : Curculionidae : Liparus coronatus (Goeze, 1777)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4802,7 +4802,7 @@
     "gallery": [
       {
         "img": "assets/fiches/70_macrocentrus_marginator_1.jpg",
-        "alt": "Macrocentrus marginator — Photographie principale (femelle à longue tarière)",
+        "alt": "Macrocentrus marginator : Photographie principale (femelle à longue tarière)",
         "isPlate": false,
         "tag": "Photographie principale (femelle à longue tarière)",
         "credit": "(c) Judy Gallagher, CC BY-SA 4.0"
@@ -4832,7 +4832,7 @@
       "La femelle arbore une très longue et fine tarière de ponte (oviscapte) dépassant longuement l'abdomen pour atteindre les larves sous l'écorce."
     ],
     "confusion": "Se confond aisément sur le terrain avec d'autres Braconidae du genre Macrocentrus ou avec des Ichneumonidae élancés à longue tarière ; la confirmation exacte de l'espèce nécessite l'examen de la nervation alaire et des tibias sous loupe binoculaire.",
-    "taxo": "Classe : Insecta › Ordre : Hymenoptera › Famille : Braconidae — Macrocentrus marginator (Nees, 1811)",
+    "taxo": "Classe : Insecta › Ordre : Hymenoptera › Famille : Braconidae : Macrocentrus marginator (Nees, 1811)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4864,14 +4864,14 @@
     "gallery": [
       {
         "img": "assets/fiches/71_demi_diable_1.jpg",
-        "alt": "Demi-diable (Centrote cornu) — Photographie principale (vue frontale cornue)",
+        "alt": "Demi-diable (Centrote cornu) : Photographie principale (vue frontale cornue)",
         "isPlate": false,
         "tag": "Photographie principale (vue frontale cornue)",
         "credit": "(c) Adrian Tync, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/71_demi_diable_2.jpg",
-        "alt": "Demi-diable (Centrote cornu) — Profil sur tige montrant la pointe arrière",
+        "alt": "Demi-diable (Centrote cornu) : Profil sur tige montrant la pointe arrière",
         "isPlate": false,
         "tag": "Profil sur tige montrant la pointe arrière",
         "credit": "(c) Syrio, CC BY-SA 4.0"
@@ -4901,7 +4901,7 @@
       "Immobile le long d'un rameau de ronce ou d'aubépine, il imite parfaitement une épine ou un vieux bourgeon avant de disparaître d'un saut."
     ],
     "confusion": "Seul membre fréquent de sa famille en Lorraine avec le très discret Gargara genistae (3,5-5 mm, sans cornes latérales, sur genêts) ; le Membracide bison (Stictocephala bisonia), introduit, est vert pomme vif sans pointe libre au-dessus des ailes.",
-    "taxo": "Classe : Insecta › Ordre : Hemiptera › Famille : Membracidae — Centrotus cornutus (Linnaeus, 1758)",
+    "taxo": "Classe : Insecta › Ordre : Hemiptera › Famille : Membracidae : Centrotus cornutus (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -4933,14 +4933,14 @@
     "gallery": [
       {
         "img": "assets/fiches/72_escargot_petit_gris_1.jpg",
-        "alt": "Escargot petit-gris — Photographie principale",
+        "alt": "Escargot petit-gris : Photographie principale",
         "isPlate": false,
         "tag": "Photographie principale",
         "credit": "(c) Björn S., CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/72_escargot_petit_gris_2.jpg",
-        "alt": "Escargot petit-gris — Coquille montrant le bord blanc (MNHN)",
+        "alt": "Escargot petit-gris : Coquille montrant le bord blanc (MNHN)",
         "isPlate": false,
         "tag": "Coquille montrant le bord blanc (MNHN)",
         "credit": "(c) Olivier Gargominy (MNHN), CC BY 4.0"
@@ -4970,7 +4970,7 @@
       "Abondant après les pluies dans les jardins, haies de lierre et le long des vieux murets du village."
     ],
     "confusion": "Plus petit et plus sombrement marbré que l'Escargot de Bourgogne (Helix pomatia, 35-50 mm, coquille plus uniforme à ouverture beige-rosée) ; nettement plus grand que les escargots des haies (Cepaea, 18-25 mm, jaunes ou roses).",
-    "taxo": "Classe : Gastropoda › Ordre : Stylommatophora › Famille : Helicidae — Cornu aspersum (O. F. Müller, 1774)",
+    "taxo": "Classe : Gastropoda › Ordre : Stylommatophora › Famille : Helicidae : Cornu aspersum (O. F. Müller, 1774)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5002,14 +5002,14 @@
     "gallery": [
       {
         "img": "assets/fiches/73_bugle_rampante_1.jpg",
-        "alt": "Bugle rampante — Photographie principale (épi fleuri)",
+        "alt": "Bugle rampante : Photographie principale (épi fleuri)",
         "isPlate": false,
         "tag": "Photographie principale (épi fleuri)",
         "credit": "(c) Achim Lammerts, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/73_bugle_rampante_2.jpg",
-        "alt": "Bugle rampante — Port avec stolons rampants (MHNT)",
+        "alt": "Bugle rampante : Port avec stolons rampants (MHNT)",
         "isPlate": false,
         "tag": "Port avec stolons rampants (MHNT)",
         "credit": "(c) Didier Descouens, CC BY-SA 4.0"
@@ -5039,7 +5039,7 @@
       "Tige carrée portant des poils sur seulement deux faces opposées (en alternance d'un étage à l'autre)."
     ],
     "confusion": "Se distingue de la Bugle de Genève (Ajuga genevensis, velue sur les 4 faces de la tige et dépourvue de stolons rampants) et de la Brunelle commune (Prunella vulgaris, à fleurs estivales groupées en tête courte compacte munie d'un casque supérieur).",
-    "taxo": "Classe : Magnoliopsida › Ordre : Lamiales › Famille : Lamiaceae — Ajuga reptans L., 1753",
+    "taxo": "Classe : Magnoliopsida › Ordre : Lamiales › Famille : Lamiaceae : Ajuga reptans L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5071,14 +5071,14 @@
     "gallery": [
       {
         "img": "assets/fiches/74_aubepine_monogyne_1.jpg",
-        "alt": "Aubépine monogyne — Photographie principale (fleurs de mai)",
+        "alt": "Aubépine monogyne : Photographie principale (fleurs de mai)",
         "isPlate": false,
         "tag": "Photographie principale (fleurs de mai)",
         "credit": "(c) Didier Descouens (MHNT), CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/74_aubepine_monogyne_2.jpg",
-        "alt": "Aubépine monogyne — Cenelles rouges et feuilles découpées",
+        "alt": "Aubépine monogyne : Cenelles rouges et feuilles découpées",
         "isPlate": false,
         "tag": "Cenelles rouges et feuilles découpées",
         "credit": "(c) Didier Descouens (MHNT), CC BY-SA 4.0"
@@ -5108,7 +5108,7 @@
       "Bouquets de fleurs blanches à un seul style au centre en mai, suivis de petites baies rouge sombre (cenelles) renfermant un seul noyau."
     ],
     "confusion": "Souvent confondue avec l'Aubépine à deux styles (Crataegus laevigata), plus forestière, aux feuilles moins découpées à lobes arrondis et à fleurs portant 2 à 3 styles ; le Prunellier (Prunus spinosa) fleurit en mars-avril avant les feuilles et porte des fruits bleu-noir.",
-    "taxo": "Classe : Magnoliopsida › Ordre : Rosales › Famille : Rosaceae — Crataegus monogyna Jacq., 1775",
+    "taxo": "Classe : Magnoliopsida › Ordre : Rosales › Famille : Rosaceae : Crataegus monogyna Jacq., 1775",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5116,7 +5116,7 @@
       },
       {
         "title": "Biologie & écologie à Saint-François-Lacroix",
-        "text": "Recensée à 4 reprises sur la commune. Véritable colonne vertébrale de nos haies champêtres, l'aubépine abrite des dizaines d'espèces d'abeilles, cétoines et syrphes à la floraison, sert de site de nidification défensif aux fauvettes, verdiers et pies-grièches, et nourrit grives et merles en plein hiver."
+        "text": "Recensée à 4 reprises sur la commune. Essence structurante des haies champêtres, l'aubépine abrite des dizaines d'espèces d'abeilles, cétoines et syrphes à la floraison, sert de site de nidification défensif aux fauvettes, verdiers et pies-grièches, et nourrit grives et merles en plein hiver."
       }
     ],
     "care": "Préserver nos haies d'aubépine et les privilégier lors des replantations bocagères ; éviter toute taille d'entretien entre mars et août et espacer les tailles tous les 3 à 5 ans pour laisser fleurir l'arbuste.",
@@ -5140,7 +5140,7 @@
     "gallery": [
       {
         "img": "assets/fiches/75_cornouiller_sanguin_1.jpg",
-        "alt": "Cornouiller sanguin — Photographie principale (fleurs et feuilles arquées)",
+        "alt": "Cornouiller sanguin : Photographie principale (fleurs et feuilles arquées)",
         "isPlate": false,
         "tag": "Photographie principale (fleurs et feuilles arquées)",
         "credit": "(c) Didier Descouens (MHNT), CC BY-SA 4.0"
@@ -5170,7 +5170,7 @@
       "Test infaillible : en déchirant doucement une feuille en travers, de minuscules fils élastiques blanchâtres restent reliés entre les deux morceaux."
     ],
     "confusion": "Se distingue du Cornouiller mâle (Cornus mas), qui fleurit en jaune très tôt en février-mars avant les feuilles et porte des fruits rouges allongés, ainsi que de la Bourdaine (Frangula alnus) aux feuilles alternes et rameaux gris-brun.",
-    "taxo": "Classe : Magnoliopsida › Ordre : Cornales › Famille : Cornaceae — Cornus sanguinea L., 1753",
+    "taxo": "Classe : Magnoliopsida › Ordre : Cornales › Famille : Cornaceae : Cornus sanguinea L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5202,7 +5202,7 @@
     "gallery": [
       {
         "img": "assets/fiches/76_peuplier_noir_1.jpg",
-        "alt": "Peuplier noir — Photographie principale (individu sauvage large)",
+        "alt": "Peuplier noir : Photographie principale (individu sauvage large)",
         "isPlate": false,
         "tag": "Photographie principale (individu sauvage large)",
         "credit": "(c) MottaW, CC BY-SA 4.0"
@@ -5232,7 +5232,7 @@
       "Aucune petite glande bosselée visible à la jonction entre la feuille et son pétiole."
     ],
     "confusion": "Souvent confondu avec les peupliers hybrides cultivés (Populus × canadensis), omniprésents en plaine lorraine : l'hybride a un tronc beaucoup plus droit sans gros broussins, de jeunes feuilles souvent rougeâtres-cuivrées au débourrement et 1 à 2 petites glandes à la base du limbe.",
-    "taxo": "Classe : Magnoliopsida › Ordre : Malpighiales › Famille : Salicaceae — Populus nigra L., 1753",
+    "taxo": "Classe : Magnoliopsida › Ordre : Malpighiales › Famille : Salicaceae : Populus nigra L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5264,14 +5264,14 @@
     "gallery": [
       {
         "img": "assets/fiches/77_lierre_grimpant_1.jpg",
-        "alt": "Lierre grimpant — Photographie principale (feuilles et baies noires)",
+        "alt": "Lierre grimpant : Photographie principale (feuilles et baies noires)",
         "isPlate": false,
         "tag": "Photographie principale (feuilles et baies noires)",
         "credit": "(c) Achim Lammerts, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/77_lierre_grimpant_2.jpg",
-        "alt": "Lierre grimpant — Inflorescence automnale en ombelle (MHNT)",
+        "alt": "Lierre grimpant : Inflorescence automnale en ombelle (MHNT)",
         "isPlate": false,
         "tag": "Inflorescence automnale en ombelle (MHNT)",
         "credit": "(c) Didier Descouens, CC BY-SA 4.0"
@@ -5301,7 +5301,7 @@
       "Boules de fleurs jaune-vert bourdonnantes d'insectes en septembre-octobre, donnant des grappes de baies noir-bleuté en fin d'hiver."
     ],
     "confusion": "Inconfondable à l'état sauvage en Lorraine ; quelques cultivars de jardin (Hedera hibernica) à feuilles plus larges et lobes moins profonds peuvent ponctuellement s'échapper aux abords des villages.",
-    "taxo": "Classe : Magnoliopsida › Ordre : Apiales › Famille : Araliaceae — Hedera helix L., 1753",
+    "taxo": "Classe : Magnoliopsida › Ordre : Apiales › Famille : Araliaceae : Hedera helix L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5333,14 +5333,14 @@
     "gallery": [
       {
         "img": "assets/fiches/78_clitocybe_geotrope_1.jpg",
-        "alt": "Clitocybe géotrope (Tête-de-moine) — Spécimens en sous-bois (chapeau creusé & lames décurrentes)",
+        "alt": "Clitocybe géotrope (Tête-de-moine) : Spécimens en sous-bois (chapeau creusé & lames décurrentes)",
         "isPlate": false,
         "tag": "Spécimens en sous-bois (chapeau creusé & lames décurrentes)",
         "credit": "(c) Jean-Pol GRANDMONT, CC BY 3.0"
       },
       {
         "img": "assets/fiches/78_clitocybe_geotrope_2.jpg",
-        "alt": "Clitocybe géotrope (Tête-de-moine) — Jeune individu à mamelon central net",
+        "alt": "Clitocybe géotrope (Tête-de-moine) : Jeune individu à mamelon central net",
         "isPlate": false,
         "tag": "Jeune individu à mamelon central net",
         "credit": "Charles Sommer, Public domain"
@@ -5370,7 +5370,7 @@
       "Lames serrées crème descendant loin le long d'un pied épais, robuste et fibreux (lames très décurrentes)."
     ],
     "confusion": "Risque de confusion avec les clitocybes blancs toxiques (comme le Clitocybe blanchi Clitocybe rivulosa/dealbata, beaucoup plus petit et dépourvu de mamelon), avec le Clitocybe nébuleux (Clitocybe nebularis, plus grisâtre, sans mamelon central net) ou avec Infundibulicybe gibba (beaucoup plus grêle).",
-    "taxo": "Règne : Fungi › Classe : Agaricomycetes › Ordre : Agaricales › Famille : Omphalinaceae / Incertae sedis — Infundibulicybe geotropa (Bull.) Harmaja, 2003",
+    "taxo": "Règne : Fungi › Classe : Agaricomycetes › Ordre : Agaricales › Famille : Omphalinaceae / Incertae sedis : Infundibulicybe geotropa (Bull.) Harmaja, 2003",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5402,14 +5402,14 @@
     "gallery": [
       {
         "img": "assets/fiches/79_pezize_ecarlate_1.jpg",
-        "alt": "Pézizes écarlates — Photographie principale en litière humide",
+        "alt": "Pézizes écarlates : Photographie principale en litière humide",
         "isPlate": false,
         "tag": "Photographie principale en litière humide",
         "credit": "(c) Matthieu Gauvain (Falcoperegrinus), CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/79_pezize_ecarlate_2.jpg",
-        "alt": "Pézizes écarlates — Détail de la coupe rouge écarlate",
+        "alt": "Pézizes écarlates : Détail de la coupe rouge écarlate",
         "isPlate": false,
         "tag": "Détail de la coupe rouge écarlate",
         "credit": "(c) Guido Gerding, CC BY-SA 3.0"
@@ -5439,7 +5439,7 @@
       "Pousse toujours ancrée sur du bois mort humide (branchettes de saule, noisetier, aulne ou érable), jamais directement sur terre nue."
     ],
     "confusion": "En Lorraine, Sarcoscypha austriaca (la plus fréquente dans le Grand Est) et Sarcoscypha coccinea sont indiscernables à l'œil nu et nécessitent l'examen des poils externes et des spores au microscope (d'où la validation au rang Sarcoscypha sur photo). Ne pas confondre avec la Pézize orangée (Aleuria aurantia), orange vif et poussant sur sol nu en automne.",
-    "taxo": "Règne : Fungi › Classe : Pezizomycetes › Ordre : Pezizales › Famille : Sarcoscyphaceae — Sarcoscypha (Fr.) Boud., 1885",
+    "taxo": "Règne : Fungi › Classe : Pezizomycetes › Ordre : Pezizales › Famille : Sarcoscyphaceae : Sarcoscypha (Fr.) Boud., 1885",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5472,14 +5472,14 @@
     "gallery": [
       {
         "img": "assets/fiches/80_galere_marais_1.jpg",
-        "alt": "Galère des marais — Troupe poussant dans un tapis de sphaignes",
+        "alt": "Galère des marais : Troupe poussant dans un tapis de sphaignes",
         "isPlate": false,
         "tag": "Troupe poussant dans un tapis de sphaignes",
         "credit": "(c) vjp (Mushroom Observer), CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/80_galere_marais_2.jpg",
-        "alt": "Galère des marais — Détail des lames ocre et du pied floconneux blanc",
+        "alt": "Galère des marais : Détail des lames ocre et du pied floconneux blanc",
         "isPlate": false,
         "tag": "Détail des lames ocre et du pied floconneux blanc",
         "credit": "(c) James Lindsey, CC BY-SA 3.0"
@@ -5509,7 +5509,7 @@
       "Pousse exclusivement « les pieds dans l'eau », enfoncé au cœur des tapis de sphaignes (mousses gorgées d'eau)."
     ],
     "confusion": "Se distingue de la Galère marginée (Galerina marginata, mortellement toxique) qui pousse sur bois mort pourrissant et jamais dans les sphaignes vivantes, et des galères sphagnicoles voisines (G. tibiicystis sans anneau ni flocons blancs nets sur le pied).",
-    "taxo": "Règne : Fungi › Classe : Agaricomycetes › Ordre : Agaricales › Famille : Hymenogastraceae — Galerina paludosa (Fr.) Kühner, 1935",
+    "taxo": "Règne : Fungi › Classe : Agaricomycetes › Ordre : Agaricales › Famille : Hymenogastraceae : Galerina paludosa (Fr.) Kühner, 1935",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5541,14 +5541,14 @@
     "gallery": [
       {
         "img": "assets/fiches/81_aulne_glutineux_1.jpg",
-        "alt": "Aulne glutineux — Chatons printaniers et strobiles ligneux sur rameau",
+        "alt": "Aulne glutineux : Chatons printaniers et strobiles ligneux sur rameau",
         "isPlate": false,
         "tag": "Chatons printaniers et strobiles ligneux sur rameau",
         "credit": "(c) Anne Burgess, CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/81_aulne_glutineux_2.jpg",
-        "alt": "Aulne glutineux — Feuilles échancrées vert foncé et jeunes cônes verts",
+        "alt": "Aulne glutineux : Feuilles échancrées vert foncé et jeunes cônes verts",
         "isPlate": false,
         "tag": "Feuilles échancrées vert foncé et jeunes cônes verts",
         "credit": "(c) Anne Burgess, CC BY-SA 2.0"
@@ -5578,7 +5578,7 @@
       "Arbre des pieds dans l'eau : pousse le long des ruisseaux, mares et dépressions argileuses détrempées."
     ],
     "confusion": "Se distingue aisément du Noisetier (Corylus avellana, feuilles velues pointues, noisettes) et de l'Aulne blanc (Alnus incana, rare en plaine mosellane, feuilles pointues blanchâtres dessous).",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Fagales › Famille : Betulaceae — Alnus glutinosa (L.) Gaertn., 1790",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Fagales › Famille : Betulaceae : Alnus glutinosa (L.) Gaertn., 1790",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5610,14 +5610,14 @@
     "gallery": [
       {
         "img": "assets/fiches/82_noyer_commun_1.jpg",
-        "alt": "Noyer commun (Noyer royal) — Feuillage composé aromatique et noix dans leur brou vert",
+        "alt": "Noyer commun (Noyer royal) : Feuillage composé aromatique et noix dans leur brou vert",
         "isPlate": false,
         "tag": "Feuillage composé aromatique et noix dans leur brou vert",
         "credit": "George Chernilevsky, Public domain"
       },
       {
         "img": "assets/fiches/82_noyer_commun_2.jpg",
-        "alt": "Noyer commun (Noyer royal) — Port général du houppier ample",
+        "alt": "Noyer commun (Noyer royal) : Port général du houppier ample",
         "isPlate": false,
         "tag": "Port général du houppier ample",
         "credit": "(c) H. Zell, CC BY-SA 3.0"
@@ -5647,7 +5647,7 @@
       "Gros fruits ronds à enveloppe charnue verte (le brou) s'ouvrant à l'automne sur la noix ridée."
     ],
     "confusion": "Se distingue du Frêne commun (Fraxinus excelsior) à ses folioles entières (non dentées) au nombre de 5 à 9 (contre 9–15 dentées chez le frêne) et à ses bourgeons brun-olive (noirs chez le frêne) ; le Noyer noir d'Amérique (Juglans nigra) possède 15 à 23 folioles finement dentées.",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Fagales › Famille : Juglandaceae — Juglans regia L., 1753",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Fagales › Famille : Juglandaceae : Juglans regia L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5679,14 +5679,14 @@
     "gallery": [
       {
         "img": "assets/fiches/83_rhagie_mordante_1.jpg",
-        "alt": "Rhagie mordante — Adulte dans son milieu naturel",
+        "alt": "Rhagie mordante : Adulte dans son milieu naturel",
         "isPlate": false,
         "tag": "Adulte dans son milieu naturel",
         "credit": "(c) Sanja565658, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/83_rhagie_mordante_2.jpg",
-        "alt": "Rhagie mordante — Planche dorsale montrant bandes obliques, tache noire et épines",
+        "alt": "Rhagie mordante : Planche dorsale montrant bandes obliques, tache noire et épines",
         "isPlate": true,
         "tag": "Planche dorsale montrant bandes obliques, tache noire et épines",
         "credit": "(c) Udo Schmidt, CC BY-SA 2.0"
@@ -5716,7 +5716,7 @@
       "S'observe au printemps sur les troncs abattus ou en train de consommer du pollen sur les fleurs d'aubépine et d'ombellifères."
     ],
     "confusion": "Très proche de Rhagium sycophanta (plus grande, tache noire latérale absente ou indistincte, bandes jaunes plus diffuses, tempes plus renflées derrière les yeux) et de Rhagium inquisitor (plus petite, gris cendré, liée aux résineux).",
-    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Coleoptera › Famille : Cerambycidae — Rhagium mordax (De Geer, 1775)",
+    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Coleoptera › Famille : Cerambycidae : Rhagium mordax (De Geer, 1775)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5748,14 +5748,14 @@
     "gallery": [
       {
         "img": "assets/fiches/84_pissenlit_officinal_1.jpg",
-        "alt": "Pissenlit officinal (Dent-de-lion) — Capitule jaune d'or visité par un bourdon (Bombus ruderarius)",
+        "alt": "Pissenlit officinal (Dent-de-lion) : Capitule jaune d'or visité par un bourdon (Bombus ruderarius)",
         "isPlate": false,
         "tag": "Capitule jaune d'or visité par un bourdon (Bombus ruderarius)",
         "credit": "(c) Ivar Leidus, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/84_pissenlit_officinal_2.jpg",
-        "alt": "Pissenlit officinal (Dent-de-lion) — Bouton et bractées involucrales externes recourbées",
+        "alt": "Pissenlit officinal (Dent-de-lion) : Bouton et bractées involucrales externes recourbées",
         "isPlate": false,
         "tag": "Bouton et bractées involucrales externes recourbées",
         "credit": "(c) Famberhorst, CC BY-SA 4.0"
@@ -5785,7 +5785,7 @@
       "Donne ensuite une sphère aérienne blanche d'akènes surmontés d'un parachute plumeux dispersé par le vent."
     ],
     "confusion": "Souvent confondu avec les Porcelles (Hypochaeris radicata, tige pleine souvent ramifiée avec petites écailles), les Liondents (Leontodon, tige pleine sans latex abondant) ou les Crépis et Laiterons (Crepis, Sonchus, tiges feuillées et ramifiées).",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asterales › Famille : Asteraceae — Taraxacum officinale F.H.Wigg., 1780",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asterales › Famille : Asteraceae : Taraxacum officinale F.H.Wigg., 1780",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5796,7 +5796,7 @@
         "text": "Observé à 2 reprises sur Saint-François-Lacroix (1 Qualité recherche). Appartient à un vaste complexe apomictique polyploïde capable de produire des graines sans fécondation tout en fournissant un pollen et un nectar abondants indispensables aux abeilles, osmies, andrènes et bourdons dès avril."
       }
     ],
-    "care": "Bannir les désherbants sélectifs des pelouses et vergers du village ; pratiquer une tonte différenciée ou retardée au printemps (avril–mai) pour préserver le garde-manger des pollinisateurs.",
+    "care": "Bannir les désherbants sélectifs des pelouses et vergers du village ; pratiquer une tonte différenciée ou retardée au printemps (avril–mai) pour préserver cette ressource florale pour les pollinisateurs.",
     "sources": "Observations communales SFL (iNaturalist : 2 obs. / 1 QR) • INPN / TAXREF • Listes Rouges Flore France (2018) & Lorraine (2015)."
   },
   {
@@ -5817,14 +5817,14 @@
     "gallery": [
       {
         "img": "assets/fiches/85_epiaire_forets_1.jpg",
-        "alt": "Épiaire des forêts (Ortie puante) — Inflorescence en épi pourpre sombre",
+        "alt": "Épiaire des forêts (Ortie puante) : Inflorescence en épi pourpre sombre",
         "isPlate": false,
         "tag": "Inflorescence en épi pourpre sombre",
         "credit": "(c) AnemoneProjectors, CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/85_epiaire_forets_2.jpg",
-        "alt": "Épiaire des forêts (Ortie puante) — Planche botanique montrant feuilles cordées et détails floraux",
+        "alt": "Épiaire des forêts (Ortie puante) : Planche botanique montrant feuilles cordées et détails floraux",
         "isPlate": true,
         "tag": "Planche botanique montrant feuilles cordées et détails floraux",
         "credit": "Illustration botanique historique, Public domain"
@@ -5854,7 +5854,7 @@
       "Longs épis de fleurs rouge-pourpre foncé (lie-de-vin) dessinées de fines marbrures blanches sur la lèvre inférieure."
     ],
     "confusion": "Hors fleur, ressemble à la Grande Ortie (Urtica dioica, piquante et sans odeur fétide) ou au Lamier rouge (Lamium purpureum, beaucoup plus petit à floraison printanière rose). En fleur, l'Épiaire des marais (Stachys palustris) a des feuilles étroites non pétiolées et des fleurs rose pâle.",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Lamiales › Famille : Lamiaceae — Stachys sylvatica L., 1753",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Lamiales › Famille : Lamiaceae : Stachys sylvatica L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5886,14 +5886,14 @@
     "gallery": [
       {
         "img": "assets/fiches/86_poirier_commun_1.jpg",
-        "alt": "Poirier commun (ou sauvage) — Bouquet de fleurs blanches à anthères pourpres",
+        "alt": "Poirier commun (ou sauvage) : Bouquet de fleurs blanches à anthères pourpres",
         "isPlate": false,
         "tag": "Bouquet de fleurs blanches à anthères pourpres",
         "credit": "(c) Petro Stelte, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/86_poirier_commun_2.jpg",
-        "alt": "Poirier commun (ou sauvage) — Poire et feuillage vert foncé luisant",
+        "alt": "Poirier commun (ou sauvage) : Poire et feuillage vert foncé luisant",
         "isPlate": false,
         "tag": "Poire et feuillage vert foncé luisant",
         "credit": "(c) Peter O'Connor (anemoneprojectors), CC BY-SA 2.0"
@@ -5923,7 +5923,7 @@
       "Écorce gris-brun découpée en petites écailles carrées (« en damier »), avec rameaux parfois épineux sur les sujets sauvages."
     ],
     "confusion": "Se différencie du Pommier (Malus domestica / M. sylvestris) qui a des fleurs teintées de rose à anthères jaunes, des feuilles plus mates/veloutées dessous (formes cultivées) et un pétiole plus court, ainsi que par les 5 styles libres de sa fleur.",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Rosales › Famille : Rosaceae — Pyrus communis L., 1753",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Rosales › Famille : Rosaceae : Pyrus communis L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -5955,14 +5955,14 @@
     "gallery": [
       {
         "img": "assets/fiches/87_epicea_commun_1.jpg",
-        "alt": "Épicéa commun — Rameaux et longs cônes toujours pendants",
+        "alt": "Épicéa commun : Rameaux et longs cônes toujours pendants",
         "isPlate": false,
         "tag": "Rameaux et longs cônes toujours pendants",
         "credit": "(c) JLPC, CC BY-SA 3.0"
       },
       {
         "img": "assets/fiches/87_epicea_commun_2.jpg",
-        "alt": "Épicéa commun — Détail des aiguilles piquantes implantées tout autour du rameau",
+        "alt": "Épicéa commun : Détail des aiguilles piquantes implantées tout autour du rameau",
         "isPlate": false,
         "tag": "Détail des aiguilles piquantes implantées tout autour du rameau",
         "credit": "(c) Sten Porse, CC BY-SA 3.0"
@@ -5992,7 +5992,7 @@
       "Écorce brun-cuivré à rougeâtre se détachant en fines écailles, et jeunes pousses vert tendre très visibles en mai."
     ],
     "confusion": "Se distingue du Sapin pectiné (Abies alba) qui a des aiguilles plates non piquantes disposées sur un seul plan (avec deux raies blanches dessous) et des cônes dressés vers le ciel qui se désarticulent sur l'arbre ; le Douglas (Pseudotsuga menziesii) a des aiguilles à odeur de citronnelle et des cônes à petites languettes tridentées saillantes.",
-    "taxo": "Règne : Plantae › Classe : Pinopsida › Ordre : Pinales › Famille : Pinaceae — Picea abies (L.) H.Karst., 1881",
+    "taxo": "Règne : Plantae › Classe : Pinopsida › Ordre : Pinales › Famille : Pinaceae : Picea abies (L.) H.Karst., 1881",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6024,14 +6024,14 @@
     "gallery": [
       {
         "img": "assets/fiches/88_lamier_blanc_1.jpg",
-        "alt": "Lamier blanc (Ortie blanche) — Fleurs blanches bilabiées à étamines noires",
+        "alt": "Lamier blanc (Ortie blanche) : Fleurs blanches bilabiées à étamines noires",
         "isPlate": false,
         "tag": "Fleurs blanches bilabiées à étamines noires",
         "credit": "(c) gailhampshire, CC BY 2.0"
       },
       {
         "img": "assets/fiches/88_lamier_blanc_2.jpg",
-        "alt": "Lamier blanc (Ortie blanche) — Feuillage denté non urticant et verticilles floraux",
+        "alt": "Lamier blanc (Ortie blanche) : Feuillage denté non urticant et verticilles floraux",
         "isPlate": false,
         "tag": "Feuillage denté non urticant et verticilles floraux",
         "credit": "(c) Michel Langeveld, CC BY-SA 4.0"
@@ -6061,7 +6061,7 @@
       "Chaque fleur forme une gueule ouverte surmontée d'un capuchon velu abritant quatre étamines brun-noir très visibles."
     ],
     "confusion": "Avant floraison, confusion fréquente avec la Grande Ortie (Urtica dioica, couverte de poils urticants) ; en fleur, impossible à confondre avec les lamiers roses (Lamium purpureum, L. maculatum) ou jaunes (Lamium galeobdolon).",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Lamiales › Famille : Lamiaceae — Lamium album L., 1753",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Lamiales › Famille : Lamiaceae : Lamium album L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6094,14 +6094,14 @@
     "gallery": [
       {
         "img": "assets/fiches/89_perce_neige_1.jpg",
-        "alt": "Perce-neige — Fleur pendante avec tache verte en V sur les tépales internes",
+        "alt": "Perce-neige : Fleur pendante avec tache verte en V sur les tépales internes",
         "isPlate": false,
         "tag": "Fleur pendante avec tache verte en V sur les tépales internes",
         "credit": "(c) Darkone, CC BY-SA 2.0"
       },
       {
         "img": "assets/fiches/89_perce_neige_2.jpg",
-        "alt": "Perce-neige — Tapis naturel en sous-bois feuillu hivernal",
+        "alt": "Perce-neige : Tapis naturel en sous-bois feuillu hivernal",
         "isPlate": false,
         "tag": "Tapis naturel en sous-bois feuillu hivernal",
         "credit": "(c) T. Kebert, CC BY-SA 4.0"
@@ -6131,7 +6131,7 @@
       "Deux feuilles allongées très étroites d'un vert bleuté (glauque) sortant ensemble du bulbe."
     ],
     "confusion": "Se distingue aisément de la Nivéole de printemps (Leucojum vernum), un peu plus grande et plus tardive (mars–avril), dont les 6 tépales ont tous exactement la même longueur et portent chacun une pointe vert-jaune.",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asparagales › Famille : Amaryllidaceae — Galanthus nivalis L., 1753",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asparagales › Famille : Amaryllidaceae : Galanthus nivalis L., 1753",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6163,14 +6163,14 @@
     "gallery": [
       {
         "img": "assets/fiches/90_cirse_maraicher_1.jpg",
-        "alt": "Cirse maraîcher (Cirse potager) — Capitules blanc-crème enveloppés de larges bractées jaunâtres",
+        "alt": "Cirse maraîcher (Cirse potager) : Capitules blanc-crème enveloppés de larges bractées jaunâtres",
         "isPlate": false,
         "tag": "Capitules blanc-crème enveloppés de larges bractées jaunâtres",
         "credit": "(c) Hladac, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/90_cirse_maraicher_2.jpg",
-        "alt": "Cirse maraîcher (Cirse potager) — Port dressé de la plante en milieu humide",
+        "alt": "Cirse maraîcher (Cirse potager) : Port dressé de la plante en milieu humide",
         "isPlate": false,
         "tag": "Port dressé de la plante en milieu humide",
         "credit": "(c) Agnieszka Kwiecień, Nova, CC BY-SA 4.0"
@@ -6200,7 +6200,7 @@
       "Les capitules sont cachés et protégés par de grandes feuilles jaunâtres ovales (bractées) formant une collerette sous les fleurs."
     ],
     "confusion": "Inconfondable en fleur dans les prairies humides lorraines grâce à ses têtes blanc-jaunâtre entourées de larges bractées vert-jaune pâle ; le Cirse des marais (Cirsium palustre) possède une tige ailée très épineuse et des fleurs pourpres.",
-    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asterales › Famille : Asteraceae — Cirsium oleraceum (L.) Scop., 1769",
+    "taxo": "Règne : Plantae › Classe : Equisetopsida › Ordre : Asterales › Famille : Asteraceae : Cirsium oleraceum (L.) Scop., 1769",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6232,14 +6232,14 @@
     "gallery": [
       {
         "img": "assets/fiches/91_limace_leopard_1.jpg",
-        "alt": "Limace léopard — Vue dorsale détaillant le manteau tacheté façon léopard",
+        "alt": "Limace léopard : Vue dorsale détaillant le manteau tacheté façon léopard",
         "isPlate": false,
         "tag": "Vue dorsale détaillant le manteau tacheté façon léopard",
         "credit": "(c) Didier Descouens (MHNT), CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/91_limace_leopard_2.jpg",
-        "alt": "Limace léopard — Individu en déplacement en milieu humide",
+        "alt": "Limace léopard : Individu en déplacement en milieu humide",
         "isPlate": false,
         "tag": "Individu en déplacement en milieu humide",
         "credit": "(c) Wikitaxa, CC BY-SA 4.0"
@@ -6269,7 +6269,7 @@
       "Orifice respiratoire (pneumostome) situé à l'arrière du côté droit du bouclier ; produit un mucus transparent et vit souvent près des abris en bois."
     ],
     "confusion": "Se distingue de la Grande Limace cendrée forestière (Limax cinereoniger, pouvant dépasser 20 cm) par sa sole ventrale (le dessous du pied) uniformément blanc-crème unie, alors que L. cinereoniger présente une sole tricolore (bords noirs encadrant une bande centrale blanche) et un manteau généralement uni sans taches.",
-    "taxo": "Règne : Animalia › Classe : Gastropoda › Ordre : Stylommatophora › Famille : Limacidae — Limax maximus Linnaeus, 1758",
+    "taxo": "Règne : Animalia › Classe : Gastropoda › Ordre : Stylommatophora › Famille : Limacidae : Limax maximus Linnaeus, 1758",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6301,14 +6301,14 @@
     "gallery": [
       {
         "img": "assets/fiches/92_lithobie_pinces_1.jpg",
-        "alt": "Lithobie à pinces — Individu adulte sur humus (15 paires de pattes visibles)",
+        "alt": "Lithobie à pinces : Individu adulte sur humus (15 paires de pattes visibles)",
         "isPlate": false,
         "tag": "Individu adulte sur humus (15 paires de pattes visibles)",
         "credit": "(c) Alexis Tinker-Tsavalas, CC BY 4.0"
       },
       {
         "img": "assets/fiches/92_lithobie_pinces_2.jpg",
-        "alt": "Lithobie à pinces — Vue dorsale brun châtain luisant sur bois mort",
+        "alt": "Lithobie à pinces : Vue dorsale brun châtain luisant sur bois mort",
         "isPlate": false,
         "tag": "Vue dorsale brun châtain luisant sur bois mort",
         "credit": "(c) Ilona Loser, CC BY-SA 4.0"
@@ -6338,7 +6338,7 @@
       "Longues antennes souples à l'avant et deux crochets à venin rougeâtres (« pinces » ou forcipules) sous la tête pour capturer ses proies."
     ],
     "confusion": "Se distingue immédiatement des iules et polydesmes (Diplopodes lents, souvent cylindriques ou noirs, à deux paires de pattes par anneau, végétariens) et des géophiles (beaucoup plus minces et allongés, jaune-orangé, comptant plus de 30 paires de pattes). La distinction précise d'autres Lithobius plus petits nécessite une loupe (ocelles et éperons des pattes).",
-    "taxo": "Règne : Animalia › Classe : Chilopoda › Ordre : Lithobiomorpha › Famille : Lithobiidae — Lithobius forficatus (Linnaeus, 1758)",
+    "taxo": "Règne : Animalia › Classe : Chilopoda › Ordre : Lithobiomorpha › Famille : Lithobiidae : Lithobius forficatus (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6370,21 +6370,21 @@
     "gallery": [
       {
         "img": "assets/fiches/93_tetragnathe_etiree_1.jpg",
-        "alt": "Tétragnathe étirée — Individu en posture étirée caractéristique",
+        "alt": "Tétragnathe étirée : Individu en posture étirée caractéristique",
         "isPlate": false,
         "tag": "Individu en posture étirée caractéristique",
         "credit": "(c) Didier Descouens (MHNT), CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/93_tetragnathe_etiree_2.jpg",
-        "alt": "Tétragnathe étirée — Camouflage le long d'une tige en milieu humide",
+        "alt": "Tétragnathe étirée : Camouflage le long d'une tige en milieu humide",
         "isPlate": false,
         "tag": "Camouflage le long d'une tige en milieu humide",
         "credit": "(c) Foto Conquilha, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/93_tetragnathe_etiree_3.jpg",
-        "alt": "Tétragnathe étirée — Planche arachnologique historique (Blackwall, 1864)",
+        "alt": "Tétragnathe étirée : Planche arachnologique historique (Blackwall, 1864)",
         "isPlate": true,
         "tag": "Planche arachnologique historique (Blackwall, 1864)",
         "credit": "John Blackwall (1864), Public domain"
@@ -6414,7 +6414,7 @@
       "Possède à l'avant de la tête deux longs crochets (chélicères) impressionnants projetés vers l'avant."
     ],
     "confusion": "Plusieurs espèces voisines du genre Tetragnatha fréquentent les bords d'eau (notamment T. montana). Tetragnatha extensa se distingue nettement sur vue ventrale par son sternum sombre orné d'une tache centrale claire argentée ou jaunâtre en triangle/coin (alors que T. montana présente un sternum entièrement brun-noir uni sans bande claire médiane).",
-    "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Tetragnathidae — Tetragnatha extensa (Linnaeus, 1758)",
+    "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Tetragnathidae : Tetragnatha extensa (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6446,14 +6446,14 @@
     "gallery": [
       {
         "img": "assets/fiches/94_pisaure_admirable_1.jpg",
-        "alt": "Pisaure admirable — Individu adulte (ligne dorsale claire sur le céphalothorax)",
+        "alt": "Pisaure admirable : Individu adulte (ligne dorsale claire sur le céphalothorax)",
         "isPlate": false,
         "tag": "Individu adulte (ligne dorsale claire sur le céphalothorax)",
         "credit": "(c) Didier Descouens (MHNT), CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/94_pisaure_admirable_2.jpg",
-        "alt": "Pisaure admirable — Femelle gardant sa toile-nurserie (« tente » de soie blanche)",
+        "alt": "Pisaure admirable : Femelle gardant sa toile-nurserie (« tente » de soie blanche)",
         "isPlate": false,
         "tag": "Femelle gardant sa toile-nurserie (« tente » de soie blanche)",
         "credit": "(c) Adrian Tync, CC BY-SA 4.0"
@@ -6483,7 +6483,7 @@
       "En été, la femelle porte son gros cocon sphérique blanc sous ses mâchoires, puis tisse une grande « tente » de soie blanche au sommet des herbes pour abriter ses jeunes."
     ],
     "confusion": "Se distingue des araignées-loups (Lycosidae), qui transportent leur cocon accroché à l'arrière de l'abdomen (aux filières) et ont deux énormes yeux frontaux, et de la Philodrome/Tibelle (Tibellus oblongus), plus petite et aplatie, portant souvent deux petits points noirs en bout d'abdomen.",
-    "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Pisauridae — Pisaura mirabilis (Clerck, 1757)",
+    "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Pisauridae : Pisaura mirabilis (Clerck, 1757)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6515,14 +6515,14 @@
     "gallery": [
       {
         "img": "assets/fiches/95_marpisse_ecorces_1.jpg",
-        "alt": "Marpisse des écorces — Portrait frontal (grands yeux médians & « moustache » blanche)",
+        "alt": "Marpisse des écorces : Portrait frontal (grands yeux médians & « moustache » blanche)",
         "isPlate": false,
         "tag": "Portrait frontal (grands yeux médians & « moustache » blanche)",
         "credit": "(c) Norbert Nagel, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/95_marpisse_ecorces_2.jpg",
-        "alt": "Marpisse des écorces — Femelle à l'affût",
+        "alt": "Marpisse des écorces : Femelle à l'affût",
         "isPlate": false,
         "tag": "Femelle à l'affût",
         "credit": "(c) Shiv's fotografia, CC BY-SA 4.0"
@@ -6531,7 +6531,7 @@
     "metrics": [
       {
         "label": "Taille / Poids",
-        "value": "Corps : 8 à 11 mm (femelle) • 6 à 8 mm (mâle) — grande saltique"
+        "value": "Corps : 8 à 11 mm (femelle) • 6 à 8 mm (mâle) • grande saltique"
       },
       {
         "label": "Activité & Phénologie",
@@ -6552,7 +6552,7 @@
       "Chasse sur les troncs d'arbres, piquets de clôture et murs exposés au soleil en tournant la tête vers ce qui bouge avant de bondir."
     ],
     "confusion": "Se différencie de Marpissa radiata (liée aux roselières humides, à rayures nettes longitudinales) et des araignées-crabes des écorces (Philodromus, qui écartent leurs pattes latéralement à plat et n'ont pas ces gros yeux frontaux télescopiques). Parmi les plus grandes araignées sauteuses du nord-est de la France.",
-    "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Salticidae — Marpissa muscosa (Clerck, 1757)",
+    "taxo": "Règne : Animalia › Classe : Arachnida › Ordre : Araneae › Famille : Salticidae : Marpissa muscosa (Clerck, 1757)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6585,14 +6585,14 @@
     "gallery": [
       {
         "img": "assets/fiches/96_mante_religieuse_1.jpg",
-        "alt": "Mante religieuse — Forme verte à l'affût dans les hautes herbes",
+        "alt": "Mante religieuse : Forme verte à l'affût dans les hautes herbes",
         "isPlate": false,
         "tag": "Forme verte à l'affût dans les hautes herbes",
         "credit": "(c) Stephan Sprinz, CC BY 4.0"
       },
       {
         "img": "assets/fiches/96_mante_religieuse_2.jpg",
-        "alt": "Mante religieuse — Forme brune (mâle)",
+        "alt": "Mante religieuse : Forme brune (mâle)",
         "isPlate": false,
         "tag": "Forme brune (mâle)",
         "credit": "(c) Syrio, CC BY-SA 4.0"
@@ -6622,7 +6622,7 @@
       "Guette ses proies immobile au sommet des herbes sèches ou buissons bas en fin d'été."
     ],
     "confusion": "Inconfondable en Lorraine : c'est l'unique espèce de mante présente dans le nord-est de la France (l'Empuse et les petites mantes méditerranéennes ne remontent pas en Moselle). La Grande Sauterelle verte a de très longues antennes filiformes et d'énormes pattes arrière sauteuses sans pattes avant ravisseuses.",
-    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Mantodea › Famille : Mantidae — Mantis religiosa (Linnaeus, 1758)",
+    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Mantodea › Famille : Mantidae : Mantis religiosa (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6654,14 +6654,14 @@
     "gallery": [
       {
         "img": "assets/fiches/97_grande_sauterelle_verte_1.jpg",
-        "alt": "Grande sauterelle verte — Femelle adulte avec son long oviscapte en sabre",
+        "alt": "Grande sauterelle verte : Femelle adulte avec son long oviscapte en sabre",
         "isPlate": false,
         "tag": "Femelle adulte avec son long oviscapte en sabre",
         "credit": "(c) Friedrich Haag, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/97_grande_sauterelle_verte_2.jpg",
-        "alt": "Grande sauterelle verte — Portrait frontal montrant tête verte et longues antennes",
+        "alt": "Grande sauterelle verte : Portrait frontal montrant tête verte et longues antennes",
         "isPlate": false,
         "tag": "Portrait frontal montrant tête verte et longues antennes",
         "credit": "(c) Didier Descouens, CC BY-SA 4.0"
@@ -6691,7 +6691,7 @@
       "La femelle possède un long « sabre » droit (oviscapte) à l'arrière ; le mâle émet une stridulation continue très sonore les soirs d'été."
     ],
     "confusion": "Se distingue en plaine mosellane de la Sauterelle cymbalière (Tettigonia cantans, cantonnée aux Vosges et aux ailes bien plus courtes ne dépassant guère l'abdomen) et du Dectique verrucivore (Decticus verrucivorus, plus trapu, souvent moucheté et à sabre courbé vers le haut).",
-    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Orthoptera › Famille : Tettigoniidae — Tettigonia viridissima (Linnaeus, 1758)",
+    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Orthoptera › Famille : Tettigoniidae : Tettigonia viridissima (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6723,14 +6723,14 @@
     "gallery": [
       {
         "img": "assets/fiches/98_grillon_champetre_1.jpg",
-        "alt": "Grillon champêtre — Adulte noir luisant à taches basales jaune-orangé",
+        "alt": "Grillon champêtre : Adulte noir luisant à taches basales jaune-orangé",
         "isPlate": false,
         "tag": "Adulte noir luisant à taches basales jaune-orangé",
         "credit": "(c) Holger Krisp, CC BY 4.0"
       },
       {
         "img": "assets/fiches/98_grillon_champetre_2.jpg",
-        "alt": "Grillon champêtre — Individu guettant à l'entrée de son terrier dans l'herbe",
+        "alt": "Grillon champêtre : Individu guettant à l'entrée de son terrier dans l'herbe",
         "isPlate": false,
         "tag": "Individu guettant à l'entrée de son terrier dans l'herbe",
         "credit": "(c) Syrio, CC BY-SA 4.0"
@@ -6760,7 +6760,7 @@
       "Le mâle chante au soleil d'avril à juillet un « cri-cri-cri » mélodieux juste devant l'entrée de son terrier creusé dans la terre."
     ],
     "confusion": "Impossible à confondre avec le petit Grillon des bois (Nemobius sylvestris, 7–11 mm, brun, forestier, vivant dans les feuilles mortes sans terrier) ni avec le Grillon domestique (Acheta domesticus, brun pâle jaunâtre près des bâtiments chauffés).",
-    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Orthoptera › Famille : Gryllidae — Gryllus campestris Linnaeus, 1758",
+    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Orthoptera › Famille : Gryllidae : Gryllus campestris Linnaeus, 1758",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6792,14 +6792,14 @@
     "gallery": [
       {
         "img": "assets/fiches/99_gendarme_1.jpg",
-        "alt": "Gendarme (Cherche-midi) — Accouplement caractéristique dos à dos",
+        "alt": "Gendarme (Cherche-midi) : Accouplement caractéristique dos à dos",
         "isPlate": false,
         "tag": "Accouplement caractéristique dos à dos",
         "credit": "(c) Jürgen Howaldt, CC BY-SA 4.0"
       },
       {
         "img": "assets/fiches/99_gendarme_2.jpg",
-        "alt": "Gendarme (Cherche-midi) — Motif dorsal rouge et noir évoquant un masque stylisé",
+        "alt": "Gendarme (Cherche-midi) : Motif dorsal rouge et noir évoquant un masque stylisé",
         "isPlate": false,
         "tag": "Motif dorsal rouge et noir évoquant un masque stylisé",
         "credit": "(c) beegnyss, CC BY-SA 4.0"
@@ -6829,7 +6829,7 @@
       "Souvent observée au printemps en couples accrochés « dos à dos » pendant de longues heures au pied des tilleuls."
     ],
     "confusion": "Se distingue de la Punaise écuyère (Lygaeus equestris, avec une membrane noire transparente et un rond blanc à l'arrière des ailes, capable de voler) et de Corizus hyoscyami (corps plus étroit à membrane alaire translucide sombre et motif différent).",
-    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Hemiptera › Famille : Pyrrhocoridae — Pyrrhocoris apterus (Linnaeus, 1758)",
+    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Hemiptera › Famille : Pyrrhocoridae : Pyrrhocoris apterus (Linnaeus, 1758)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",
@@ -6861,14 +6861,14 @@
     "gallery": [
       {
         "img": "assets/fiches/100_graphosome_italique_1.jpg",
-        "alt": "Punaise arlequin (Graphosome d'Europe) — Vue dorsale rayée rouge et noir sur ombellifère",
+        "alt": "Punaise arlequin (Graphosome d'Europe) : Vue dorsale rayée rouge et noir sur ombellifère",
         "isPlate": false,
         "tag": "Vue dorsale rayée rouge et noir sur ombellifère",
         "credit": "(c) Thomas Bresson, CC BY 3.0"
       },
       {
         "img": "assets/fiches/100_graphosome_italique_2.jpg",
-        "alt": "Punaise arlequin (Graphosome d'Europe) — Face ventrale rouge ponctuée de taches noires",
+        "alt": "Punaise arlequin (Graphosome d'Europe) : Face ventrale rouge ponctuée de taches noires",
         "isPlate": false,
         "tag": "Face ventrale rouge ponctuée de taches noires",
         "credit": "(c) Ermell, CC BY-SA 4.0"
@@ -6898,7 +6898,7 @@
       "Ventre entièrement rouge parsemé de points noirs et pattes presque entièrement noires."
     ],
     "confusion": "Inconfondable en Lorraine ! Anciennement confondue dans la littérature avec Graphosoma lineatum (désormais restreinte à l'Afrique du Nord et au sud de l'Italie, aux pattes entièrement orange-rouge) ; Graphosoma semipunctatum (méridionale) porte des rangées de points noirs sur le pronotum au lieu de bandes continues.",
-    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Hemiptera › Famille : Pentatomidae — Graphosoma italicum italicum (O.F. Müller, 1766)",
+    "taxo": "Règne : Animalia › Classe : Insecta › Ordre : Hemiptera › Famille : Pentatomidae : Graphosoma italicum italicum (O.F. Müller, 1766)",
     "sciBlocks": [
       {
         "title": "Morphologie & identification diagnostique",

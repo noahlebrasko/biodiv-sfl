@@ -197,7 +197,7 @@
     "season": "Printemps à automne",
     "effort": "Très facile • 0 €",
     "summary": "Moins tondre une parcelle (ou seulement 1 à 2 fois par an) permet à des dizaines de fleurs sauvages, papillons et grillons d'accomplir leur cycle.",
-    "howItWorks": "Une pelouse tondue ras chaque semaine est un « désert vert » où aucune plante ne fleurit et où les insectes n'ont ni nectar ni abri. En laissant pousser une zone dédiée (ou en ne tondant qu'une allée sinueuse pour circuler), on restaure une véritable micro-prairie : graminées, trèfles, marguerites, oseilles et orties montent à fleurs puis à graines, offrant nourriture aux chenilles (Paon-du-jour, Vulcain, Myrtil), terrains de chasse aux araignées-crabes et cachette fraîche aux orvets et criquets.",
+    "howItWorks": "Une pelouse tondue ras chaque semaine offre très peu de ressources florales et d’abris et où les insectes n'ont ni nectar ni abri. En laissant pousser une zone dédiée (ou en ne tondant qu'une allée sinueuse pour circuler), on reconstitue une micro-prairie fonctionnelle : graminées, trèfles, marguerites, oseilles et orties montent à fleurs puis à graines, offrant nourriture aux chenilles (Paon-du-jour, Vulcain, Myrtil), terrains de chasse aux araignées-crabes et cachette fraîche aux orvets et criquets.",
     "steps": [
       "Délimitez clairement la zone refuge (20 % du jardin ou simplement une bande le long d'une haie ou d'un mur) en tondant proprement une allée de circulation pour montrer qu'il s'agit d'un choix esthétique et écologique.",
       "Pratiquez une fauche tardive (une seule fois en fin d'été ou automne, parfois une seconde légère en sortie d'hiver) avec une faux, un taille-haie haut ou une tondeuse réglée haut.",
@@ -236,7 +236,7 @@
     "summary": "Remplacer les abris gadgets du commerce par des bûches de bois dur bien percées et des tiges creuses vraiment occupées par les abeilles solitaires.",
     "howItWorks": "Les abeilles solitaires (osmies, mégachiles) et guêpes maçonnes ne vivent pas en ruche et ne piquent quasiment jamais : au printemps, chaque femelle cherche un tunnel cylindrique déjà percé pour y empiler 5 à 10 cellules de pollen et d'œufs séparées par des cloisons de boue sèche ou de feuilles découpées. L'hiver, les larves y achèvent leur métamorphose au sec avant d'émerger l'année suivante et de polliniser pommiers, pruniers et cerisiers du jardin.",
     "steps": [
-      "Choisissez une bûche de feuillu dur bien sec (chêne, frêne, hêtre, fruitier — JAMAIS de résineux plein de résine ni de bois traité/verni) et percez les trous PERPENDICULAIREMENT aux fibres sur le côté du rondin (jamais en face sur les cernes où le bois se fendille en séchant).",
+      "Choisissez une bûche de feuillu dur bien sec (chêne, frêne, hêtre, fruitier, JAMAIS de résineux plein de résine ni de bois traité/verni) et percez les trous PERPENDICULAIREMENT aux fibres sur le côté du rondin (jamais en face sur les cernes où le bois se fendille en séchant).",
       "Variez les diamètres de 2 à 10 mm sur au moins 10 à 14 cm de profondeur sans traverser, en ponçant parfaitement l'entrée des trous pour qu'aucune écharde ne déchire les ailes.",
       "Ajoutez des tiges creuses (bambou, roseau, 15 cm, nœud fermé au fond) et des tiges à moelle (ronce, sureau, framboisier) + un caisson grillagé à feuilles/paille pour les chrysopes (anti-pucerons).",
       "Orientez plein Sud ou Sud-Est au soleil matinal, protégé par un toit étanche débordant, à 40 cm–1,5 m du sol et à proximité immédiate de fleurs sauvages."
@@ -424,7 +424,7 @@
     "season": "Toute l'année",
     "effort": "Facile • 1 h",
     "summary": "Transformer épluchures et tontes en or noir gratuit pour le potager tout en créant un haut lieu de vie pour vers, cétoines dorées et orvets.",
-    "howItWorks": "Un compost posé directement sur la terre nue est une véritable cité biologique. Des milliards de bactéries, champignons, collemboles, vers épigés (Eisenia) et cloportes recyclent les déchets végétaux en humus fertile. La douce chaleur dégagée par la fermentation attire fréquemment les pontes de Cétoine dorée (gros ver blanc potelé à petites pattes et gros arrière-train, totalement bénéfique : il ne mange jamais de racines vivantes mais uniquement le bois pourrissant !), ainsi que l'Orvet et le Hérisson venus chasser limaces et vers.",
+    "howItWorks": "Un tas de compost posé sur la terre nue concentre une faune décomposeuse très active. Des milliards de bactéries, champignons, collemboles, vers épigés (Eisenia) et cloportes recyclent les déchets végétaux en humus fertile. La chaleur dégagée par la fermentation attire fréquemment les pontes de Cétoine dorée (gros ver blanc potelé à petites pattes et gros arrière-train, totalement bénéfique : il ne mange jamais de racines vivantes mais uniquement le bois pourrissant !), ainsi que l'Orvet et le Hérisson venus chasser limaces et vers.",
     "steps": [
       "Installez un bac ouvert (palettes de récupération non traitées ou composteur ajouré) directement sur la terre nue à mi-ombre pour que vers de terre et micro-faune remontent librement.",
       "Équilibrez à chaque apport matières « vertes » azotées et humides (épluchures de légumes, tontes en fine couche) avec autant de matières « brunes » carbonées et sèches (feuilles mortes, broyat de branches, carton brun brut, paille).",
