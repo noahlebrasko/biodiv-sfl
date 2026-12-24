@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
-import { useLocation } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import milieuxData from '../data/milieux.json';
+import fichesData from '../data/fiches.json';
 import './InnerPages.css';
 import './MilieuxPage.css';
 
@@ -8,6 +9,14 @@ export default function MilieuxPage() {
   const { hash } = useLocation();
   const [cat, setCat] = useState('ALL');
   const [openHab, setOpenHab] = useState(null);
+
+  const ficheBySci = useMemo(() => {
+    const map = new Map();
+    for (const f of fichesData) {
+      if (f.sci) map.set(f.sci.toLowerCase().trim(), f.slug);
+    }
+    return map;
+  }, []);
 
   const cats = useMemo(
     () => ['ALL', ...Array.from(new Set(milieuxData.map((h) => h.cat)))],
@@ -139,7 +148,9 @@ export default function MilieuxPage() {
               Cortège faunistique &amp; floristique ({openHab.species.length} espèces clés)
             </h3>
             <div className="sp-mini-grid">
-              {openHab.species.map((sp) => (
+              {openHab.species.map((sp) => {
+                const ficheSlug = ficheBySci.get((sp.sci || '').toLowerCase().trim());
+                return (
                 <div className="sp-mini" key={sp.sci}>
                   <div className="sp-mini-img">
                     <img src={sp.img} alt={sp.fr} loading="lazy" />
@@ -164,10 +175,21 @@ export default function MilieuxPage() {
                       <div className="sp-mini-sci">{sp.sci}</div>
                       <div className="sp-mini-role">{sp.role}</div>
                     </div>
-                    <div className="sp-mini-foot">{sp.credit}</div>
+                    <div className="sp-mini-foot" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
+                      <span>{sp.credit}</span>
+                      {ficheSlug && (
+                        <Link
+                          to={`/fiches/${ficheSlug}`}
+                          style={{ fontWeight: 700, color: '#15803d', textDecoration: 'none', whiteSpace: 'nowrap' }}
+                        >
+                          Fiche espèce →
+                        </Link>
+                      )}
+                    </div>
                   </div>
                 </div>
-              ))}
+                );
+              })}
             </div>
           </div>
         </div>

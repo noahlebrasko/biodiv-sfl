@@ -9,7 +9,7 @@ export default function HomePage() {
   const publicPoints = fmt(siteStats.public_points || 1805);
   const patrimonialCount = fmt(siteStats.patrimonial ?? 51);
   const quizCount = fmt(siteStats.quiz_count || 691);
-  const fichesCount = fmt(siteStats.fiches_count || 100);
+  const fichesCount = fmt(siteStats.fiches_count || 112);
 
   const SECTIONS = [
     {
@@ -85,6 +85,7 @@ export default function HomePage() {
       sci: 'Milvus milvus',
       note: 'Grand rapace protégé des paysages ouverts.',
       credit: 'Tim Sträter (CC BY 2.0)',
+      to: '/fiches/112_milan_royal',
     },
     {
       img: 'assets/showcase/bombina_variegata.jpg',
@@ -102,6 +103,7 @@ export default function HomePage() {
       sci: 'Lycaena dispar',
       note: 'Papillon protégé des prairies humides.',
       credit: 'SteveM4560 (CC BY)',
+      to: '/fiches/111_cuivre_des_marais',
     },
     {
       img: 'assets/showcase/circus_cyaneus.jpg',
