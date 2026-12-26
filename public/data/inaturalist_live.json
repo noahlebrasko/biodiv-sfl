@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T11:50:58.524Z",
+  "updated_at": "2026-12-26T11:20:27.244Z",
   "source": "iNaturalist API v1 — Emprise communale Saint-François-Lacroix (57320)",
   "bbox": {
     "swlat": 49.331,
@@ -8,13 +8,13 @@
     "nelng": 6.473
   },
   "total_observations": 2005,
-  "research_grade_observations": 1356,
+  "research_grade_observations": 1357,
   "total_species": 931,
   "recent_observations": [
     {
       "id": 421670822,
       "observed_on": "2026-12-24",
-      "quality_grade": "needs_id",
+      "quality_grade": "research",
       "taxon_id": 44576,
       "sci": "Rattus norvegicus",
       "fr": "Rat surmulot",
